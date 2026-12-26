@@ -261,7 +261,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/razielle.png"
+   "icone": "images/objets/razielle.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 51,
+    "critiques": 4
+   }
   },
   {
    "id": 2,
@@ -322,7 +327,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/kwaklame.png"
+   "icone": "images/objets/kwaklame.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 11,
@@ -383,7 +393,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/lyoda-da.png"
+   "icone": "images/objets/lyoda-da.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 12,
@@ -444,7 +459,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/comete.png"
+   "icone": "images/objets/comete.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 15,
@@ -507,7 +527,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/bashers.png"
+   "icone": "images/objets/bashers.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 14,
+    "critiques": 0
+   }
   },
   {
    "id": 21,
@@ -570,7 +595,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/fourbeuses.png"
+   "icone": "images/objets/fourbeuses.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 11,
+    "critiques": 0
+   }
   },
   {
    "id": 22,
@@ -633,7 +663,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/rafeuses.png"
+   "icone": "images/objets/rafeuses.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 3,
+    "critiques": 0
+   }
   },
   {
    "id": 23,
@@ -696,7 +731,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/hishantes.png"
+   "icone": "images/objets/hishantes.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 4,
+    "critiques": 0
+   }
   },
   {
    "id": 28,
@@ -757,7 +797,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/la-corde.png"
+   "icone": "images/objets/la-corde.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 6,
+    "critiques": 0
+   }
   },
   {
    "id": 29,
@@ -858,7 +903,12 @@
     ]
    },
    "texte_jeu": "Effet : Inflige 11 feu et subit en retour 2 feu\nCritique : Inflige 15 feu et subit en retour 2 feu",
-   "icone": "images/objets/arc-hidsad.png"
+   "icone": "images/objets/arc-hidsad.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 1,
+    "critiques": 0
+   }
   },
   {
    "id": 34,
@@ -899,7 +949,12 @@
     ]
    },
    "texte_jeu": "Effet : Inflige 8 eau à la cible et toutes entités de la même classe dans la même équipe.",
-   "icone": "images/objets/arc-scie-clone.png"
+   "icone": "images/objets/arc-scie-clone.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 37,
@@ -962,7 +1017,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/arc-ange.png"
+   "icone": "images/objets/arc-ange.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 1,
+    "critiques": 0
+   }
   },
   {
    "id": 40,
@@ -1025,7 +1085,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/celestine.png"
+   "icone": "images/objets/celestine.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 51,
+    "critiques": 2
+   }
   },
   {
    "id": 43,
@@ -1068,7 +1133,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/meneuse.png"
+   "icone": "images/objets/meneuse.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 49,
@@ -1111,7 +1181,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/pataflone.png"
+   "icone": "images/objets/pataflone.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 65,
@@ -1180,7 +1255,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/cerberus.png"
+   "icone": "images/objets/cerberus.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 69,
@@ -1249,7 +1329,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/falistos.png"
+   "icone": "images/objets/falistos.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 70,
@@ -1318,7 +1403,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/kassgoul.png"
+   "icone": "images/objets/kassgoul.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 73,
@@ -1387,7 +1477,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/nitruhant.png"
+   "icone": "images/objets/nitruhant.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 79,
@@ -1454,7 +1549,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/pelle-melle.png"
+   "icone": "images/objets/pelle-melle.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 82,
@@ -1521,7 +1621,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/fossoyeuse-infidele.png"
+   "icone": "images/objets/fossoyeuse-infidele.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 84,
@@ -1588,7 +1693,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/lune-rouge.png"
+   "icone": "images/objets/lune-rouge.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 85,
@@ -1655,7 +1765,12 @@
     ]
    },
    "texte_jeu": "",
-   "icone": "images/objets/solote.png"
+   "icone": "images/objets/solote.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 88,
@@ -2334,7 +2449,12 @@
    "classe": "Cra",
    "resume": "5 dégâts air (crit 7)",
    "texte_jeu": "",
-   "icone": "images/sorts/fleche-chercheuse.png"
+   "icone": "images/sorts/fleche-chercheuse.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 241,
+    "critiques": 11
+   }
   },
   {
    "id": 4,
@@ -2395,7 +2515,12 @@
    "classe": "Iop",
    "resume": "10 dégâts terre (crit 15)",
    "texte_jeu": "",
-   "icone": "images/sorts/pression.png"
+   "icone": "images/sorts/pression.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 112,
+    "critiques": 1
+   }
   },
   {
    "id": 5,
@@ -2496,7 +2621,12 @@
    "classe": "Iop",
    "resume": "10 dégâts air + 5 terre",
    "texte_jeu": "",
-   "icone": "images/sorts/epee-du-destin.png"
+   "icone": "images/sorts/epee-du-destin.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 6,
@@ -2535,7 +2665,12 @@
    "classe": "Iop",
    "resume": "Saute jusqu'à 2 cases, une fois par tour",
    "texte_jeu": "Effet : Déplace le personnage\nUtilisation : 1 lancer max par tour, La portée de ce sort ne peut pas être augmentée.",
-   "icone": "images/sorts/bond.png"
+   "icone": "images/sorts/bond.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 90,
+    "critiques": 0
+   }
   },
   {
    "id": 7,
@@ -2636,7 +2771,12 @@
    "classe": "Iop",
    "resume": "+25 PV et +10 % de résistance, une fois par combat",
    "texte_jeu": "",
-   "icone": "images/sorts/vitalite.png"
+   "icone": "images/sorts/vitalite.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 6,
+    "critiques": 0
+   }
   },
   {
    "id": 8,
@@ -2701,7 +2841,12 @@
    "classe": "Iop",
    "resume": "+15 % de dégâts aux combattants de la zone, 1 tour",
    "texte_jeu": "Effet : Les combattants dans la zone d'effet gagnent + 15% (tous éléments) (1 tour)\nCritique : Les cibles gagnent +20% (tous éléments) (1 tour)\nUtilisation : Les cibles ne peuvent bénéficier que d'un effet guide de bravoure par tour.",
-   "icone": "images/sorts/guide-de-bravoure.png"
+   "icone": "images/sorts/guide-de-bravoure.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 6,
+    "critiques": 0
+   }
   },
   {
    "id": 9,
@@ -2762,7 +2907,12 @@
    "classe": "Iop",
    "resume": "+25 % de dégâts pour le lanceur, qui perd 5 PV air",
    "texte_jeu": "Effet : + 25% (tous éléments) au lanceur (1 tour). Le lanceur subit 5 air\nUtilisation : 3 lancers max par tour.",
-   "icone": "images/sorts/mutilation.png"
+   "icone": "images/sorts/mutilation.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 10,
@@ -2849,7 +2999,12 @@
    "classe": "Eca",
    "resume": "3D4 dégâts air, peut aussi soigner la cible de 1D4",
    "texte_jeu": "",
-   "icone": "images/sorts/pile-ou-face.png"
+   "icone": "images/sorts/pile-ou-face.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 50,
+    "critiques": 17
+   }
   },
   {
    "id": 11,
@@ -2958,7 +3113,12 @@
    "classe": "Eca",
    "resume": "4D4+3 dégâts air ; le lanceur encaisse 2D4+3 eau",
    "texte_jeu": "Effet : Inflige 4D4 +3 air et subit en retour 2D4 +3 eau\nCritique : Inflige 5D4 +4 air et subit en retour 1D4 +1 eau",
-   "icone": "images/sorts/esprit-felin.png"
+   "icone": "images/sorts/esprit-felin.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 17,
+    "critiques": 1
+   }
   },
   {
    "id": 12,
@@ -2997,7 +3157,12 @@
    "classe": "Eca",
    "resume": "Saute sur une case voisine",
    "texte_jeu": "",
-   "icone": "images/sorts/bond-du-felin.png"
+   "icone": "images/sorts/bond-du-felin.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 27,
+    "critiques": 0
+   }
   },
   {
    "id": 13,
@@ -3024,7 +3189,7 @@
      "moyenne": 20.0,
      "critique": false,
      "cibles": [
-      "lanceur"
+      "tous les combattants"
      ],
      "masque_cible": 0,
      "declencheurs": [],
@@ -3046,7 +3211,7 @@
      "moyenne": 7.5,
      "critique": false,
      "cibles": [
-      "lanceur"
+      "tous les combattants"
      ],
      "masque_cible": 0,
      "declencheurs": [],
@@ -3060,7 +3225,12 @@
    "classe": "Eca",
    "resume": "Tous les combattants perdent 20 % de leur vie puis récupèrent 1D6+4 PV",
    "texte_jeu": "Effet : Fait perdre 20% de vie neutre, Soigne de 1D6 + 4 PDV.\nCible : Tous les combattants.",
-   "icone": "images/sorts/tout-ou-rien.png"
+   "icone": "images/sorts/tout-ou-rien.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 1,
+    "critiques": 0
+   }
   },
   {
    "id": 14,
@@ -3161,7 +3331,12 @@
    "classe": "Eca",
    "resume": "+15 % de critique pour le lanceur et sa cible",
    "texte_jeu": "Effet : +15% taux de coup critique à la cible et au lanceur\nCritique : +20% taux de coup critique à la cible et au lanceur",
-   "icone": "images/sorts/trefle.png"
+   "icone": "images/sorts/trefle.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 2,
+    "critiques": 1
+   }
   },
   {
    "id": 15,
@@ -3225,7 +3400,12 @@
    "classe": "Eca",
    "resume": "La prochaine attaque de la cible échoue",
    "texte_jeu": "Effet : La cible rate son prochain sort ou son prochain coup de corps-à-corps\n(Note: les cartes de coachs ne sont pas des sorts)",
-   "icone": "images/sorts/guigne.png"
+   "icone": "images/sorts/guigne.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 90,
+    "critiques": 0
+   }
   },
   {
    "id": 16,
@@ -3286,7 +3466,12 @@
    "classe": "Cra",
    "resume": "7 dégâts feu (crit 11)",
    "texte_jeu": "",
-   "icone": "images/sorts/fleche-magique.png"
+   "icone": "images/sorts/fleche-magique.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 37,
+    "critiques": 2
+   }
   },
   {
    "id": 17,
@@ -3427,7 +3612,12 @@
    "classe": "Cra",
    "resume": "4 dégâts eau (crit 6), retire 1 PA et 1 PM",
    "texte_jeu": "",
-   "icone": "images/sorts/fleche-glacee.png"
+   "icone": "images/sorts/fleche-glacee.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 12,
+    "critiques": 0
+   }
   },
   {
    "id": 18,
@@ -3494,7 +3684,12 @@
    "classe": "Cra",
    "resume": "16 dégâts feu en zone (crit 22)",
    "texte_jeu": "Effet : Inflige 16 feu\nCritique : Inflige 22 feu\nUtilisation : Lancer en ligne droite uniquement\nTemps de relance : Commun aux Crâs de l'équipe.",
-   "icone": "images/sorts/fleche-enflammee.png"
+   "icone": "images/sorts/fleche-enflammee.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 3,
+    "critiques": 2
+   }
   },
   {
    "id": 19,
@@ -3555,7 +3750,12 @@
    "classe": "Cra",
    "resume": "-1 PO sur la cible, 2 tours",
    "texte_jeu": "Effet : Diminue la portée de la cible de 1 (2 tours).\nCritique : Diminue la portée de la cible de 1 (3 tours).",
-   "icone": "images/sorts/oeil-de-taupe.png"
+   "icone": "images/sorts/oeil-de-taupe.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 14,
+    "critiques": 0
+   }
   },
   {
    "id": 20,
@@ -3598,7 +3798,12 @@
    "classe": "Cra",
    "resume": "+1 PO aux combattants de la zone, 1 tour",
    "texte_jeu": "Effet : +1 PO aux cibles dans la zone (1 tour).",
-   "icone": "images/sorts/oeil-de-lynx.png"
+   "icone": "images/sorts/oeil-de-lynx.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 16,
+    "critiques": 0
+   }
   },
   {
    "id": 21,
@@ -3659,7 +3864,12 @@
    "classe": "Eni",
    "resume": "Soigne 6 PV au lanceur (crit 9)",
    "texte_jeu": "",
-   "icone": "images/sorts/mot-curatif.png"
+   "icone": "images/sorts/mot-curatif.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 2,
+    "critiques": 0
+   }
   },
   {
    "id": 22,
@@ -3720,7 +3930,12 @@
    "classe": "Eni",
    "resume": "Soigne 7 PV (crit 9)",
    "texte_jeu": "",
-   "icone": "images/sorts/mot-soignant.png"
+   "icone": "images/sorts/mot-soignant.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 13,
+    "critiques": 0
+   }
   },
   {
    "id": 23,
@@ -3783,7 +3998,12 @@
    "classe": "Eni",
    "resume": "+1 PA durable sur la cible",
    "texte_jeu": "Effet : +1 PA\nUtilisation : Renouvelable 3 tours (peut être à nouveau lancé si désenvouté).",
-   "icone": "images/sorts/mot-stimulant.png"
+   "icone": "images/sorts/mot-stimulant.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 7,
+    "critiques": 0
+   }
   },
   {
    "id": 24,
@@ -3884,7 +4104,12 @@
    "classe": "Eni",
    "resume": "Soigne 10 PV ; le lanceur perd 9 PV feu",
    "texte_jeu": "Effet : Le lanceur subit 9feu, Soigne la cible de 10 PDV\nCritique : Le lanceur subit 7feu, Soigne la cible de 12 PDV",
-   "icone": "images/sorts/mot-de-sacrifice.png"
+   "icone": "images/sorts/mot-de-sacrifice.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 5,
+    "critiques": 0
+   }
   },
   {
    "id": 25,
@@ -3949,7 +4174,12 @@
    "classe": "Eni",
    "resume": "Soigne 10 PV en zone (crit 15)",
    "texte_jeu": "Effet : Soigne 10 PDV.\nCritique : Soigne 15 PDV.\nCible : Tout personnage dans la zone est affecté.",
-   "icone": "images/sorts/mot-revitalisant.png"
+   "icone": "images/sorts/mot-revitalisant.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 2,
+    "critiques": 0
+   }
   },
   {
    "id": 26,
@@ -4046,7 +4276,12 @@
    "classe": "Sacri",
    "resume": "7 dégâts air (crit 10) et échange de place avec la cible",
    "texte_jeu": "",
-   "icone": "images/sorts/assaut.png"
+   "icone": "images/sorts/assaut.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 121,
+    "critiques": 0
+   }
   },
   {
    "id": 27,
@@ -4087,7 +4322,12 @@
    "classe": "Sacri",
    "resume": "Attire la cible de 3 cases",
    "texte_jeu": "",
-   "icone": "images/sorts/attirance.png"
+   "icone": "images/sorts/attirance.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 40,
+    "critiques": 0
+   }
   },
   {
    "id": 28,
@@ -4126,7 +4366,12 @@
    "classe": "Sacri",
    "resume": "Échange de place avec un allié",
    "texte_jeu": "Effet : Change de position avec un de vos alliés.",
-   "icone": "images/sorts/transposition.png"
+   "icone": "images/sorts/transposition.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 98,
+    "critiques": 0
+   }
   },
   {
    "id": 29,
@@ -4227,7 +4472,12 @@
    "classe": "Sacri",
    "resume": "Vole 3 PV terre à un ennemi ou 10 à un allié",
    "texte_jeu": "Effet : Vole 3 terre sur les ennemis, Vole 10 terre sur les alliés.\nCritique : Vole 4 terre sur les ennemis, Vole 15 terre sur les alliés.\nUtilisation : La portée de ce sort ne peut pas être augmentée",
-   "icone": "images/sorts/folie-sanguinaire.png"
+   "icone": "images/sorts/folie-sanguinaire.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 7,
+    "critiques": 0
+   }
   },
   {
    "id": 30,
@@ -4328,7 +4578,12 @@
    "classe": "Sacri",
    "resume": "5 dégâts air (crit 7), +15 % de dégâts air",
    "texte_jeu": "",
-   "icone": "images/sorts/furie.png"
+   "icone": "images/sorts/furie.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 21,
+    "critiques": 0
+   }
   },
   {
    "id": 31,
@@ -4429,7 +4684,12 @@
    "classe": "Feca",
    "resume": "5 dégâts eau + 5 feu, sans ligne de vue",
    "texte_jeu": "Effet : Inflige 5 eau. Inflige 5feu\nCritique : Inflige 8eau. Inflige 8feu\nUtilisation : Ne nécessite pas de ligne de vue.",
-   "icone": "images/sorts/attaque-nuageuse.png"
+   "icone": "images/sorts/attaque-nuageuse.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 28,
+    "critiques": 0
+   }
   },
   {
    "id": 32,
@@ -4530,7 +4790,12 @@
    "classe": "Feca",
    "resume": "+25 % de résistance air et feu, impossible à transposer",
    "texte_jeu": "",
-   "icone": "images/sorts/armure-orageuse.png"
+   "icone": "images/sorts/armure-orageuse.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 9,
+    "critiques": 0
+   }
   },
   {
    "id": 33,
@@ -4631,7 +4896,12 @@
    "classe": "Feca",
    "resume": "+25 % de résistance eau et terre, impossible à porter",
    "texte_jeu": "",
-   "icone": "images/sorts/armure-avalanche.png"
+   "icone": "images/sorts/armure-avalanche.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 8,
+    "critiques": 0
+   }
   },
   {
    "id": 34,
@@ -4688,7 +4958,12 @@
    "classe": "Feca",
    "resume": "La cible ne subit plus de dégâts et ne peut plus être déplacée",
    "texte_jeu": "",
-   "icone": "images/sorts/immunite.png"
+   "icone": "images/sorts/immunite.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 2,
+    "critiques": 0
+   }
   },
   {
    "id": 35,
@@ -4829,7 +5104,12 @@
    "classe": "Feca",
    "resume": "-25 % de dégâts, -15 % de résistance, -20 % d'esquive",
    "texte_jeu": "",
-   "icone": "images/sorts/faiblesse.png"
+   "icone": "images/sorts/faiblesse.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 88,
+    "critiques": 0
+   }
   },
   {
    "id": 36,
@@ -4932,7 +5212,12 @@
    "classe": "Feca",
    "resume": "+20 % de résistance, +20 % de blocage, +30 % contre les zones",
    "texte_jeu": "",
-   "icone": "images/sorts/bouclier-feca.png"
+   "icone": "images/sorts/bouclier-feca.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 20,
+    "critiques": 0
+   }
   },
   {
    "id": 37,
@@ -5033,7 +5318,12 @@
    "classe": "Enu",
    "resume": "Retire 1 PM (crit 2) et 20 % d'esquive",
    "texte_jeu": "",
-   "icone": "images/sorts/maladresse.png"
+   "icone": "images/sorts/maladresse.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 29,
+    "critiques": 1
+   }
   },
   {
    "id": 38,
@@ -5094,7 +5384,12 @@
    "classe": "Enu",
    "resume": "5 dégâts eau (crit 7)",
    "texte_jeu": "",
-   "icone": "images/sorts/lancer-de-pieces.png"
+   "icone": "images/sorts/lancer-de-pieces.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 94,
+    "critiques": 4
+   }
   },
   {
    "id": 39,
@@ -5195,7 +5490,12 @@
    "classe": "Enu",
    "resume": "+1 PM et +20 % d'esquive",
    "texte_jeu": "",
-   "icone": "images/sorts/acceleration.png"
+   "icone": "images/sorts/acceleration.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 45,
+    "critiques": 0
+   }
   },
   {
    "id": 40,
@@ -5296,7 +5596,12 @@
    "classe": "Enu",
    "resume": "10 dégâts eau (crit 15) et retire les effets actifs",
    "texte_jeu": "",
-   "icone": "images/sorts/pelle-fantomatique.png"
+   "icone": "images/sorts/pelle-fantomatique.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 13,
+    "critiques": 0
+   }
   },
   {
    "id": 41,
@@ -5397,7 +5702,12 @@
    "classe": "Enu",
    "resume": "8 dégâts eau + 8 air, sans ligne de vue",
    "texte_jeu": "Effet : Inflige 8eau. Inflige 8air.\nCritique : Inflige 12eau. Inflige 12air\nUtilisation : Ne nécessite pas de ligne de vue.",
-   "icone": "images/sorts/pelle-massacrante.png"
+   "icone": "images/sorts/pelle-massacrante.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 13,
+    "critiques": 0
+   }
   },
   {
    "id": 42,
@@ -5458,7 +5768,12 @@
    "classe": "Xel",
    "resume": "Retire 1 PA (crit 2)",
    "texte_jeu": "",
-   "icone": "images/sorts/ralentissement.png"
+   "icone": "images/sorts/ralentissement.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 192,
+    "critiques": 5
+   }
   },
   {
    "id": 43,
@@ -5559,7 +5874,12 @@
    "classe": "Xel",
    "resume": "6 dégâts feu (crit 9), 8 sur les invocations",
    "texte_jeu": "Effet : Inflige 6 feu (8 feu contre les invocations)\nCritique : Inflige 9 feu (11 feu contre les invocations)",
-   "icone": "images/sorts/aiguille.png"
+   "icone": "images/sorts/aiguille.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 85,
+    "critiques": 0
+   }
   },
   {
    "id": 44,
@@ -5620,7 +5940,12 @@
    "classe": "Xel",
    "resume": "21 dégâts eau (crit 26)",
    "texte_jeu": "",
-   "icone": "images/sorts/horloge.png"
+   "icone": "images/sorts/horloge.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 12,
+    "critiques": 1
+   }
   },
   {
    "id": 45,
@@ -5717,7 +6042,12 @@
    "classe": "Xel",
    "resume": "Se téléporte et récupère 2 PA",
    "texte_jeu": "Effet : Le Xélor se téléporte à l'endroit ciblé. Il récupère 2 PA après s'être téléporté.\nCritique : Le Xélor récupère 4 PA après s'être téléporté.",
-   "icone": "images/sorts/fuite-du-temps.png"
+   "icone": "images/sorts/fuite-du-temps.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 17,
+    "critiques": 0
+   }
   },
   {
    "id": 46,
@@ -5778,7 +6108,12 @@
    "classe": "Xel",
    "resume": "+2 PA à la cible, 1 tour (crit 3)",
    "texte_jeu": "Effet : La cible gagne 2 PA (son maximum de PA est augmenté de 2 également) (1 tour)\nCritique : La cible gagne 3 PA (son maximum de PA est augmenté de 3 également) (1 tour)\nUtilisation : Une cible ne peut bénéficier que d'un dévouement par tour.",
-   "icone": "images/sorts/devouement.png"
+   "icone": "images/sorts/devouement.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 14,
+    "critiques": 1
+   }
   },
   {
    "id": 47,
@@ -5901,7 +6236,12 @@
    "classe": "Xel",
    "resume": "Insensible au retrait de PA et PM, -20 % d'esquive",
    "texte_jeu": "Effet : Immunise le Xélor contre la perte de PA ou de PM et lui fait perdre 20% de bonus d'esquive.\nUtilisation : Renouvelable 3 tours (peut être à nouveau lancé si désenvouté).",
-   "icone": "images/sorts/momification.png"
+   "icone": "images/sorts/momification.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 5,
+    "critiques": 0
+   }
   },
   {
    "id": 48,
@@ -5928,7 +6268,7 @@
      "moyenne": 7.0,
      "critique": false,
      "cibles": [
-      "lanceur"
+      "tous les combattants"
      ],
      "masque_cible": 0,
      "declencheurs": [],
@@ -5948,7 +6288,7 @@
      "moyenne": 9.0,
      "critique": true,
      "cibles": [
-      "lanceur"
+      "tous les combattants"
      ],
      "masque_cible": 0,
      "declencheurs": [],
@@ -5962,7 +6302,12 @@
    "classe": "Eni",
    "resume": "Soigne 7 PV à tous les combattants, ennemis compris",
    "texte_jeu": "Effet : Soigne 7 PDV.\nCritique : Soigne 9 PDV.\nCible : Tous les combattants.",
-   "icone": "images/sorts/altruisme.png"
+   "icone": "images/sorts/altruisme.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 2,
+    "critiques": 0
+   }
   },
   {
    "id": 49,
@@ -6043,7 +6388,12 @@
    "classe": "Enu",
    "resume": "+30 % de dégâts, +2 PM, insensible au retrait de PM",
    "texte_jeu": "",
-   "icone": "images/sorts/force-de-l-age.png"
+   "icone": "images/sorts/force-de-l-age.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 42,
+    "critiques": 0
+   }
   },
   {
    "id": 50,
@@ -6144,7 +6494,12 @@
    "classe": "Sacri",
    "resume": "25 dégâts terre (crit 30) ; le lanceur perd 8 PV eau",
    "texte_jeu": "Effet : Inflige 25 terre et subit en retour 8eau\nCritique : Inflige 30 terre et subit en retour 4 eau",
-   "icone": "images/sorts/punition.png"
+   "icone": "images/sorts/punition.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 1,
+    "critiques": 0
+   }
   },
   {
    "id": 51,
@@ -6185,7 +6540,12 @@
    "classe": "Osa",
    "resume": "Invoque un tofu très mobile",
    "texte_jeu": "Effet : Invoque un tofu (le tofu fonce vers l'ennemi le plus proche, en cas d'équidistance, il choisit celui ayant le moins de PDV).\nUtilisation : Le lanceur doit pouvoir invoquer, La portée de ce sort ne peut pas être augmentée",
-   "icone": "images/sorts/tofu.png"
+   "icone": "images/sorts/tofu.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 33,
+    "critiques": 0
+   }
   },
   {
    "id": 55,
@@ -6248,7 +6608,12 @@
    "classe": "Osa",
    "resume": "Permet une invocation de plus",
    "texte_jeu": "",
-   "icone": "images/sorts/benediction-animale.png"
+   "icone": "images/sorts/benediction-animale.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 2,
+    "critiques": 0
+   }
   },
   {
    "id": 57,
@@ -6309,7 +6674,12 @@
    "classe": "Osa",
    "resume": "15 dégâts terre (crit 20), vise les invocations",
    "texte_jeu": "",
-   "icone": "images/sorts/fouet.png"
+   "icone": "images/sorts/fouet.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 61,
@@ -6370,7 +6740,12 @@
    "classe": "Osa",
    "resume": "3 dégâts feu (crit 4), sans ligne de vue",
    "texte_jeu": "Effet : Inflige 3 feu\nCritique : inflige 4feu\nUtilisation : Ne nécessite pas de ligne de vue.",
-   "icone": "images/sorts/corbeau.png"
+   "icone": "images/sorts/corbeau.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 189,
+    "critiques": 0
+   }
   },
   {
    "id": 63,
@@ -6471,7 +6846,12 @@
    "classe": "Sram",
    "resume": "9 dégâts air (crit 14), repousse de 3 cases",
    "texte_jeu": "",
-   "icone": "images/sorts/coup-sournois.png"
+   "icone": "images/sorts/coup-sournois.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 34,
+    "critiques": 0
+   }
   },
   {
    "id": 65,
@@ -6513,7 +6893,12 @@
    "classe": "Sram",
    "resume": "Fait tourner la cible, pratique pour frapper dans le dos",
    "texte_jeu": "Effet : Tourne le regard de la cible.",
-   "icone": "images/sorts/diversion.png"
+   "icone": "images/sorts/diversion.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 16,
+    "critiques": 0
+   }
   },
   {
    "id": 67,
@@ -6554,7 +6939,12 @@
    "classe": "Sram",
    "resume": "Repousse d'une case",
    "texte_jeu": "",
-   "icone": "images/sorts/peur.png"
+   "icone": "images/sorts/peur.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 34,
+    "critiques": 0
+   }
   },
   {
    "id": 69,
@@ -6593,7 +6983,12 @@
    "classe": "Sram",
    "resume": "Invoque une copie du Sram",
    "texte_jeu": "Effet : Invoque un double (un double se dirige vers l'ennemi le plus proche, en cas d'équidistance, il choisit celui ayant le moins de PDV).\nTemps de relance : Commun aux Srams de l'équipe.\nUtilisation : Le lanceur doit pouvoir invoquer, La portée de ce sort ne peut pas être augmentée",
-   "icone": "images/sorts/double.png"
+   "icone": "images/sorts/double.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 14,
+    "critiques": 0
+   }
   },
   {
    "id": 71,
@@ -6694,7 +7089,12 @@
    "classe": "Sram",
    "resume": "Vole 6 PV eau (crit 8)",
    "texte_jeu": "Effet : Vole 6 PDV eau (Vole 8 PDV eau aux invocations)\nCritique : Vole 8 PDV eau (Vole 11 eau aux invocations)\nUtilisation : La portée de ce sort ne peut pas être augmentée",
-   "icone": "images/sorts/vol-de-vie.png"
+   "icone": "images/sorts/vol-de-vie.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 73,
@@ -6795,7 +7195,12 @@
    "classe": "Sram",
    "resume": "11 dégâts eau + 11 air",
    "texte_jeu": "",
-   "icone": "images/sorts/attaque-mortelle.png"
+   "icone": "images/sorts/attaque-mortelle.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 75,
@@ -6856,7 +7261,12 @@
    "classe": "Sadi",
    "resume": "11 dégâts terre (crit 15)",
    "texte_jeu": "",
-   "icone": "images/sorts/ronce.png"
+   "icone": "images/sorts/ronce.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 71,
+    "critiques": 2
+   }
   },
   {
    "id": 79,
@@ -6919,7 +7329,12 @@
    "classe": "Sadi",
    "resume": "Permet une poupée de plus",
    "texte_jeu": "",
-   "icone": "images/sorts/savoir-poupesque.png"
+   "icone": "images/sorts/savoir-poupesque.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 3,
+    "critiques": 0
+   }
   },
   {
    "id": 83,
@@ -6962,7 +7377,12 @@
    "classe": "Sadi",
    "resume": "8 dégâts terre à tous autour d'une invocation alliée",
    "texte_jeu": "Effet : Inflige 8 terre\nCible : Vous devez choisir une invocation alliée à partir de laquelle le tremblement va se lancer, il affecte tous les combattants dans la zone.\nUtilisation : 1 lancer max par tour",
-   "icone": "images/sorts/tremblement.png"
+   "icone": "images/sorts/tremblement.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 40,
+    "critiques": 0
+   }
   },
   {
    "id": 85,
@@ -7025,7 +7445,12 @@
    "classe": "Sadi",
    "resume": "13 dégâts feu à une poupée ennemie, ou vole 13 PV à une alliée",
    "texte_jeu": "Effet : Inflige 13 feu sur les invocations ennemies. Vole 13 PDV feu sur les invocations alliées.",
-   "icone": "images/sorts/sacrifice-poupesque.png"
+   "icone": "images/sorts/sacrifice-poupesque.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 109,
@@ -7066,7 +7491,12 @@
    "classe": "Sadi",
    "resume": "Invoque une poupée qui retire des PA",
    "texte_jeu": "Effet : Invoque une folle (La folle se dirige vers l'ennemi le plus proche, en cas d'équidistance, elle choisit celui ayant le moins de PDV).\nUtilisation : Le lanceur doit pouvoir invoquer, La portée de ce sort ne peut pas être augmentée",
-   "icone": "images/sorts/la-folle.png"
+   "icone": "images/sorts/la-folle.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 20,
+    "critiques": 0
+   }
   },
   {
    "id": 110,
@@ -7107,7 +7537,12 @@
    "classe": "Osa",
    "resume": "Invoque un bouftou de mêlée",
    "texte_jeu": "Effet : Invoque un bouftou (le bouftou charge l'ennemi le plus proche, en cas d'équidistance, il choisit celui ayant le moins de PDV).\nUtilisation : Le lanceur doit pouvoir invoquer, La portée de ce sort ne peut pas être augmentée",
-   "icone": "images/sorts/bouftou.png"
+   "icone": "images/sorts/bouftou.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 12,
+    "critiques": 0
+   }
   },
   {
    "id": 111,
@@ -7148,7 +7583,12 @@
    "classe": "Osa",
    "resume": "Invoque un prespic",
    "texte_jeu": "Effet : Invoque un prespic (le prespic charge l'ennemi le plus proche, en cas d'équidistance, il choisit celui ayant le moins de PDV).\nUtilisation : Le lanceur doit pouvoir invoquer, La portée de ce sort ne peut pas être augmentée",
-   "icone": "images/sorts/prespic.png"
+   "icone": "images/sorts/prespic.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 3,
+    "critiques": 0
+   }
   },
   {
    "id": 112,
@@ -7189,7 +7629,12 @@
    "classe": "Sadi",
    "resume": "Invoque une poupée qui retient l'ennemi",
    "texte_jeu": "Effet : Invoque une bloqueuse (la bloqueuse charge l'ennemi le plus proche, en cas d'équidistance, elle choisit celui ayant le moins de PDV).\nUtilisation : Le lanceur doit pouvoir invoquer, La portée de ce sort ne peut pas être augmentée",
-   "icone": "images/sorts/la-bloqueuse.png"
+   "icone": "images/sorts/la-bloqueuse.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 19,
+    "critiques": 0
+   }
   },
   {
    "id": 126,
@@ -7228,7 +7673,12 @@
    "classe": "Panda",
    "resume": "Porte un combattant, qui ne peut plus être visé ni attaquer",
    "texte_jeu": "Effet : Porte la cible. Celle-ci n'est plus ciblable par aucun effets (mais subit les effets de zone), en contrepartie, elle ne peut plus lancer de sort ou frapper avec une arme.",
-   "icone": "images/sorts/karcham.png"
+   "icone": "images/sorts/karcham.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 25,
+    "critiques": 0
+   }
   },
   {
    "id": 127,
@@ -7287,7 +7737,12 @@
    "classe": "Panda",
    "resume": "Lance l'ennemi porté : 12 dégâts neutres",
    "texte_jeu": "Effet : Lance (en ligne droite) l'ennemi porté, la chute lui inflige 12 dégâts neutre.",
-   "icone": "images/sorts/karzam.png"
+   "icone": "images/sorts/karzam.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 128,
@@ -7352,7 +7807,12 @@
    "classe": "Panda",
    "resume": "7 dégâts feu en zone (crit 11)",
    "texte_jeu": "",
-   "icone": "images/sorts/flasque-explosive.png"
+   "icone": "images/sorts/flasque-explosive.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 16,
+    "critiques": 1
+   }
   },
   {
    "id": 129,
@@ -7417,7 +7877,12 @@
    "classe": "Panda",
    "resume": "12 dégâts terre (crit 16) en zone",
    "texte_jeu": "",
-   "icone": "images/sorts/pandatak.png"
+   "icone": "images/sorts/pandatak.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 16,
+    "critiques": 0
+   }
   },
   {
    "id": 130,
@@ -7476,7 +7941,12 @@
    "classe": "Panda",
    "resume": "Cible impossible à déplacer, +40 % de blocage",
    "texte_jeu": "",
-   "icone": "images/sorts/stabilisation.png"
+   "icone": "images/sorts/stabilisation.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 131,
@@ -7543,7 +8013,12 @@
    "classe": "Panda",
    "resume": "9 dégâts feu (crit 13), seulement sous Picole",
    "texte_jeu": "Effet : Inflige 9 feu\nCritique : Inflige 13 feu\nUtilisation : Nécessite que le lanceur soit sous l'effet du sort Picole pour pouvoir être utilisé.",
-   "icone": "images/sorts/souffle-alcoolise.png"
+   "icone": "images/sorts/souffle-alcoolise.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 14,
+    "critiques": 0
+   }
   },
   {
    "id": 132,
@@ -7582,7 +8057,12 @@
    "classe": "Panda",
    "resume": "Lance l'allié porté en ligne droite",
    "texte_jeu": "Effet : Lance (en ligne droite) l'allié porté.",
-   "icone": "images/sorts/chamrak.png"
+   "icone": "images/sorts/chamrak.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 14,
+    "critiques": 0
+   }
   },
   {
    "id": 133,
@@ -7647,7 +8127,12 @@
    "classe": "Eni",
    "resume": "Rend 3 PV au début de chaque tour (crit 5)",
    "texte_jeu": "Effet : Régénère de 3 PDV au début de son tour.\nCritique : Régénère 5 PDV au début de son tour.",
-   "icone": "images/sorts/mot-de-regeneration.png"
+   "icone": "images/sorts/mot-de-regeneration.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 134,
@@ -7674,7 +8159,7 @@
      "moyenne": 3.0,
      "critique": true,
      "cibles": [
-      "lanceur"
+      "tous les combattants"
      ],
      "masque_cible": 0,
      "declencheurs": [
@@ -7696,7 +8181,7 @@
      "moyenne": 2.0,
      "critique": false,
      "cibles": [
-      "lanceur"
+      "tous les combattants"
      ],
      "masque_cible": 0,
      "declencheurs": [
@@ -7712,7 +8197,12 @@
    "classe": "Eca",
    "resume": "Tous les combattants perdent 2 PV par PA dépensé, 1 tour",
    "texte_jeu": "Effet : Empoisonne la cible : inflige 2 dommages par PA utilisé (1 tour).\nCritique : Empoisonne la cible: inflige 3 dommages par PA utilisé (1 tour).\nCible : Tous les combattants.",
-   "icone": "images/sorts/roulette.png"
+   "icone": "images/sorts/roulette.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 3,
+    "critiques": 1
+   }
   },
   {
    "id": 135,
@@ -7751,7 +8241,12 @@
    "classe": "Sacri",
    "resume": "Encaisse les coups d'un allié à sa place, 3 tours",
    "texte_jeu": "Effet : Permet de subir les dommages reçus par l'allié ciblé à sa place en échangeant votre position avec lui. Ne fonctionne pas sur les dégats de pousée, de poison, renvoyés ou auto-infligés (3 tours).",
-   "icone": "images/sorts/sacrifice.png"
+   "icone": "images/sorts/sacrifice.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 136,
@@ -7886,7 +8381,12 @@
    "classe": "Sadi",
    "resume": "Soigne 10 PV et rend invulnérable, mais fait passer le tour",
    "texte_jeu": "Effet : Soigne 10 PDV, et rend immunisé à tous les dégâts.\nEn contrepartie le joueur est pétrifié (ne peut pas attaquer, ni se déplacer)",
-   "icone": "images/sorts/puissance-sylvestre.png"
+   "icone": "images/sorts/puissance-sylvestre.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 3,
+    "critiques": 0
+   }
   },
   {
    "id": 137,
@@ -7947,7 +8447,12 @@
    "classe": "Feca",
    "resume": "9 dégâts eau (crit 12), à 5 cases exactement",
    "texte_jeu": "",
-   "icone": "images/sorts/bulle.png"
+   "icone": "images/sorts/bulle.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 42,
+    "critiques": 2
+   }
   },
   {
    "id": 138,
@@ -8008,7 +8513,12 @@
    "classe": "Feca",
    "resume": "Renvoie à l'attaquant les dégâts de ses sorts",
    "texte_jeu": "Effet : Si des dégâts sont occasionnés au Féca par un sort, ces dégâts sont renvoyés sur le lanceur de sort.",
-   "icone": "images/sorts/rebond.png"
+   "icone": "images/sorts/rebond.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 6,
+    "critiques": 0
+   }
   },
   {
    "id": 139,
@@ -8033,7 +8543,7 @@
      "moyenne": 0,
      "critique": false,
      "cibles": [
-      "lanceur"
+      "tous les combattants"
      ],
      "masque_cible": 0,
      "declencheurs": [],
@@ -8051,7 +8561,7 @@
      "moyenne": 0,
      "critique": false,
      "cibles": [
-      "lanceur"
+      "tous les combattants"
      ],
      "masque_cible": 0,
      "declencheurs": [],
@@ -8065,7 +8575,12 @@
    "classe": "Feca",
    "resume": "Tout le monde est protégé des dégâts et stabilisé",
    "texte_jeu": "Effet : Immunise et stabilise tous les combattants.\nTemps de relance : Commun aux Fécas de l'équipe.",
-   "icone": "images/sorts/treve.png"
+   "icone": "images/sorts/treve.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 6,
+    "critiques": 0
+   }
   },
   {
    "id": 140,
@@ -8104,7 +8619,12 @@
    "classe": "Feca",
    "resume": "Se déplace jusqu'à 5 cases",
    "texte_jeu": "",
-   "icone": "images/sorts/teleportation.png"
+   "icone": "images/sorts/teleportation.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 15,
+    "critiques": 0
+   }
   },
   {
    "id": 141,
@@ -8146,7 +8666,12 @@
    "classe": "Osa",
    "resume": "+6 PA à une invocation alliée, 1 tour",
    "texte_jeu": "Effet : L'invocation ciblée gagne 6 PA (1 tour)\nCible : Invocations alliées.\nUtilisation : Une cible ne peut bénéficier que d'une piqûre motivante par tour.",
-   "icone": "images/sorts/piqure-motivante.png"
+   "icone": "images/sorts/piqure-motivante.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 32,
+    "critiques": 0
+   }
   },
   {
    "id": 142,
@@ -8207,7 +8732,12 @@
    "classe": "Osa",
    "resume": "Protège une invocation alliée 1 tour, +20 % de blocage",
    "texte_jeu": "Effet : Immunise la cible (1 tour), Blocage +20% (4 tours).\nCible : Invocations alliées.",
-   "icone": "images/sorts/carapace.png"
+   "icone": "images/sorts/carapace.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 143,
@@ -8248,7 +8778,12 @@
    "classe": "Osa",
    "resume": "Invoque un craqueleur solide",
    "texte_jeu": "Effet : Invoque un craqueleur (le craqueleur charge l'ennemi le plus proche, en cas d'équidistance, il choisit celui ayant le moins de PDV).\nTemps de relance : Commun aux Osamodas de l'équipe.",
-   "icone": "images/sorts/craqueleur.png"
+   "icone": "images/sorts/craqueleur.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 26,
+    "critiques": 0
+   }
   },
   {
    "id": 144,
@@ -8293,7 +8828,12 @@
    "classe": "Osa",
    "resume": "Critiques garantis pour les invocations alliées, 1 tour",
    "texte_jeu": "Effet : +100% aux coups critiques (1 tour)\nCible : Invocations alliées.",
-   "icone": "images/sorts/cri-de-l-ours.png"
+   "icone": "images/sorts/cri-de-l-ours.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 7,
+    "critiques": 0
+   }
   },
   {
    "id": 145,
@@ -8332,7 +8872,12 @@
    "classe": "Enu",
    "resume": "Rend la cible invisible 2 tours",
    "texte_jeu": "Effet : La cible devient invisible (2 tours).",
-   "icone": "images/sorts/taniere-des-roches.png"
+   "icone": "images/sorts/taniere-des-roches.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 1,
+    "critiques": 0
+   }
   },
   {
    "id": 147,
@@ -8453,7 +8998,12 @@
    "classe": "Enu",
    "resume": "Bloque les déplacements, -40 % de blocage, mais rend 30 PV à la cible",
    "texte_jeu": "Effet : Immobilise, diminue le blocage de 40%, soigne de 30 PDV\nCritique : Immobilise, diminue le blocage de 60%",
-   "icone": "images/sorts/corruption.png"
+   "icone": "images/sorts/corruption.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 2,
+    "critiques": 0
+   }
   },
   {
    "id": 148,
@@ -8554,7 +9104,12 @@
    "classe": "Enu",
    "resume": "16 dégâts terre (crit 20) et vole 1 PM",
    "texte_jeu": "",
-   "icone": "images/sorts/fossilisation.png"
+   "icone": "images/sorts/fossilisation.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 28,
+    "critiques": 1
+   }
   },
   {
    "id": 149,
@@ -8581,7 +9136,7 @@
      "moyenne": 2.0,
      "critique": false,
      "cibles": [
-      "lanceur"
+      "tous les combattants"
      ],
      "masque_cible": 0,
      "declencheurs": [],
@@ -8601,7 +9156,7 @@
      "moyenne": 20.0,
      "critique": false,
      "cibles": [
-      "lanceur"
+      "tous les combattants"
      ],
      "masque_cible": 0,
      "declencheurs": [],
@@ -8615,7 +9170,12 @@
    "classe": "Enu",
    "resume": "Tous les combattants : -2 PM pendant 2 tours, -20 % d'esquive",
    "texte_jeu": "Effet : -2 PM (2 tours), Esquive -20% (1 tour).\nCible : Tous les combattants.",
-   "icone": "images/sorts/maladresse-de-masse.png"
+   "icone": "images/sorts/maladresse-de-masse.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 4,
+    "critiques": 0
+   }
   },
   {
    "id": 150,
@@ -8736,7 +9296,12 @@
    "classe": "Xel",
    "resume": "+30 % de renvoi sur la cible, 50 % sur soi",
    "texte_jeu": "Effet : La cible gagne 30% de renvoi des dégâts, 50 % si le Xélor le lance sur lui-même.\nCritique : Le Xélor récupère 2 PA après avoir lancé contre.",
-   "icone": "images/sorts/contre.png"
+   "icone": "images/sorts/contre.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 5,
+    "critiques": 0
+   }
   },
   {
    "id": 151,
@@ -8775,7 +9340,12 @@
    "classe": "Sram",
    "resume": "Lanceur invisible 3 tours",
    "texte_jeu": "Effet : Rend le lanceur invisible (3 tours).",
-   "icone": "images/sorts/invisibilite.png"
+   "icone": "images/sorts/invisibilite.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 1,
+    "critiques": 0
+   }
   },
   {
    "id": 152,
@@ -8814,7 +9384,12 @@
    "classe": "Sram",
    "resume": "Allié invisible 2 tours",
    "texte_jeu": "Effet : La cible devient invisible (2 tours).\nTemps de relance : Commun aux Srams de l'équipe.\nUtilisation : La portée de ce sort ne peut pas être augmentée",
-   "icone": "images/sorts/invisibilite-d-autrui.png"
+   "icone": "images/sorts/invisibilite-d-autrui.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 153,
@@ -8879,7 +9454,12 @@
    "classe": "Sram",
    "resume": "Nuage qui cache ses occupants 2 tours",
    "texte_jeu": "Effet : Crée une zone de brume qui dissimule ceux qui y sont aux yeux des autres (2 tours).\nCritique : La brume dure un tour de plus (3 tours).",
-   "icone": "images/sorts/brume.png"
+   "icone": "images/sorts/brume.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 6,
+    "critiques": 0
+   }
   },
   {
    "id": 154,
@@ -8920,7 +9500,18 @@
    "classe": "Sram",
    "resume": "Piège : 80 dégâts neutres à qui marche dessus",
    "texte_jeu": "Effet : Place un piège mortel sur une case. Un personnage qui marche dessus subit 80 dégâts neutre.\nUtilisation : La portée de ce sort ne peut pas être augmentée",
-   "icone": "images/sorts/piege-mortel.png"
+   "icone": "images/sorts/piege-mortel.png",
+   "effets_indirects": {
+    "declencheur": "un combattant marche sur le piège",
+    "degats": 80,
+    "degats_critique": 200,
+    "element": "neutre"
+   },
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 1,
+    "critiques": 0
+   }
   },
   {
    "id": 155,
@@ -8985,7 +9576,12 @@
    "classe": "Xel",
    "resume": "11 dégâts feu en zone (crit 15)",
    "texte_jeu": "",
-   "icone": "images/sorts/poussiere-temporelle.png"
+   "icone": "images/sorts/poussiere-temporelle.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 18,
+    "critiques": 0
+   }
   },
   {
    "id": 156,
@@ -9086,7 +9682,12 @@
    "classe": "Xel",
    "resume": "6 dégâts feu (crit 10) et vole 1 PA",
    "texte_jeu": "",
-   "icone": "images/sorts/vol-du-temps.png"
+   "icone": "images/sorts/vol-du-temps.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 43,
+    "critiques": 1
+   }
   },
   {
    "id": 157,
@@ -9127,7 +9728,12 @@
    "classe": "Xel",
    "resume": "Invoque un cadran qui renvoie les sorts",
    "texte_jeu": "Effet : Invoque un Cadran qui renvoie les dommages des sorts qui lui sont envoyés (mais est fragile contre les armes), il ne gêne pas les lignes de vues de son invocateur\nTemps de relance : Commun aux Xélors de l'équipe.",
-   "icone": "images/sorts/cadran-de-xelor.png"
+   "icone": "images/sorts/cadran-de-xelor.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 2,
+    "critiques": 0
+   }
   },
   {
    "id": 158,
@@ -9188,7 +9794,12 @@
    "classe": "Eca",
    "resume": "+1 PO et rend visibles les invisibles",
    "texte_jeu": "",
-   "icone": "images/sorts/perception.png"
+   "icone": "images/sorts/perception.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 159,
@@ -9253,7 +9864,12 @@
    "classe": "Eca",
    "resume": "1D8+7 dégâts air (crit 2D8+7)",
    "texte_jeu": "",
-   "icone": "images/sorts/loterie.png"
+   "icone": "images/sorts/loterie.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 160,
@@ -9298,7 +9914,12 @@
    "classe": "Eca",
    "resume": "Tout le monde autour, lanceur compris, passe son tour",
    "texte_jeu": "Effet : Pétrifie tous les combattants autour de l'Écaflip et l'Écaflip lui-même. Un personnage pétrifié passe son tour (1 tour).",
-   "icone": "images/sorts/fascination.png"
+   "icone": "images/sorts/fascination.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 3,
+    "critiques": 0
+   }
   },
   {
    "id": 161,
@@ -9379,7 +10000,12 @@
    "classe": "Eni",
    "resume": "Lanceur invisible 1 tour, soin de 6 PV maintenant puis à chaque tour",
    "texte_jeu": "Effet : Le lanceur devient invisible (1 tour), régénère 6 PDV immédiatement et 6 PDV au début de son tour (2 tours)",
-   "icone": "images/sorts/mot-d-effacement.png"
+   "icone": "images/sorts/mot-d-effacement.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 162,
@@ -9420,7 +10046,12 @@
    "classe": "Eni",
    "resume": "Retire les effets actifs de la cible",
    "texte_jeu": "",
-   "icone": "images/sorts/mot-de-jouvence.png"
+   "icone": "images/sorts/mot-de-jouvence.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 163,
@@ -9521,7 +10152,12 @@
    "classe": "Eni",
    "resume": "+10 PV max aux alliés ; le lanceur perd 35 PV feu",
    "texte_jeu": "Effet : Augmente le total de point de vie des alliés de 10, subit en retour 35 feu\nCritique : Augmente le total de point de vie des alliés de 12, subit en retour 30 feu",
-   "icone": "images/sorts/mot-de-torture.png"
+   "icone": "images/sorts/mot-de-torture.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 164,
@@ -9582,7 +10218,12 @@
    "classe": "Iop",
    "resume": "Retire 20 % des PV actuels (crit 25 %)",
    "texte_jeu": "Effet : Fait perdre 20% de ses PDV à la cible neutre\nCritique : Fait perdre 25% de ses PDV à la cible neutre",
-   "icone": "images/sorts/couper.png"
+   "icone": "images/sorts/couper.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 67,
+    "critiques": 1
+   }
   },
   {
    "id": 165,
@@ -9695,7 +10336,12 @@
    "classe": "Iop",
    "resume": "22 dégâts feu (crit 28), -40 % d'esquive",
    "texte_jeu": "",
-   "icone": "images/sorts/colere-de-iop.png"
+   "icone": "images/sorts/colere-de-iop.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 166,
@@ -9760,7 +10406,12 @@
    "classe": "Iop",
    "resume": "10 dégâts terre (crit 15) en zone",
    "texte_jeu": "",
-   "icone": "images/sorts/epee-celeste.png"
+   "icone": "images/sorts/epee-celeste.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 5,
+    "critiques": 0
+   }
   },
   {
    "id": 167,
@@ -9821,7 +10472,12 @@
    "classe": "Iop",
    "resume": "+15 % de dégâts sur la cible, 1 tour (2 cumuls max)",
    "texte_jeu": "Effet : La cible gagne +15% (tous éléments) (1 tour).\nCritique : La cible gagne +20% (tous éléments) (1 tour).\nUtilisation : La cible ne peut bénéficier que de 2 amplifications par tour, La portée de ce sort ne peut pas être augmentée",
-   "icone": "images/sorts/amplification.png"
+   "icone": "images/sorts/amplification.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 9,
+    "critiques": 0
+   }
   },
   {
    "id": 168,
@@ -9922,7 +10578,12 @@
    "classe": "Cra",
    "resume": "5 dégâts air (crit 7), repousse de 2 cases",
    "texte_jeu": "",
-   "icone": "images/sorts/fleche-de-recul.png"
+   "icone": "images/sorts/fleche-de-recul.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 22,
+    "critiques": 0
+   }
   },
   {
    "id": 169,
@@ -9987,7 +10648,12 @@
    "classe": "Cra",
    "resume": "Zone : prend 25 % de bonus de dégâts aux cibles pour 1 tour",
    "texte_jeu": "Effet : Vole 25% de bonus aux dégâts (tous éléments) (1 tour)\nCritique : Vole 40% de bonus aux dégâts (tous éléments) (1 tour)\nTemps de relance : Commun aux Crâs de l'équipe.",
-   "icone": "images/sorts/fleche-absorbante.png"
+   "icone": "images/sorts/fleche-absorbante.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 7,
+    "critiques": 3
+   }
   },
   {
    "id": 170,
@@ -10088,7 +10754,12 @@
    "classe": "Cra",
    "resume": "4 dégâts air (crit 6), bloque les déplacements 1 tour",
    "texte_jeu": "Effet : Inflige 4 air, immobilise la cible (1 tour)\nCritique : Inflige 6 air, immobilise la cible ( 2 tours)",
-   "icone": "images/sorts/tir-tranquilisant.png"
+   "icone": "images/sorts/tir-tranquilisant.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 6,
+    "critiques": 0
+   }
   },
   {
    "id": 171,
@@ -10149,7 +10820,12 @@
    "classe": "Cra",
    "resume": "-1 PO à toute l'équipe adverse, 2 tours",
    "texte_jeu": "Effet : -1 PO (2 tours)\nCritique : -1 PO (3 tours)\nCible : Tous les ennemis",
-   "icone": "images/sorts/tourmente-visuelle.png"
+   "icone": "images/sorts/tourmente-visuelle.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 10,
+    "critiques": 1
+   }
   },
   {
    "id": 173,
@@ -10214,7 +10890,12 @@
    "classe": "Sadi",
    "resume": "3 dégâts neutres au début du tour, 3 tours",
    "texte_jeu": "Effet : Inflige 3 dégâts neutre à la cible au début de son tour (3 tours).\nCritique : Inflige 4 dégâts neutre à la cible au début de son tour (3 tours).\nUtilisation : Une cible ne peut être empoisonnée qu'une fois par tour.",
-   "icone": "images/sorts/poison.png"
+   "icone": "images/sorts/poison.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 8,
+    "critiques": 0
+   }
   },
   {
    "id": 174,
@@ -10255,7 +10936,12 @@
    "classe": "Sadi",
    "resume": "Invoque une poupée qui explose au contact",
    "texte_jeu": "Effet : Invoque une sacrifiée (la sacrifiée charge l'ennemi le plus proche, en cas d'équidistance, elle choisit celui ayant le moins de PDV).",
-   "icone": "images/sorts/la-sacrifiee.png"
+   "icone": "images/sorts/la-sacrifiee.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 3,
+    "critiques": 0
+   }
   },
   {
    "id": 175,
@@ -10296,7 +10982,12 @@
    "classe": "Sadi",
    "resume": "Invoque un arbre immobile qui bloque le passage",
    "texte_jeu": "Effet : Invoque un Arbre (Immobile et Stabilisé).",
-   "icone": "images/sorts/arbre.png"
+   "icone": "images/sorts/arbre.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 1,
+    "critiques": 0
+   }
   },
   {
    "id": 176,
@@ -10359,7 +11050,12 @@
    "classe": "Sacri",
    "resume": "Soigne 22 PV en échange de 22 PV du lanceur",
    "texte_jeu": "",
-   "icone": "images/sorts/transfert-de-vie.png"
+   "icone": "images/sorts/transfert-de-vie.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 8,
+    "critiques": 0
+   }
   },
   {
    "id": 179,
@@ -10418,7 +11114,12 @@
    "classe": "Panda",
    "resume": "Équipe impossible à déplacer, +20 % de blocage",
    "texte_jeu": "Effet : Donne +20% de Blocage et stabilise toute l'équipe.",
-   "icone": "images/sorts/stabilisation-de-groupe.png"
+   "icone": "images/sorts/stabilisation-de-groupe.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 3,
+    "critiques": 0
+   }
   },
   {
    "id": 204,
@@ -10519,7 +11220,12 @@
    "classe": "Sacri",
    "resume": "7 dégâts terre (crit 12), -15 % de dégâts sur la cible",
    "texte_jeu": "",
-   "icone": "images/sorts/pied-du-sacrieur.png"
+   "icone": "images/sorts/pied-du-sacrieur.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 1,
+    "critiques": 0
+   }
   },
   {
    "id": 407,
@@ -10600,7 +11306,12 @@
    "classe": "Panda",
    "resume": "Rend ivre : +25 % de dégâts feu et +20 % d'esquive",
    "texte_jeu": "Effet : +25% feu, +20% esquive.",
-   "icone": "images/sorts/picole.png"
+   "icone": "images/sorts/picole.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 4,
+    "critiques": 0
+   }
   },
   {
    "id": 408,
@@ -10661,7 +11372,12 @@
    "classe": "Panda",
    "resume": "-30 % de résistance (crit -45 %)",
    "texte_jeu": "",
-   "icone": "images/sorts/coup-de-bambou.png"
+   "icone": "images/sorts/coup-de-bambou.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 17,
+    "critiques": 0
+   }
   },
   {
    "id": 409,
@@ -10722,7 +11438,12 @@
    "classe": "Sacri",
    "resume": "18 dégâts air + 18 terre, seulement sous 25 % de vie",
    "texte_jeu": "Effet : Inflige 18 air et 18 terre\nUtilisation : Un lancer max par tour, Uniquement quand les PDV du Sacrieur sont inférieurs à 25% de son total de PDV. La portée de ce sort ne peut pas être augmentée",
-   "icone": "images/sorts/demence.png"
+   "icone": "images/sorts/demence.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 1,
+    "critiques": 0
+   }
   },
   {
    "id": 442,
@@ -10783,7 +11504,12 @@
    "classe": "Roub",
    "resume": "Vole 6 PV eau (crit 8)",
    "texte_jeu": "Effet : Vole 6 PDV eau (Vole 8 PDV eau aux invocations)\nCritique : Vole 8 PDV eau (Vole 11 PDV eau aux invocations)",
-   "icone": "images/sorts/larcin.png"
+   "icone": "images/sorts/larcin.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 443,
@@ -11004,7 +11730,12 @@
    "classe": "Roub",
    "resume": "6 dégâts feu + 2 air par PA et PM restants, puis vide PA et PM",
    "texte_jeu": "",
-   "icone": "images/sorts/pulsar.png"
+   "icone": "images/sorts/pulsar.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 70,
+    "critiques": 2
+   }
   },
   {
    "id": 444,
@@ -11109,7 +11840,12 @@
    "classe": "Roub",
    "resume": "6 dégâts eau, puis 3 par PM dépensé par la cible",
    "texte_jeu": "Effet : Inflige 6 eau, Inflige 3 eau par PM utilisé par la cible à son prochain tour\nCritique : Inflige 8 eau, Inflige 3 eau par PM utilisé par la cible à son prochain tour",
-   "icone": "images/sorts/cigue.png"
+   "icone": "images/sorts/cigue.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 445,
@@ -11210,7 +11946,12 @@
    "classe": "Roub",
    "resume": "4 dégâts air, le lanceur recule d'une case",
    "texte_jeu": "",
-   "icone": "images/sorts/evasion.png"
+   "icone": "images/sorts/evasion.png",
+   "verification": {
+    "vu_en_combat": false,
+    "utilisations": 0,
+    "critiques": 0
+   }
   },
   {
    "id": 449,
@@ -11269,7 +12010,12 @@
    "classe": "Roub",
    "resume": "Piège une case ou inverse ses effets",
    "texte_jeu": "",
-   "icone": "images/sorts/mauvais-oeil.png"
+   "icone": "images/sorts/mauvais-oeil.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 5,
+    "critiques": 0
+   }
   },
   {
    "id": 450,
@@ -11332,7 +12078,12 @@
    "classe": "Roub",
    "resume": "Permet une bombe de plus",
    "texte_jeu": "",
-   "icone": "images/sorts/arsenal.png"
+   "icone": "images/sorts/arsenal.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 1,
+    "critiques": 0
+   }
   },
   {
    "id": 451,
@@ -11411,7 +12162,12 @@
    "classe": "Roub",
    "resume": "+60 % de résistance, mais très fragile aux zones",
    "texte_jeu": "Effet : Le Roublard créé des images miroir sur sa case, et devient difficile à toucher (il obtient 60% de résistance à tout) mais il subit de plein fouet les sorts de zone (qui sont augmentés de 150%).",
-   "icone": "images/sorts/evanescence.png"
+   "icone": "images/sorts/evanescence.png",
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 1,
+    "critiques": 0
+   }
   },
   {
    "id": 452,
@@ -11438,7 +12194,7 @@
      "cibles": [
       "lanceur"
      ],
-     "masque_cible": 65536,
+     "masque_cible": 0,
      "declencheurs": [],
      "zone": {
       "forme": 32767,
@@ -11450,7 +12206,19 @@
    "classe": "Roub",
    "resume": "Au choix, 2 tours : +60 % de dégâts ou +60 % de résistance, l'inverse pour l'autre",
    "texte_jeu": "Effet : La feinte défensive augmente les résistances de 60% et baisse les dommages d'autant. La feinte offensive augmente les dommages de 60% et baisse les résistances d'autant. (2 tours)",
-   "icone": "images/sorts/feinte.png"
+   "icone": "images/sorts/feinte.png",
+   "effets_indirects": {
+    "choix": [
+     "+60 % dégâts et -60 % résistance",
+     "+60 % résistance et -60 % dégâts"
+    ],
+    "duree": 2
+   },
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 23,
+    "critiques": 0
+   }
   },
   {
    "id": 456,
@@ -11491,7 +12259,20 @@
    "classe": "Roub",
    "resume": "Bombe de 12 PV : 15 dégâts feu à 2 cases en explosant",
    "texte_jeu": "Effet : Le Roublard invoque une bombe disposant de 12 PDV, qui s'auto-inflige 2 dégâts par tour. Quand la bombe meurt, elle explose ce qui inflige 15 feu (2 cases autour d'elle).\nUtilisation : Le lanceur doit pouvoir invoquer, La portée de ce sort ne peut pas être augmentée",
-   "icone": "images/sorts/bombe-incendiaire.png"
+   "icone": "images/sorts/bombe-incendiaire.png",
+   "effets_indirects": {
+    "declencheur": "mort de la bombe",
+    "degats": 15,
+    "element": "feu",
+    "rayon": 2,
+    "pv_bombe": 12,
+    "perte_pv_par_tour": 2
+   },
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 2,
+    "critiques": 0
+   }
   },
   {
    "id": 457,
@@ -11532,7 +12313,22 @@
    "classe": "Roub",
    "resume": "Bombe de 12 PV : 4 dégâts eau, -2 PA et -1 PM en explosant",
    "texte_jeu": "Effet : Le Roublard invoque une bombe disposant de 12 PDV, qui s'auto-inflige 2 dégâts par tour. Quand la bombe meurt, elle explose provoquant une perte de 2 PA, 1 PM et inflige 4 eau (2 cases autour d'elle).\nUtilisation : Le lanceur doit pouvoir invoquer, La portée de ce sort ne peut pas être augmentée",
-   "icone": "images/sorts/bombe-a-eau.png"
+   "icone": "images/sorts/bombe-a-eau.png",
+   "effets_indirects": {
+    "declencheur": "mort de la bombe",
+    "degats": 4,
+    "element": "eau",
+    "retrait_pa": 2,
+    "retrait_pm": 1,
+    "rayon": 2,
+    "pv_bombe": 12,
+    "perte_pv_par_tour": 2
+   },
+   "verification": {
+    "vu_en_combat": true,
+    "utilisations": 1,
+    "critiques": 0
+   }
   }
  ],
  "invocations": [
@@ -11598,7 +12394,12 @@
        },
        "duree": 0
       }
-     ]
+     ],
+     "verification": {
+      "vu_en_combat": true,
+      "utilisations": 22,
+      "critiques": 1
+     }
     }
    ]
   },
@@ -11704,7 +12505,12 @@
        },
        "duree": 0
       }
-     ]
+     ],
+     "verification": {
+      "vu_en_combat": true,
+      "utilisations": 4,
+      "critiques": 0
+     }
     }
    ]
   },
@@ -11770,7 +12576,12 @@
        },
        "duree": 0
       }
-     ]
+     ],
+     "verification": {
+      "vu_en_combat": true,
+      "utilisations": 133,
+      "critiques": 7
+     }
     }
    ]
   },
@@ -11856,7 +12667,12 @@
        },
        "duree": 0
       }
-     ]
+     ],
+     "verification": {
+      "vu_en_combat": true,
+      "utilisations": 23,
+      "critiques": 1
+     }
     }
    ]
   },
@@ -11974,7 +12790,12 @@
        },
        "duree": 0
       }
-     ]
+     ],
+     "verification": {
+      "vu_en_combat": true,
+      "utilisations": 1,
+      "critiques": 0
+     }
     }
    ]
   },
@@ -12080,7 +12901,12 @@
        },
        "duree": 0
       }
-     ]
+     ],
+     "verification": {
+      "vu_en_combat": true,
+      "utilisations": 104,
+      "critiques": 0
+     }
     }
    ]
   },

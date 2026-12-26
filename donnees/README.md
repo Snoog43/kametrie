@@ -9,10 +9,11 @@ Extraites du client Arena Returns 2.84 (décembre 2026).
 
 - `valeurs` : `[8]` = 8 fixe, `[4, 4, 3]` = 4D4+3. `moyenne` est déjà calculée.
 - `critique` : l'effet s'applique sur un coup critique, à la place des effets normaux.
-- `cibles` : `tous` (pas de restriction), `lanceur`, `alliés`, `ennemis`, `combattants` (hors invocations), `invocations`.
+- `cibles` : `tous` (pas de restriction sur la cible visée), `tous les combattants` (tout le terrain), `lanceur`, `alliés`, `ennemis`, `combattants` (hors invocations), `invocations`.
 - `duree` : en tours, 0 = immédiat, `combat` = tout le combat.
 - `declencheurs` : l'effet part plus tard (début du tour, par PA utilisé…). Vide = tout de suite.
-- `texte_jeu` : description officielle, vide quand le jeu n'en donne pas. Pour les pièges, les bombes et Feinte, les valeurs ne sont que là.
+- `texte_jeu` : description officielle, vide quand le jeu n'en donne pas. Les valeurs des pièges, des bombes et de Feinte sont dans `effets_indirects`.
+- `verification` : nombre d'utilisations vues en combat réel, critiques à part.
 - Code d'effet sans nom : Guigne, déclencheur 222.
 - `zone.forme` : code brut du client. 1 = une case, 32767 = sans zone ; les autres codes ne sont pas nommés.
 - `degats_moyens` : somme des dégâts directs, hors dégâts au lanceur et effets réservés aux invocations ou aux alliés. Les poisons, les pourcentages de PV et les dégâts par PA ou PM sont dans `effets` seulement.
@@ -35,10 +36,26 @@ Le nombre maximum de sorts par combattant n'a pas été trouvé.
 - PV, PA, PM, initiative, blocage et esquive des 13 classes : lus dans le code du client, identiques au site.
 - Coût : recalculé sur 37 combattants de 8 équipes enregistrées par le jeu, sans écart. Deux de ces équipes ont des classes en double et font exactement 6000 : pas de malus en Élite, alors que l'interface du jeu en mentionne un.
 
-Trois sorts ont des valeurs différentes dans les données et dans le texte du jeu, à tester en combat :
+### Contrôle en combat réel
 
-| Sort | Données | Texte |
-|---|---|---|
-| Larcin | 5 dégâts | 6 dégâts |
-| Couper | 25 % des PV | 20 % des PV |
-| Picole | +20 % feu | +25 % feu |
+Les valeurs ont été comparées aux journaux du jeu du 23 au 26 décembre 2026, soit 106 combats enregistrés.
+
+- 109 sorts sur 130, 9 armes sur 23 et les 6 sorts d'invocation y apparaissent, sans valeur contraire aux données.
+- 865 coups ont été recalculés avec l'équipement, les bonus, les résistances et l'orientation : 812 tombent juste. Les autres viennent surtout d'effets que le journal n'indique pas (Furie, Feinte, Flèche Absorbante).
+- Peu de critiques ont été vus : 25 sorts seulement.
+
+Quand le texte du jeu contredit les données, le combat a donné raison aux données chaque fois qu'il a pu trancher :
+
+| Sort | Données | Texte du jeu | Vu en combat |
+|---|---|---|---|
+| Couper | 25 % des PV, critique 35 % | 20 %, critique 25 % | 51 coups à 25 %, 1 critique à 35 % |
+| Picole | +20 % feu | +25 % feu | +20 % (4 fois) |
+| Œil de Taupe | 1 tour | 2 tours | 1 tour (14 fois) |
+| Brume | 3 tours | 2 tours | 3 tours |
+| Pelle Massacrante, critique | 11 + 11 | 12 + 12 | pas vu |
+| Larcin | 5, critique 8 | 6, critique 8 | pas vu |
+
+Pas encore vus en combat, valeurs issues du client seulement :
+
+- Sorts : Épée du destin, Mutilation, Fouet, Vol de vie, Attaque Mortelle, Sacrifice Poupesque, Karzam, Stabilisation, Mot de Régénération, Sacrifice, Carapace, Invisibilité d'Autrui, Perception, Loterie, Mot d'Effacement, Mot de Jouvence, Mot de Torture, Colère de Iop, Larcin, Cigüe, Évasion.
+- Armes : Kwaklame, Lyoda Da, Comète, Arc Scie Clone, Meneuse, Pataflone, Cerberus, Falistos, Kassgoul, Nitruhant, Pelle Melle, Fossoyeuse Infidèle, Lune Rouge, Solote.
