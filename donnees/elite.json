@@ -4,13 +4,31 @@
   "budget": 6000,
   "prix_combattant": 600,
   "combattants_max": 6,
-  "par_classe_max": 2
+  "par_classe_max": 2,
+  "malus_doublon": 0,
+  "cout_combattant": "600 + prix des sorts + prix des objets",
+  "degats": "degats_base * (1 + (bonus_degats_element + bonus_orientation - resistance_element_cible) / 100)",
+  "orientation": {
+   "face": 0,
+   "cote": 20,
+   "dos": 40,
+   "s_applique_aux_zones": false
+  },
+  "degats_neutres": "ignorent bonus et résistances",
+  "poussee_contre_obstacle": "3 dégâts neutres par case non parcourue",
+  "chance_de_tacle": "blocage de l'adversaire - (esquive - 100), en %",
+  "mort_subite_tour": 15,
+  "attaque_mains_nues": {
+   "degats": 5,
+   "critique": 7
+  }
  },
  "sources": {
   "objets": "client (table 250)",
   "sorts": "client (table 220)",
   "invocations": "client (table 300)",
-  "classes": "site Kamétrie, non revérifiées dans le client"
+  "classes": "client (code), identiques au site",
+  "regles": "textes et code du client"
  },
  "classes": [
   {
@@ -22,7 +40,9 @@
    "pm": 3,
    "initiative": 75,
    "blocage": 0,
-   "esquive": 100
+   "esquive": 100,
+   "critique": 0,
+   "icone": "images/classes/cra.png"
   },
   {
    "code": "Eca",
@@ -33,7 +53,9 @@
    "pm": 3,
    "initiative": 70,
    "blocage": 0,
-   "esquive": 100
+   "esquive": 100,
+   "critique": 0,
+   "icone": "images/classes/ecaflip.png"
   },
   {
    "code": "Eni",
@@ -44,7 +66,9 @@
    "pm": 3,
    "initiative": 0,
    "blocage": 0,
-   "esquive": 100
+   "esquive": 100,
+   "critique": 0,
+   "icone": "images/classes/eniripsa.png"
   },
   {
    "code": "Enu",
@@ -55,7 +79,9 @@
    "pm": 3,
    "initiative": 60,
    "blocage": 0,
-   "esquive": 100
+   "esquive": 100,
+   "critique": 0,
+   "icone": "images/classes/enutrof.png"
   },
   {
    "code": "Feca",
@@ -66,7 +92,9 @@
    "pm": 3,
    "initiative": 20,
    "blocage": 60,
-   "esquive": 100
+   "esquive": 100,
+   "critique": 0,
+   "icone": "images/classes/feca.png"
   },
   {
    "code": "Iop",
@@ -77,7 +105,9 @@
    "pm": 3,
    "initiative": 10,
    "blocage": 40,
-   "esquive": 100
+   "esquive": 100,
+   "critique": 0,
+   "icone": "images/classes/iop.png"
   },
   {
    "code": "Osa",
@@ -88,7 +118,9 @@
    "pm": 3,
    "initiative": 40,
    "blocage": 0,
-   "esquive": 100
+   "esquive": 100,
+   "critique": 0,
+   "icone": "images/classes/osamodas.png"
   },
   {
    "code": "Panda",
@@ -99,7 +131,9 @@
    "pm": 3,
    "initiative": 100,
    "blocage": 40,
-   "esquive": 100
+   "esquive": 100,
+   "critique": 0,
+   "icone": "images/classes/pandawa.png"
   },
   {
    "code": "Roub",
@@ -110,7 +144,9 @@
    "pm": 3,
    "initiative": 15,
    "blocage": 0,
-   "esquive": 100
+   "esquive": 100,
+   "critique": 0,
+   "icone": "images/classes/roublard.png"
   },
   {
    "code": "Sacri",
@@ -121,7 +157,9 @@
    "pm": 3,
    "initiative": 90,
    "blocage": 20,
-   "esquive": 100
+   "esquive": 100,
+   "critique": 0,
+   "icone": "images/classes/sacrieur.png"
   },
   {
    "code": "Sadi",
@@ -132,7 +170,9 @@
    "pm": 3,
    "initiative": 30,
    "blocage": 0,
-   "esquive": 100
+   "esquive": 100,
+   "critique": 0,
+   "icone": "images/classes/sadida.png"
   },
   {
    "code": "Sram",
@@ -143,7 +183,9 @@
    "pm": 3,
    "initiative": 50,
    "blocage": 20,
-   "esquive": 100
+   "esquive": 100,
+   "critique": 0,
+   "icone": "images/classes/sram.png"
   },
   {
    "code": "Xel",
@@ -154,7 +196,9 @@
    "pm": 3,
    "initiative": 80,
    "blocage": 0,
-   "esquive": 100
+   "esquive": 100,
+   "critique": 0,
+   "icone": "images/classes/xelor.png"
   }
  ],
  "objets": [
@@ -187,6 +231,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -206,6 +251,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -214,6 +260,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/razielle.png"
   },
   {
@@ -245,6 +292,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -264,6 +312,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -272,6 +321,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/kwaklame.png"
   },
   {
@@ -303,6 +353,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -322,6 +373,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -330,6 +382,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/lyoda-da.png"
   },
   {
@@ -361,6 +414,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -380,6 +434,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -388,6 +443,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/comete.png"
   },
   {
@@ -421,6 +477,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -440,6 +497,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -448,6 +506,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/bashers.png"
   },
   {
@@ -481,6 +540,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -500,6 +560,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -508,6 +569,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/fourbeuses.png"
   },
   {
@@ -541,6 +603,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -560,6 +623,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -568,6 +632,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/rafeuses.png"
   },
   {
@@ -601,6 +666,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -620,6 +686,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -628,6 +695,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/hishantes.png"
   },
   {
@@ -659,6 +727,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -678,6 +747,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -686,6 +756,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/la-corde.png"
   },
   {
@@ -717,6 +788,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -736,6 +808,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -755,6 +828,7 @@
        "lanceur"
       ],
       "masque_cible": 2,
+      "declencheurs": [],
       "zone": {
        "forme": 32767,
        "parametres": []
@@ -774,6 +848,7 @@
        "lanceur"
       ],
       "masque_cible": 2,
+      "declencheurs": [],
       "zone": {
        "forme": 32767,
        "parametres": []
@@ -782,6 +857,7 @@
      }
     ]
    },
+   "texte_jeu": "Effet : Inflige 11 feu et subit en retour 2 feu\nCritique : Inflige 15 feu et subit en retour 2 feu",
    "icone": "images/objets/arc-hidsad.png"
   },
   {
@@ -813,14 +889,16 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
       },
-      "duree": 1
+      "duree": 0
      }
     ]
    },
+   "texte_jeu": "Effet : Inflige 8 eau à la cible et toutes entités de la même classe dans la même équipe.",
    "icone": "images/objets/arc-scie-clone.png"
   },
   {
@@ -854,6 +932,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -873,6 +952,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -881,6 +961,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/arc-ange.png"
   },
   {
@@ -914,6 +995,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -933,6 +1015,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -941,6 +1024,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/celestine.png"
   },
   {
@@ -974,6 +1058,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -982,6 +1067,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/meneuse.png"
   },
   {
@@ -1015,6 +1101,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 1,
        "parametres": []
@@ -1023,6 +1110,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/pataflone.png"
   },
   {
@@ -1056,6 +1144,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 9,
        "parametres": [
@@ -1078,6 +1167,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 9,
        "parametres": [
@@ -1089,6 +1179,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/cerberus.png"
   },
   {
@@ -1122,6 +1213,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 9,
        "parametres": [
@@ -1144,6 +1236,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 9,
        "parametres": [
@@ -1155,6 +1248,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/falistos.png"
   },
   {
@@ -1188,6 +1282,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 9,
        "parametres": [
@@ -1210,6 +1305,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 9,
        "parametres": [
@@ -1221,6 +1317,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/kassgoul.png"
   },
   {
@@ -1254,6 +1351,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 9,
        "parametres": [
@@ -1276,6 +1374,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 9,
        "parametres": [
@@ -1287,6 +1386,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/nitruhant.png"
   },
   {
@@ -1318,6 +1418,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 9,
        "parametres": [
@@ -1340,6 +1441,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 9,
        "parametres": [
@@ -1351,6 +1453,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/pelle-melle.png"
   },
   {
@@ -1382,6 +1485,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 9,
        "parametres": [
@@ -1404,6 +1508,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 9,
        "parametres": [
@@ -1415,6 +1520,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/fossoyeuse-infidele.png"
   },
   {
@@ -1446,6 +1552,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 9,
        "parametres": [
@@ -1468,6 +1575,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 9,
        "parametres": [
@@ -1479,6 +1587,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/lune-rouge.png"
   },
   {
@@ -1510,6 +1619,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 9,
        "parametres": [
@@ -1532,6 +1642,7 @@
        "tous"
       ],
       "masque_cible": 1,
+      "declencheurs": [],
       "zone": {
        "forme": 9,
        "parametres": [
@@ -1543,6 +1654,7 @@
      }
     ]
    },
+   "texte_jeu": "",
    "icone": "images/objets/solote.png"
   },
   {
@@ -1553,6 +1665,7 @@
    "bonus": {
     "ini": -30
    },
+   "texte_jeu": "",
    "icone": "images/objets/chienchien.png"
   },
   {
@@ -1563,6 +1676,7 @@
    "bonus": {
     "ini": 30
    },
+   "texte_jeu": "",
    "icone": "images/objets/chacha.png"
   },
   {
@@ -1573,6 +1687,7 @@
    "bonus": {
     "po": 1
    },
+   "texte_jeu": "",
    "icone": "images/objets/wabbit.png"
   },
   {
@@ -1583,6 +1698,7 @@
    "bonus": {
     "rt": 20
    },
+   "texte_jeu": "",
    "icone": "images/objets/bwak-de-terre.png"
   },
   {
@@ -1593,6 +1709,7 @@
    "bonus": {
     "rf": 20
    },
+   "texte_jeu": "",
    "icone": "images/objets/bwak-de-feu.png"
   },
   {
@@ -1603,6 +1720,7 @@
    "bonus": {
     "ra": 20
    },
+   "texte_jeu": "",
    "icone": "images/objets/bwak-d-air.png"
   },
   {
@@ -1613,6 +1731,7 @@
    "bonus": {
     "re": 20
    },
+   "texte_jeu": "",
    "icone": "images/objets/bwak-d-eau.png"
   },
   {
@@ -1624,6 +1743,7 @@
     "pm": 1,
     "po": 1
    },
+   "texte_jeu": "",
    "icone": "images/objets/moon.png"
   },
   {
@@ -1634,6 +1754,7 @@
    "bonus": {
     "df": 5
    },
+   "texte_jeu": "",
    "icone": "images/objets/cape-tainflam.png"
   },
   {
@@ -1644,6 +1765,7 @@
    "bonus": {
     "de": 5
    },
+   "texte_jeu": "",
    "icone": "images/objets/cape-du-coq-hu.png"
   },
   {
@@ -1657,6 +1779,7 @@
     "de": 15,
     "da": 15
    },
+   "texte_jeu": "",
    "icone": "images/objets/cape-orale.png"
   },
   {
@@ -1667,6 +1790,7 @@
    "bonus": {
     "da": 5
    },
+   "texte_jeu": "",
    "icone": "images/objets/cape-du-tofu-fou.png"
   },
   {
@@ -1680,6 +1804,7 @@
     "de": 25,
     "da": 25
    },
+   "texte_jeu": "",
    "icone": "images/objets/dofusteuse.png"
   },
   {
@@ -1691,6 +1816,7 @@
     "pa": 1,
     "pv": 10
    },
+   "texte_jeu": "",
    "icone": "images/objets/cape-du-wa-wabbit.png"
   },
   {
@@ -1701,6 +1827,7 @@
    "bonus": {
     "pm": 1
    },
+   "texte_jeu": "",
    "icone": "images/objets/la-guenille.png"
   },
   {
@@ -1711,6 +1838,7 @@
    "bonus": {
     "dt": 5
    },
+   "texte_jeu": "",
    "icone": "images/objets/abracapa.png"
   },
   {
@@ -1721,6 +1849,7 @@
    "bonus": {
     "pa": 1
    },
+   "texte_jeu": "",
    "icone": "images/objets/cape-bouffante.png"
   },
   {
@@ -1735,6 +1864,7 @@
     "da": 10,
     "cc": 20
    },
+   "texte_jeu": "",
    "icone": "images/objets/vegacape.png"
   },
   {
@@ -1745,6 +1875,7 @@
    "bonus": {
     "df": 20
    },
+   "texte_jeu": "",
    "icone": "images/objets/coiffe-du-ploukosse.png"
   },
   {
@@ -1755,6 +1886,7 @@
    "bonus": {
     "cc": 5
    },
+   "texte_jeu": "",
    "icone": "images/objets/kritter.png"
   },
   {
@@ -1765,6 +1897,7 @@
    "bonus": {
     "esquive": 20
    },
+   "texte_jeu": "",
    "icone": "images/objets/dora.png"
   },
   {
@@ -1775,6 +1908,7 @@
    "bonus": {
     "dt": 20
    },
+   "texte_jeu": "",
    "icone": "images/objets/dantgoule.png"
   },
   {
@@ -1789,6 +1923,7 @@
     "ra": 10,
     "pv": 10
    },
+   "texte_jeu": "",
    "icone": "images/objets/dragocoiffe.png"
   },
   {
@@ -1802,6 +1937,7 @@
     "re": 25,
     "ra": 10
    },
+   "texte_jeu": "",
    "icone": "images/objets/champo.png"
   },
   {
@@ -1815,6 +1951,7 @@
     "re": 10,
     "ra": 25
    },
+   "texte_jeu": "",
    "icone": "images/objets/clint.png"
   },
   {
@@ -1825,6 +1962,7 @@
    "bonus": {
     "de": 20
    },
+   "texte_jeu": "",
    "icone": "images/objets/caracoiffe.png"
   },
   {
@@ -1835,6 +1973,7 @@
    "bonus": {
     "da": 20
    },
+   "texte_jeu": "",
    "icone": "images/objets/corbacoiffe.png"
   },
   {
@@ -1846,6 +1985,7 @@
     "pa": 1,
     "pv": 10
    },
+   "texte_jeu": "",
    "icone": "images/objets/cheveuleuse.png"
   },
   {
@@ -1856,6 +1996,7 @@
    "bonus": {
     "pv": 40
    },
+   "texte_jeu": "",
    "icone": "images/objets/dofus-emeraude.png"
   },
   {
@@ -1866,6 +2007,7 @@
    "bonus": {
     "cc": 30
    },
+   "texte_jeu": "",
    "icone": "images/objets/dofus-turquoise.png"
   },
   {
@@ -1877,6 +2019,7 @@
     "dt": 30,
     "df": 30
    },
+   "texte_jeu": "",
    "icone": "images/objets/dofus-pourpre.png"
   },
   {
@@ -1891,6 +2034,7 @@
     "da": 15,
     "po": 1
    },
+   "texte_jeu": "",
    "icone": "images/objets/dofus-cawotte.png"
   },
   {
@@ -1901,6 +2045,7 @@
    "bonus": {
     "pm": 2
    },
+   "texte_jeu": "",
    "icone": "images/objets/dofus-vulbis.png"
   },
   {
@@ -1912,6 +2057,7 @@
     "da": 30,
     "de": 30
    },
+   "texte_jeu": "",
    "icone": "images/objets/dofus-des-glaces.png"
   },
   {
@@ -1926,6 +2072,7 @@
     "de": 15,
     "da": 15
    },
+   "texte_jeu": "",
    "icone": "images/objets/coiffe-du-bouftou.png"
   },
   {
@@ -1937,6 +2084,7 @@
     "pv": 5,
     "cc": 10
    },
+   "texte_jeu": "",
    "icone": "images/objets/champcoiffe.png"
   },
   {
@@ -1947,6 +2095,7 @@
    "bonus": {
     "cc": 20
    },
+   "texte_jeu": "",
    "icone": "images/objets/cape-champ-champ.png"
   },
   {
@@ -1958,6 +2107,7 @@
     "po": 1,
     "pv": 10
    },
+   "texte_jeu": "",
    "icone": "images/objets/moskitogalurette.png"
   },
   {
@@ -1969,6 +2119,7 @@
     "po": 1,
     "pv": 10
    },
+   "texte_jeu": "",
    "icone": "images/objets/sac-du-petit-moskito.png"
   },
   {
@@ -1980,6 +2131,7 @@
     "pv": 20,
     "blocage": 20
    },
+   "texte_jeu": "",
    "icone": "images/objets/craquelocape.png"
   },
   {
@@ -1990,6 +2142,7 @@
    "bonus": {
     "renvoi": 35
    },
+   "texte_jeu": "",
    "icone": "images/objets/cape-du-prespic.png"
   },
   {
@@ -2000,6 +2153,7 @@
    "bonus": {
     "renvoi": 20
    },
+   "texte_jeu": "",
    "icone": "images/objets/coiffe-du-prespic.png"
   },
   {
@@ -2011,6 +2165,7 @@
     "blocage": 40,
     "pv": 10
    },
+   "texte_jeu": "",
    "icone": "images/objets/le-casqueleur.png"
   },
   {
@@ -2022,6 +2177,7 @@
     "esquive": 60,
     "po": 1
    },
+   "texte_jeu": "",
    "icone": "images/objets/cape-plumelaches.png"
   },
   {
@@ -2032,6 +2188,7 @@
    "bonus": {
     "blocage": 20
    },
+   "texte_jeu": "",
    "icone": "images/objets/couronne-de-nidhane.png"
   },
   {
@@ -2043,6 +2200,7 @@
     "pm": 1,
     "esquive": 40
    },
+   "texte_jeu": "",
    "icone": "images/objets/tiduc.png"
   },
   {
@@ -2053,6 +2211,7 @@
    "bonus": {
     "blocage": 40
    },
+   "texte_jeu": "",
    "icone": "images/objets/rehokul.png"
   },
   {
@@ -2063,6 +2222,7 @@
    "bonus": {
     "ini": 80
    },
+   "texte_jeu": "",
    "icone": "images/objets/fotome.png"
   },
   {
@@ -2077,6 +2237,7 @@
     "ra": 20,
     "pv": 15
    },
+   "texte_jeu": "",
    "icone": "images/objets/kwoko.png"
   },
   {
@@ -2087,6 +2248,7 @@
    "bonus": {
     "ini": 60
    },
+   "texte_jeu": "",
    "icone": "images/objets/corbaka.png"
   },
   {
@@ -2097,6 +2259,7 @@
    "bonus": {
     "ini": -80
    },
+   "texte_jeu": "",
    "icone": "images/objets/atouin.png"
   },
   {
@@ -2107,6 +2270,7 @@
    "bonus": {
     "ini": -60
    },
+   "texte_jeu": "",
    "icone": "images/objets/abra.png"
   }
  ],
@@ -2139,6 +2303,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -2158,6 +2323,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -2167,6 +2333,7 @@
    ],
    "classe": "Cra",
    "resume": "5 dégâts air (crit 7)",
+   "texte_jeu": "",
    "icone": "images/sorts/fleche-chercheuse.png"
   },
   {
@@ -2197,6 +2364,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -2216,6 +2384,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -2225,6 +2394,7 @@
    ],
    "classe": "Iop",
    "resume": "10 dégâts terre (crit 15)",
+   "texte_jeu": "",
    "icone": "images/sorts/pression.png"
   },
   {
@@ -2255,6 +2425,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -2274,6 +2445,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -2293,6 +2465,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -2312,6 +2485,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -2321,6 +2495,7 @@
    ],
    "classe": "Iop",
    "resume": "10 dégâts air + 5 terre",
+   "texte_jeu": "",
    "icone": "images/sorts/epee-du-destin.png"
   },
   {
@@ -2349,6 +2524,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -2358,6 +2534,7 @@
    ],
    "classe": "Iop",
    "resume": "Saute jusqu'à 2 cases, une fois par tour",
+   "texte_jeu": "Effet : Déplace le personnage\nUtilisation : 1 lancer max par tour, La portée de ce sort ne peut pas être augmentée.",
    "icone": "images/sorts/bond.png"
   },
   {
@@ -2388,6 +2565,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -2407,6 +2585,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -2426,6 +2605,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -2445,6 +2625,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -2454,6 +2635,7 @@
    ],
    "classe": "Iop",
    "resume": "+25 PV et +10 % de résistance, une fois par combat",
+   "texte_jeu": "",
    "icone": "images/sorts/vitalite.png"
   },
   {
@@ -2484,6 +2666,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 2,
       "parametres": [
@@ -2505,6 +2688,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 2,
       "parametres": [
@@ -2516,6 +2700,7 @@
    ],
    "classe": "Iop",
    "resume": "+15 % de dégâts aux combattants de la zone, 1 tour",
+   "texte_jeu": "Effet : Les combattants dans la zone d'effet gagnent + 15% (tous éléments) (1 tour)\nCritique : Les cibles gagnent +20% (tous éléments) (1 tour)\nUtilisation : Les cibles ne peuvent bénéficier que d'un effet guide de bravoure par tour.",
    "icone": "images/sorts/guide-de-bravoure.png"
   },
   {
@@ -2546,6 +2731,7 @@
       "lanceur"
      ],
      "masque_cible": 0,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -2565,6 +2751,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -2574,6 +2761,7 @@
    ],
    "classe": "Iop",
    "resume": "+25 % de dégâts pour le lanceur, qui perd 5 PV air",
+   "texte_jeu": "Effet : + 25% (tous éléments) au lanceur (1 tour). Le lanceur subit 5 air\nUtilisation : 3 lancers max par tour.",
    "icone": "images/sorts/mutilation.png"
   },
   {
@@ -2606,6 +2794,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -2627,6 +2816,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -2648,6 +2838,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -2657,6 +2848,7 @@
    ],
    "classe": "Eca",
    "resume": "3D4 dégâts air, peut aussi soigner la cible de 1D4",
+   "texte_jeu": "",
    "icone": "images/sorts/pile-ou-face.png"
   },
   {
@@ -2689,6 +2881,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -2710,6 +2903,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -2731,6 +2925,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -2752,6 +2947,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -2761,6 +2957,7 @@
    ],
    "classe": "Eca",
    "resume": "4D4+3 dégâts air ; le lanceur encaisse 2D4+3 eau",
+   "texte_jeu": "Effet : Inflige 4D4 +3 air et subit en retour 2D4 +3 eau\nCritique : Inflige 5D4 +4 air et subit en retour 1D4 +1 eau",
    "icone": "images/sorts/esprit-felin.png"
   },
   {
@@ -2789,6 +2986,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -2798,6 +2996,7 @@
    ],
    "classe": "Eca",
    "resume": "Saute sur une case voisine",
+   "texte_jeu": "",
    "icone": "images/sorts/bond-du-felin.png"
   },
   {
@@ -2828,6 +3027,7 @@
       "lanceur"
      ],
      "masque_cible": 0,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -2849,6 +3049,7 @@
       "lanceur"
      ],
      "masque_cible": 0,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -2858,6 +3059,7 @@
    ],
    "classe": "Eca",
    "resume": "Tous les combattants perdent 20 % de leur vie puis récupèrent 1D6+4 PV",
+   "texte_jeu": "Effet : Fait perdre 20% de vie neutre, Soigne de 1D6 + 4 PDV.\nCible : Tous les combattants.",
    "icone": "images/sorts/tout-ou-rien.png"
   },
   {
@@ -2888,6 +3090,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -2907,6 +3110,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -2926,6 +3130,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -2945,6 +3150,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -2954,6 +3160,7 @@
    ],
    "classe": "Eca",
    "resume": "+15 % de critique pour le lanceur et sa cible",
+   "texte_jeu": "Effet : +15% taux de coup critique à la cible et au lanceur\nCritique : +20% taux de coup critique à la cible et au lanceur",
    "icone": "images/sorts/trefle.png"
   },
   {
@@ -2984,6 +3191,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3003,16 +3211,20 @@
      "cibles": [
       "tous"
      ],
-     "masque_cible": 0,
+     "masque_cible": 1,
+     "declencheurs": [
+      "code 222"
+     ],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 2
+     "duree": 1
     }
    ],
    "classe": "Eca",
    "resume": "La prochaine attaque de la cible échoue",
+   "texte_jeu": "Effet : La cible rate son prochain sort ou son prochain coup de corps-à-corps\n(Note: les cartes de coachs ne sont pas des sorts)",
    "icone": "images/sorts/guigne.png"
   },
   {
@@ -3043,6 +3255,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3062,6 +3275,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3071,6 +3285,7 @@
    ],
    "classe": "Cra",
    "resume": "7 dégâts feu (crit 11)",
+   "texte_jeu": "",
    "icone": "images/sorts/fleche-magique.png"
   },
   {
@@ -3101,6 +3316,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3120,6 +3336,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3139,11 +3356,12 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 31,
@@ -3158,11 +3376,12 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 1541,
@@ -3177,11 +3396,12 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 1542,
@@ -3196,15 +3416,17 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     }
    ],
    "classe": "Cra",
    "resume": "4 dégâts eau (crit 6), retire 1 PA et 1 PM",
+   "texte_jeu": "",
    "icone": "images/sorts/fleche-glacee.png"
   },
   {
@@ -3235,6 +3457,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 9,
       "parametres": [
@@ -3257,6 +3480,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 9,
       "parametres": [
@@ -3269,6 +3493,7 @@
    ],
    "classe": "Cra",
    "resume": "16 dégâts feu en zone (crit 22)",
+   "texte_jeu": "Effet : Inflige 16 feu\nCritique : Inflige 22 feu\nUtilisation : Lancer en ligne droite uniquement\nTemps de relance : Commun aux Crâs de l'équipe.",
    "icone": "images/sorts/fleche-enflammee.png"
   },
   {
@@ -3299,6 +3524,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3318,6 +3544,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3327,6 +3554,7 @@
    ],
    "classe": "Cra",
    "resume": "-1 PO sur la cible, 2 tours",
+   "texte_jeu": "Effet : Diminue la portée de la cible de 1 (2 tours).\nCritique : Diminue la portée de la cible de 1 (3 tours).",
    "icone": "images/sorts/oeil-de-taupe.png"
   },
   {
@@ -3357,6 +3585,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 3,
       "parametres": [
@@ -3368,6 +3597,7 @@
    ],
    "classe": "Cra",
    "resume": "+1 PO aux combattants de la zone, 1 tour",
+   "texte_jeu": "Effet : +1 PO aux cibles dans la zone (1 tour).",
    "icone": "images/sorts/oeil-de-lynx.png"
   },
   {
@@ -3398,6 +3628,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -3417,6 +3648,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -3426,6 +3658,7 @@
    ],
    "classe": "Eni",
    "resume": "Soigne 6 PV au lanceur (crit 9)",
+   "texte_jeu": "",
    "icone": "images/sorts/mot-curatif.png"
   },
   {
@@ -3456,6 +3689,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3475,6 +3709,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3484,6 +3719,7 @@
    ],
    "classe": "Eni",
    "resume": "Soigne 7 PV (crit 9)",
+   "texte_jeu": "",
    "icone": "images/sorts/mot-soignant.png"
   },
   {
@@ -3514,6 +3750,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3530,18 +3767,22 @@
      "moyenne": 3.0,
      "critique": false,
      "cibles": [
-      "tous"
+      "alliés"
      ],
-     "masque_cible": 0,
+     "masque_cible": 5,
+     "declencheurs": [
+      "désenvoûtement"
+     ],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 2
+     "duree": "combat"
     }
    ],
    "classe": "Eni",
    "resume": "+1 PA durable sur la cible",
+   "texte_jeu": "Effet : +1 PA\nUtilisation : Renouvelable 3 tours (peut être à nouveau lancé si désenvouté).",
    "icone": "images/sorts/mot-stimulant.png"
   },
   {
@@ -3572,6 +3813,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3591,6 +3833,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3610,6 +3853,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -3629,6 +3873,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -3638,6 +3883,7 @@
    ],
    "classe": "Eni",
    "resume": "Soigne 10 PV ; le lanceur perd 9 PV feu",
+   "texte_jeu": "Effet : Le lanceur subit 9feu, Soigne la cible de 10 PDV\nCritique : Le lanceur subit 7feu, Soigne la cible de 12 PDV",
    "icone": "images/sorts/mot-de-sacrifice.png"
   },
   {
@@ -3668,6 +3914,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 2,
       "parametres": [
@@ -3689,6 +3936,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 2,
       "parametres": [
@@ -3700,6 +3948,7 @@
    ],
    "classe": "Eni",
    "resume": "Soigne 10 PV en zone (crit 15)",
+   "texte_jeu": "Effet : Soigne 10 PDV.\nCritique : Soigne 15 PDV.\nCible : Tout personnage dans la zone est affecté.",
    "icone": "images/sorts/mot-revitalisant.png"
   },
   {
@@ -3730,6 +3979,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3747,6 +3997,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3766,6 +4017,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3783,6 +4035,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3792,6 +4045,7 @@
    ],
    "classe": "Sacri",
    "resume": "7 dégâts air (crit 10) et échange de place avec la cible",
+   "texte_jeu": "",
    "icone": "images/sorts/assaut.png"
   },
   {
@@ -3822,6 +4076,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3831,6 +4086,7 @@
    ],
    "classe": "Sacri",
    "resume": "Attire la cible de 3 cases",
+   "texte_jeu": "",
    "icone": "images/sorts/attirance.png"
   },
   {
@@ -3856,9 +4112,10 @@
      "moyenne": 0,
      "critique": false,
      "cibles": [
-      "tous"
+      "alliés sauf lanceur"
      ],
      "masque_cible": 129,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3868,6 +4125,7 @@
    ],
    "classe": "Sacri",
    "resume": "Échange de place avec un allié",
+   "texte_jeu": "Effet : Change de position avec un de vos alliés.",
    "icone": "images/sorts/transposition.png"
   },
   {
@@ -3898,6 +4156,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3917,6 +4176,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3936,6 +4196,7 @@
       "ennemis"
      ],
      "masque_cible": 9,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3955,6 +4216,7 @@
       "ennemis"
      ],
      "masque_cible": 9,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -3964,6 +4226,7 @@
    ],
    "classe": "Sacri",
    "resume": "Vole 3 PV terre à un ennemi ou 10 à un allié",
+   "texte_jeu": "Effet : Vole 3 terre sur les ennemis, Vole 10 terre sur les alliés.\nCritique : Vole 4 terre sur les ennemis, Vole 15 terre sur les alliés.\nUtilisation : La portée de ce sort ne peut pas être augmentée",
    "icone": "images/sorts/folie-sanguinaire.png"
   },
   {
@@ -3994,6 +4257,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4013,6 +4277,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4032,6 +4297,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4051,6 +4317,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4060,6 +4327,7 @@
    ],
    "classe": "Sacri",
    "resume": "5 dégâts air (crit 7), +15 % de dégâts air",
+   "texte_jeu": "",
    "icone": "images/sorts/furie.png"
   },
   {
@@ -4090,6 +4358,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4109,6 +4378,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4128,6 +4398,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4147,6 +4418,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4156,6 +4428,7 @@
    ],
    "classe": "Feca",
    "resume": "5 dégâts eau + 5 feu, sans ligne de vue",
+   "texte_jeu": "Effet : Inflige 5 eau. Inflige 5feu\nCritique : Inflige 8eau. Inflige 8feu\nUtilisation : Ne nécessite pas de ligne de vue.",
    "icone": "images/sorts/attaque-nuageuse.png"
   },
   {
@@ -4186,6 +4459,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -4205,6 +4479,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -4222,6 +4497,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -4240,16 +4516,20 @@
      "cibles": [
       "lanceur"
      ],
-     "masque_cible": 0,
+     "masque_cible": 2,
+     "declencheurs": [
+      "désenvoûtement"
+     ],
      "zone": {
       "forme": 32767,
       "parametres": []
      },
-     "duree": 2
+     "duree": 5
     }
    ],
    "classe": "Feca",
    "resume": "+25 % de résistance air et feu, impossible à transposer",
+   "texte_jeu": "",
    "icone": "images/sorts/armure-orageuse.png"
   },
   {
@@ -4280,6 +4560,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -4299,6 +4580,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -4316,6 +4598,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -4334,16 +4617,20 @@
      "cibles": [
       "lanceur"
      ],
-     "masque_cible": 0,
+     "masque_cible": 2,
+     "declencheurs": [
+      "désenvoûtement"
+     ],
      "zone": {
       "forme": 32767,
       "parametres": []
      },
-     "duree": 2
+     "duree": 5
     }
    ],
    "classe": "Feca",
    "resume": "+25 % de résistance eau et terre, impossible à porter",
+   "texte_jeu": "",
    "icone": "images/sorts/armure-avalanche.png"
   },
   {
@@ -4372,6 +4659,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4389,6 +4677,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4398,6 +4687,7 @@
    ],
    "classe": "Feca",
    "resume": "La cible ne subit plus de dégâts et ne peut plus être déplacée",
+   "texte_jeu": "",
    "icone": "images/sorts/immunite.png"
   },
   {
@@ -4428,6 +4718,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4447,6 +4738,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4466,6 +4758,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4485,6 +4778,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4504,6 +4798,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4523,6 +4818,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4532,6 +4828,7 @@
    ],
    "classe": "Feca",
    "resume": "-25 % de dégâts, -15 % de résistance, -20 % d'esquive",
+   "texte_jeu": "",
    "icone": "images/sorts/faiblesse.png"
   },
   {
@@ -4562,6 +4859,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4581,6 +4879,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4597,14 +4896,17 @@
      "moyenne": 2.0,
      "critique": false,
      "cibles": [
-      "tous"
+      "alliés"
      ],
-     "masque_cible": 0,
+     "masque_cible": 5,
+     "declencheurs": [
+      "désenvoûtement"
+     ],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 2
+     "duree": 5
     },
     {
      "effet": 9289,
@@ -4619,6 +4921,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4628,6 +4931,7 @@
    ],
    "classe": "Feca",
    "resume": "+20 % de résistance, +20 % de blocage, +30 % contre les zones",
+   "texte_jeu": "",
    "icone": "images/sorts/bouclier-feca.png"
   },
   {
@@ -4658,11 +4962,12 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 1539,
@@ -4677,11 +4982,12 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 62,
@@ -4696,6 +5002,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4715,6 +5022,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4724,6 +5032,7 @@
    ],
    "classe": "Enu",
    "resume": "Retire 1 PM (crit 2) et 20 % d'esquive",
+   "texte_jeu": "",
    "icone": "images/sorts/maladresse.png"
   },
   {
@@ -4754,6 +5063,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4773,6 +5083,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4782,6 +5093,7 @@
    ],
    "classe": "Enu",
    "resume": "5 dégâts eau (crit 7)",
+   "texte_jeu": "",
    "icone": "images/sorts/lancer-de-pieces.png"
   },
   {
@@ -4812,6 +5124,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4831,6 +5144,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4850,6 +5164,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4869,6 +5184,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4878,6 +5194,7 @@
    ],
    "classe": "Enu",
    "resume": "+1 PM et +20 % d'esquive",
+   "texte_jeu": "",
    "icone": "images/sorts/acceleration.png"
   },
   {
@@ -4908,6 +5225,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4927,6 +5245,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4946,6 +5265,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4965,6 +5285,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -4974,6 +5295,7 @@
    ],
    "classe": "Enu",
    "resume": "10 dégâts eau (crit 15) et retire les effets actifs",
+   "texte_jeu": "",
    "icone": "images/sorts/pelle-fantomatique.png"
   },
   {
@@ -5004,6 +5326,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5023,6 +5346,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5042,6 +5366,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5061,6 +5386,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5070,6 +5396,7 @@
    ],
    "classe": "Enu",
    "resume": "8 dégâts eau + 8 air, sans ligne de vue",
+   "texte_jeu": "Effet : Inflige 8eau. Inflige 8air.\nCritique : Inflige 12eau. Inflige 12air\nUtilisation : Ne nécessite pas de ligne de vue.",
    "icone": "images/sorts/pelle-massacrante.png"
   },
   {
@@ -5100,11 +5427,12 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 127,
@@ -5119,15 +5447,17 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     }
    ],
    "classe": "Xel",
    "resume": "Retire 1 PA (crit 2)",
+   "texte_jeu": "",
    "icone": "images/sorts/ralentissement.png"
   },
   {
@@ -5158,6 +5488,7 @@
       "combattants"
      ],
      "masque_cible": 17,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5177,6 +5508,7 @@
       "combattants"
      ],
      "masque_cible": 17,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5196,6 +5528,7 @@
       "invocations"
      ],
      "masque_cible": 33,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5215,6 +5548,7 @@
       "invocations"
      ],
      "masque_cible": 33,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5224,6 +5558,7 @@
    ],
    "classe": "Xel",
    "resume": "6 dégâts feu (crit 9), 8 sur les invocations",
+   "texte_jeu": "Effet : Inflige 6 feu (8 feu contre les invocations)\nCritique : Inflige 9 feu (11 feu contre les invocations)",
    "icone": "images/sorts/aiguille.png"
   },
   {
@@ -5254,6 +5589,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5273,6 +5609,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5282,6 +5619,7 @@
    ],
    "classe": "Xel",
    "resume": "21 dégâts eau (crit 26)",
+   "texte_jeu": "",
    "icone": "images/sorts/horloge.png"
   },
   {
@@ -5310,6 +5648,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -5327,6 +5666,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -5346,11 +5686,12 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 1623,
@@ -5365,15 +5706,17 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     }
    ],
    "classe": "Xel",
    "resume": "Se téléporte et récupère 2 PA",
+   "texte_jeu": "Effet : Le Xélor se téléporte à l'endroit ciblé. Il récupère 2 PA après s'être téléporté.\nCritique : Le Xélor récupère 4 PA après s'être téléporté.",
    "icone": "images/sorts/fuite-du-temps.png"
   },
   {
@@ -5404,6 +5747,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5423,6 +5767,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5432,6 +5777,7 @@
    ],
    "classe": "Xel",
    "resume": "+2 PA à la cible, 1 tour (crit 3)",
+   "texte_jeu": "Effet : La cible gagne 2 PA (son maximum de PA est augmenté de 2 également) (1 tour)\nCritique : La cible gagne 3 PA (son maximum de PA est augmenté de 3 également) (1 tour)\nUtilisation : Une cible ne peut bénéficier que d'un dévouement par tour.",
    "icone": "images/sorts/devouement.png"
   },
   {
@@ -5462,6 +5808,7 @@
       "lanceur"
      ],
      "masque_cible": 1048578,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -5481,6 +5828,7 @@
       "lanceur"
      ],
      "masque_cible": 1048578,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -5500,6 +5848,7 @@
       "lanceur"
      ],
      "masque_cible": 1048578,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -5519,6 +5868,7 @@
       "lanceur"
      ],
      "masque_cible": 1048578,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -5537,16 +5887,20 @@
      "cibles": [
       "lanceur"
      ],
-     "masque_cible": 0,
+     "masque_cible": 1048578,
+     "declencheurs": [
+      "désenvoûtement"
+     ],
      "zone": {
       "forme": 32767,
       "parametres": []
      },
-     "duree": 2
+     "duree": "combat"
     }
    ],
    "classe": "Xel",
    "resume": "Insensible au retrait de PA et PM, -20 % d'esquive",
+   "texte_jeu": "Effet : Immunise le Xélor contre la perte de PA ou de PM et lui fait perdre 20% de bonus d'esquive.\nUtilisation : Renouvelable 3 tours (peut être à nouveau lancé si désenvouté).",
    "icone": "images/sorts/momification.png"
   },
   {
@@ -5577,6 +5931,7 @@
       "lanceur"
      ],
      "masque_cible": 0,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -5596,6 +5951,7 @@
       "lanceur"
      ],
      "masque_cible": 0,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -5605,6 +5961,7 @@
    ],
    "classe": "Eni",
    "resume": "Soigne 7 PV à tous les combattants, ennemis compris",
+   "texte_jeu": "Effet : Soigne 7 PDV.\nCritique : Soigne 9 PDV.\nCible : Tous les combattants.",
    "icone": "images/sorts/altruisme.png"
   },
   {
@@ -5635,6 +5992,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -5654,6 +6012,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -5673,6 +6032,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -5682,6 +6042,7 @@
    ],
    "classe": "Enu",
    "resume": "+30 % de dégâts, +2 PM, insensible au retrait de PM",
+   "texte_jeu": "",
    "icone": "images/sorts/force-de-l-age.png"
   },
   {
@@ -5712,11 +6073,12 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 90,
@@ -5731,6 +6093,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5750,11 +6113,12 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 326,
@@ -5769,6 +6133,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -5778,6 +6143,7 @@
    ],
    "classe": "Sacri",
    "resume": "25 dégâts terre (crit 30) ; le lanceur perd 8 PV eau",
+   "texte_jeu": "Effet : Inflige 25 terre et subit en retour 8eau\nCritique : Inflige 30 terre et subit en retour 4 eau",
    "icone": "images/sorts/punition.png"
   },
   {
@@ -5808,6 +6174,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5817,6 +6184,7 @@
    ],
    "classe": "Osa",
    "resume": "Invoque un tofu très mobile",
+   "texte_jeu": "Effet : Invoque un tofu (le tofu fonce vers l'ennemi le plus proche, en cas d'équidistance, il choisit celui ayant le moins de PDV).\nUtilisation : Le lanceur doit pouvoir invoquer, La portée de ce sort ne peut pas être augmentée",
    "icone": "images/sorts/tofu.png"
   },
   {
@@ -5847,6 +6215,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -5865,16 +6234,20 @@
      "cibles": [
       "lanceur"
      ],
-     "masque_cible": 0,
+     "masque_cible": 2,
+     "declencheurs": [
+      "désenvoûtement"
+     ],
      "zone": {
       "forme": 32767,
       "parametres": []
      },
-     "duree": 2
+     "duree": "combat"
     }
    ],
    "classe": "Osa",
    "resume": "Permet une invocation de plus",
+   "texte_jeu": "",
    "icone": "images/sorts/benediction-animale.png"
   },
   {
@@ -5905,6 +6278,7 @@
       "invocations"
      ],
      "masque_cible": 33,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5924,6 +6298,7 @@
       "invocations"
      ],
      "masque_cible": 33,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5933,6 +6308,7 @@
    ],
    "classe": "Osa",
    "resume": "15 dégâts terre (crit 20), vise les invocations",
+   "texte_jeu": "",
    "icone": "images/sorts/fouet.png"
   },
   {
@@ -5963,6 +6339,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5982,6 +6359,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -5991,6 +6369,7 @@
    ],
    "classe": "Osa",
    "resume": "3 dégâts feu (crit 4), sans ligne de vue",
+   "texte_jeu": "Effet : Inflige 3 feu\nCritique : inflige 4feu\nUtilisation : Ne nécessite pas de ligne de vue.",
    "icone": "images/sorts/corbeau.png"
   },
   {
@@ -6021,6 +6400,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6040,6 +6420,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6059,6 +6440,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6078,6 +6460,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6087,6 +6470,7 @@
    ],
    "classe": "Sram",
    "resume": "9 dégâts air (crit 14), repousse de 3 cases",
+   "texte_jeu": "",
    "icone": "images/sorts/coup-sournois.png"
   },
   {
@@ -6115,6 +6499,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 5,
       "parametres": [
@@ -6127,6 +6512,7 @@
    ],
    "classe": "Sram",
    "resume": "Fait tourner la cible, pratique pour frapper dans le dos",
+   "texte_jeu": "Effet : Tourne le regard de la cible.",
    "icone": "images/sorts/diversion.png"
   },
   {
@@ -6157,6 +6543,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6166,6 +6553,7 @@
    ],
    "classe": "Sram",
    "resume": "Repousse d'une case",
+   "texte_jeu": "",
    "icone": "images/sorts/peur.png"
   },
   {
@@ -6194,6 +6582,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6203,6 +6592,7 @@
    ],
    "classe": "Sram",
    "resume": "Invoque une copie du Sram",
+   "texte_jeu": "Effet : Invoque un double (un double se dirige vers l'ennemi le plus proche, en cas d'équidistance, il choisit celui ayant le moins de PDV).\nTemps de relance : Commun aux Srams de l'équipe.\nUtilisation : Le lanceur doit pouvoir invoquer, La portée de ce sort ne peut pas être augmentée",
    "icone": "images/sorts/double.png"
   },
   {
@@ -6233,6 +6623,7 @@
       "combattants"
      ],
      "masque_cible": 17,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6252,6 +6643,7 @@
       "combattants"
      ],
      "masque_cible": 17,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6271,6 +6663,7 @@
       "invocations"
      ],
      "masque_cible": 33,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6290,6 +6683,7 @@
       "invocations"
      ],
      "masque_cible": 33,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6299,6 +6693,7 @@
    ],
    "classe": "Sram",
    "resume": "Vole 6 PV eau (crit 8)",
+   "texte_jeu": "Effet : Vole 6 PDV eau (Vole 8 PDV eau aux invocations)\nCritique : Vole 8 PDV eau (Vole 11 eau aux invocations)\nUtilisation : La portée de ce sort ne peut pas être augmentée",
    "icone": "images/sorts/vol-de-vie.png"
   },
   {
@@ -6329,6 +6724,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6348,6 +6744,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6367,6 +6764,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6386,6 +6784,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6395,6 +6794,7 @@
    ],
    "classe": "Sram",
    "resume": "11 dégâts eau + 11 air",
+   "texte_jeu": "",
    "icone": "images/sorts/attaque-mortelle.png"
   },
   {
@@ -6425,6 +6825,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6444,6 +6845,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6453,6 +6855,7 @@
    ],
    "classe": "Sadi",
    "resume": "11 dégâts terre (crit 15)",
+   "texte_jeu": "",
    "icone": "images/sorts/ronce.png"
   },
   {
@@ -6483,6 +6886,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -6501,16 +6905,20 @@
      "cibles": [
       "lanceur"
      ],
-     "masque_cible": 0,
+     "masque_cible": 2,
+     "declencheurs": [
+      "désenvoûtement"
+     ],
      "zone": {
       "forme": 32767,
       "parametres": []
      },
-     "duree": 2
+     "duree": "combat"
     }
    ],
    "classe": "Sadi",
    "resume": "Permet une poupée de plus",
+   "texte_jeu": "",
    "icone": "images/sorts/savoir-poupesque.png"
   },
   {
@@ -6541,6 +6949,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 2,
       "parametres": [
@@ -6552,6 +6961,7 @@
    ],
    "classe": "Sadi",
    "resume": "8 dégâts terre à tous autour d'une invocation alliée",
+   "texte_jeu": "Effet : Inflige 8 terre\nCible : Vous devez choisir une invocation alliée à partir de laquelle le tremblement va se lancer, il affecte tous les combattants dans la zone.\nUtilisation : 1 lancer max par tour",
    "icone": "images/sorts/tremblement.png"
   },
   {
@@ -6583,6 +6993,7 @@
       "invocations"
      ],
      "masque_cible": 37,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6603,6 +7014,7 @@
       "invocations"
      ],
      "masque_cible": 41,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6612,6 +7024,7 @@
    ],
    "classe": "Sadi",
    "resume": "13 dégâts feu à une poupée ennemie, ou vole 13 PV à une alliée",
+   "texte_jeu": "Effet : Inflige 13 feu sur les invocations ennemies. Vole 13 PDV feu sur les invocations alliées.",
    "icone": "images/sorts/sacrifice-poupesque.png"
   },
   {
@@ -6642,6 +7055,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6651,6 +7065,7 @@
    ],
    "classe": "Sadi",
    "resume": "Invoque une poupée qui retire des PA",
+   "texte_jeu": "Effet : Invoque une folle (La folle se dirige vers l'ennemi le plus proche, en cas d'équidistance, elle choisit celui ayant le moins de PDV).\nUtilisation : Le lanceur doit pouvoir invoquer, La portée de ce sort ne peut pas être augmentée",
    "icone": "images/sorts/la-folle.png"
   },
   {
@@ -6681,6 +7096,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6690,6 +7106,7 @@
    ],
    "classe": "Osa",
    "resume": "Invoque un bouftou de mêlée",
+   "texte_jeu": "Effet : Invoque un bouftou (le bouftou charge l'ennemi le plus proche, en cas d'équidistance, il choisit celui ayant le moins de PDV).\nUtilisation : Le lanceur doit pouvoir invoquer, La portée de ce sort ne peut pas être augmentée",
    "icone": "images/sorts/bouftou.png"
   },
   {
@@ -6720,6 +7137,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6729,6 +7147,7 @@
    ],
    "classe": "Osa",
    "resume": "Invoque un prespic",
+   "texte_jeu": "Effet : Invoque un prespic (le prespic charge l'ennemi le plus proche, en cas d'équidistance, il choisit celui ayant le moins de PDV).\nUtilisation : Le lanceur doit pouvoir invoquer, La portée de ce sort ne peut pas être augmentée",
    "icone": "images/sorts/prespic.png"
   },
   {
@@ -6759,6 +7178,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6768,6 +7188,7 @@
    ],
    "classe": "Sadi",
    "resume": "Invoque une poupée qui retient l'ennemi",
+   "texte_jeu": "Effet : Invoque une bloqueuse (la bloqueuse charge l'ennemi le plus proche, en cas d'équidistance, elle choisit celui ayant le moins de PDV).\nUtilisation : Le lanceur doit pouvoir invoquer, La portée de ce sort ne peut pas être augmentée",
    "icone": "images/sorts/la-bloqueuse.png"
   },
   {
@@ -6796,6 +7217,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6805,6 +7227,7 @@
    ],
    "classe": "Panda",
    "resume": "Porte un combattant, qui ne peut plus être visé ni attaquer",
+   "texte_jeu": "Effet : Porte la cible. Celle-ci n'est plus ciblable par aucun effets (mais subit les effets de zone), en contrepartie, elle ne peut plus lancer de sort ou frapper avec une arme.",
    "icone": "images/sorts/karcham.png"
   },
   {
@@ -6833,6 +7256,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6852,6 +7276,7 @@
       "ennemis"
      ],
      "masque_cible": 9,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -6861,6 +7286,7 @@
    ],
    "classe": "Panda",
    "resume": "Lance l'ennemi porté : 12 dégâts neutres",
+   "texte_jeu": "Effet : Lance (en ligne droite) l'ennemi porté, la chute lui inflige 12 dégâts neutre.",
    "icone": "images/sorts/karzam.png"
   },
   {
@@ -6891,6 +7317,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 2,
       "parametres": [
@@ -6912,6 +7339,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 2,
       "parametres": [
@@ -6923,6 +7351,7 @@
    ],
    "classe": "Panda",
    "resume": "7 dégâts feu en zone (crit 11)",
+   "texte_jeu": "",
    "icone": "images/sorts/flasque-explosive.png"
   },
   {
@@ -6953,6 +7382,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 3,
       "parametres": [
@@ -6974,6 +7404,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 3,
       "parametres": [
@@ -6985,6 +7416,7 @@
    ],
    "classe": "Panda",
    "resume": "12 dégâts terre (crit 16) en zone",
+   "texte_jeu": "",
    "icone": "images/sorts/pandatak.png"
   },
   {
@@ -7013,6 +7445,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7032,6 +7465,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7041,6 +7475,7 @@
    ],
    "classe": "Panda",
    "resume": "Cible impossible à déplacer, +40 % de blocage",
+   "texte_jeu": "",
    "icone": "images/sorts/stabilisation.png"
   },
   {
@@ -7071,6 +7506,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 9,
       "parametres": [
@@ -7093,6 +7529,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 9,
       "parametres": [
@@ -7105,6 +7542,7 @@
    ],
    "classe": "Panda",
    "resume": "9 dégâts feu (crit 13), seulement sous Picole",
+   "texte_jeu": "Effet : Inflige 9 feu\nCritique : Inflige 13 feu\nUtilisation : Nécessite que le lanceur soit sous l'effet du sort Picole pour pouvoir être utilisé.",
    "icone": "images/sorts/souffle-alcoolise.png"
   },
   {
@@ -7133,6 +7571,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7142,6 +7581,7 @@
    ],
    "classe": "Panda",
    "resume": "Lance l'allié porté en ligne droite",
+   "texte_jeu": "Effet : Lance (en ligne droite) l'allié porté.",
    "icone": "images/sorts/chamrak.png"
   },
   {
@@ -7172,11 +7612,14 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [
+      "début du tour"
+     ],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 2
+     "duree": 3
     },
     {
      "effet": 1036,
@@ -7191,15 +7634,19 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [
+      "début du tour"
+     ],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 2
+     "duree": 3
     }
    ],
    "classe": "Eni",
    "resume": "Rend 3 PV au début de chaque tour (crit 5)",
+   "texte_jeu": "Effet : Régénère de 3 PDV au début de son tour.\nCritique : Régénère 5 PDV au début de son tour.",
    "icone": "images/sorts/mot-de-regeneration.png"
   },
   {
@@ -7230,11 +7677,14 @@
       "lanceur"
      ],
      "masque_cible": 0,
+     "declencheurs": [
+      "par PA utilisé"
+     ],
      "zone": {
       "forme": 32767,
       "parametres": []
      },
-     "duree": 2
+     "duree": 1
     },
     {
      "effet": 192,
@@ -7249,15 +7699,19 @@
       "lanceur"
      ],
      "masque_cible": 0,
+     "declencheurs": [
+      "par PA utilisé"
+     ],
      "zone": {
       "forme": 32767,
       "parametres": []
      },
-     "duree": 2
+     "duree": 1
     }
    ],
    "classe": "Eca",
    "resume": "Tous les combattants perdent 2 PV par PA dépensé, 1 tour",
+   "texte_jeu": "Effet : Empoisonne la cible : inflige 2 dommages par PA utilisé (1 tour).\nCritique : Empoisonne la cible: inflige 3 dommages par PA utilisé (1 tour).\nCible : Tous les combattants.",
    "icone": "images/sorts/roulette.png"
   },
   {
@@ -7283,9 +7737,10 @@
      "moyenne": 0,
      "critique": false,
      "cibles": [
-      "tous"
+      "alliés sauf lanceur"
      ],
      "masque_cible": 129,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7295,6 +7750,7 @@
    ],
    "classe": "Sacri",
    "resume": "Encaisse les coups d'un allié à sa place, 3 tours",
+   "texte_jeu": "Effet : Permet de subir les dommages reçus par l'allié ciblé à sa place en échangeant votre position avec lui. Ne fonctionne pas sur les dégats de pousée, de poison, renvoyés ou auto-infligés (3 tours).",
    "icone": "images/sorts/sacrifice.png"
   },
   {
@@ -7325,6 +7781,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7342,6 +7799,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7363,6 +7821,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7380,6 +7839,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7397,6 +7857,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7414,6 +7875,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7423,6 +7885,7 @@
    ],
    "classe": "Sadi",
    "resume": "Soigne 10 PV et rend invulnérable, mais fait passer le tour",
+   "texte_jeu": "Effet : Soigne 10 PDV, et rend immunisé à tous les dégâts.\nEn contrepartie le joueur est pétrifié (ne peut pas attaquer, ni se déplacer)",
    "icone": "images/sorts/puissance-sylvestre.png"
   },
   {
@@ -7453,6 +7916,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7472,6 +7936,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7481,6 +7946,7 @@
    ],
    "classe": "Feca",
    "resume": "9 dégâts eau (crit 12), à 5 cases exactement",
+   "texte_jeu": "",
    "icone": "images/sorts/bulle.png"
   },
   {
@@ -7510,12 +7976,15 @@
      "cibles": [
       "lanceur"
      ],
-     "masque_cible": 0,
+     "masque_cible": 2,
+     "declencheurs": [
+      "dégâts de sort reçus"
+     ],
      "zone": {
       "forme": 32767,
       "parametres": []
      },
-     "duree": 2
+     "duree": 1
     },
     {
      "effet": 1717,
@@ -7528,6 +7997,7 @@
       "lanceur"
      ],
      "masque_cible": 0,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -7537,6 +8007,7 @@
    ],
    "classe": "Feca",
    "resume": "Renvoie à l'attaquant les dégâts de ses sorts",
+   "texte_jeu": "Effet : Si des dégâts sont occasionnés au Féca par un sort, ces dégâts sont renvoyés sur le lanceur de sort.",
    "icone": "images/sorts/rebond.png"
   },
   {
@@ -7565,6 +8036,7 @@
       "lanceur"
      ],
      "masque_cible": 0,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -7582,6 +8054,7 @@
       "lanceur"
      ],
      "masque_cible": 0,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -7591,6 +8064,7 @@
    ],
    "classe": "Feca",
    "resume": "Tout le monde est protégé des dégâts et stabilisé",
+   "texte_jeu": "Effet : Immunise et stabilise tous les combattants.\nTemps de relance : Commun aux Fécas de l'équipe.",
    "icone": "images/sorts/treve.png"
   },
   {
@@ -7619,6 +8093,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -7628,6 +8103,7 @@
    ],
    "classe": "Feca",
    "resume": "Se déplace jusqu'à 5 cases",
+   "texte_jeu": "",
    "icone": "images/sorts/teleportation.png"
   },
   {
@@ -7659,6 +8135,7 @@
       "invocations"
      ],
      "masque_cible": 37,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7668,6 +8145,7 @@
    ],
    "classe": "Osa",
    "resume": "+6 PA à une invocation alliée, 1 tour",
+   "texte_jeu": "Effet : L'invocation ciblée gagne 6 PA (1 tour)\nCible : Invocations alliées.\nUtilisation : Une cible ne peut bénéficier que d'une piqûre motivante par tour.",
    "icone": "images/sorts/piqure-motivante.png"
   },
   {
@@ -7697,6 +8175,7 @@
       "invocations"
      ],
      "masque_cible": 37,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7717,6 +8196,7 @@
       "invocations"
      ],
      "masque_cible": 37,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7726,6 +8206,7 @@
    ],
    "classe": "Osa",
    "resume": "Protège une invocation alliée 1 tour, +20 % de blocage",
+   "texte_jeu": "Effet : Immunise la cible (1 tour), Blocage +20% (4 tours).\nCible : Invocations alliées.",
    "icone": "images/sorts/carapace.png"
   },
   {
@@ -7756,6 +8237,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7765,6 +8247,7 @@
    ],
    "classe": "Osa",
    "resume": "Invoque un craqueleur solide",
+   "texte_jeu": "Effet : Invoque un craqueleur (le craqueleur charge l'ennemi le plus proche, en cas d'équidistance, il choisit celui ayant le moins de PDV).\nTemps de relance : Commun aux Osamodas de l'équipe.",
    "icone": "images/sorts/craqueleur.png"
   },
   {
@@ -7796,6 +8279,7 @@
       "invocations"
      ],
      "masque_cible": 37,
+     "declencheurs": [],
      "zone": {
       "forme": 5,
       "parametres": [
@@ -7808,6 +8292,7 @@
    ],
    "classe": "Osa",
    "resume": "Critiques garantis pour les invocations alliées, 1 tour",
+   "texte_jeu": "Effet : +100% aux coups critiques (1 tour)\nCible : Invocations alliées.",
    "icone": "images/sorts/cri-de-l-ours.png"
   },
   {
@@ -7836,6 +8321,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7845,6 +8331,7 @@
    ],
    "classe": "Enu",
    "resume": "Rend la cible invisible 2 tours",
+   "texte_jeu": "Effet : La cible devient invisible (2 tours).",
    "icone": "images/sorts/taniere-des-roches.png"
   },
   {
@@ -7875,6 +8362,7 @@
       "ennemis"
      ],
      "masque_cible": 9,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7894,6 +8382,7 @@
       "ennemis"
      ],
      "masque_cible": 9,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7913,6 +8402,7 @@
       "ennemis"
      ],
      "masque_cible": 9,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7932,6 +8422,7 @@
       "ennemis"
      ],
      "masque_cible": 9,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7951,6 +8442,7 @@
       "ennemis"
      ],
      "masque_cible": 9,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -7960,6 +8452,7 @@
    ],
    "classe": "Enu",
    "resume": "Bloque les déplacements, -40 % de blocage, mais rend 30 PV à la cible",
+   "texte_jeu": "Effet : Immobilise, diminue le blocage de 40%, soigne de 30 PDV\nCritique : Immobilise, diminue le blocage de 60%",
    "icone": "images/sorts/corruption.png"
   },
   {
@@ -7990,11 +8483,12 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 183,
@@ -8009,11 +8503,12 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 182,
@@ -8028,6 +8523,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8047,6 +8543,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8056,6 +8553,7 @@
    ],
    "classe": "Enu",
    "resume": "16 dégâts terre (crit 20) et vole 1 PM",
+   "texte_jeu": "",
    "icone": "images/sorts/fossilisation.png"
   },
   {
@@ -8086,6 +8584,7 @@
       "lanceur"
      ],
      "masque_cible": 0,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -8105,6 +8604,7 @@
       "lanceur"
      ],
      "masque_cible": 0,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -8114,6 +8614,7 @@
    ],
    "classe": "Enu",
    "resume": "Tous les combattants : -2 PM pendant 2 tours, -20 % d'esquive",
+   "texte_jeu": "Effet : -2 PM (2 tours), Esquive -20% (1 tour).\nCible : Tous les combattants.",
    "icone": "images/sorts/maladresse-de-masse.png"
   },
   {
@@ -8144,11 +8645,12 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 181,
@@ -8163,6 +8665,7 @@
       "lanceur"
      ],
      "masque_cible": 3,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8179,9 +8682,10 @@
      "moyenne": 30.0,
      "critique": false,
      "cibles": [
-      "tous"
+      "alliés sauf lanceur"
      ],
      "masque_cible": 129,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8201,6 +8705,7 @@
       "lanceur"
      ],
      "masque_cible": 3,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8217,9 +8722,10 @@
      "moyenne": 30.0,
      "critique": true,
      "cibles": [
-      "tous"
+      "alliés sauf lanceur"
      ],
      "masque_cible": 129,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8229,6 +8735,7 @@
    ],
    "classe": "Xel",
    "resume": "+30 % de renvoi sur la cible, 50 % sur soi",
+   "texte_jeu": "Effet : La cible gagne 30% de renvoi des dégâts, 50 % si le Xélor le lance sur lui-même.\nCritique : Le Xélor récupère 2 PA après avoir lancé contre.",
    "icone": "images/sorts/contre.png"
   },
   {
@@ -8257,6 +8764,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8266,6 +8774,7 @@
    ],
    "classe": "Sram",
    "resume": "Lanceur invisible 3 tours",
+   "texte_jeu": "Effet : Rend le lanceur invisible (3 tours).",
    "icone": "images/sorts/invisibilite.png"
   },
   {
@@ -8294,6 +8803,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8303,6 +8813,7 @@
    ],
    "classe": "Sram",
    "resume": "Allié invisible 2 tours",
+   "texte_jeu": "Effet : La cible devient invisible (2 tours).\nTemps de relance : Commun aux Srams de l'équipe.\nUtilisation : La portée de ce sort ne peut pas être augmentée",
    "icone": "images/sorts/invisibilite-d-autrui.png"
   },
   {
@@ -8333,6 +8844,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 2,
       "parametres": [
@@ -8354,6 +8866,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 2,
       "parametres": [
@@ -8365,6 +8878,7 @@
    ],
    "classe": "Sram",
    "resume": "Nuage qui cache ses occupants 2 tours",
+   "texte_jeu": "Effet : Crée une zone de brume qui dissimule ceux qui y sont aux yeux des autres (2 tours).\nCritique : La brume dure un tour de plus (3 tours).",
    "icone": "images/sorts/brume.png"
   },
   {
@@ -8395,6 +8909,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8404,6 +8919,7 @@
    ],
    "classe": "Sram",
    "resume": "Piège : 80 dégâts neutres à qui marche dessus",
+   "texte_jeu": "Effet : Place un piège mortel sur une case. Un personnage qui marche dessus subit 80 dégâts neutre.\nUtilisation : La portée de ce sort ne peut pas être augmentée",
    "icone": "images/sorts/piege-mortel.png"
   },
   {
@@ -8434,6 +8950,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 2,
       "parametres": [
@@ -8455,6 +8972,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 2,
       "parametres": [
@@ -8466,6 +8984,7 @@
    ],
    "classe": "Xel",
    "resume": "11 dégâts feu en zone (crit 15)",
+   "texte_jeu": "",
    "icone": "images/sorts/poussiere-temporelle.png"
   },
   {
@@ -8496,6 +9015,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8515,6 +9035,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8534,6 +9055,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8553,6 +9075,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8562,6 +9085,7 @@
    ],
    "classe": "Xel",
    "resume": "6 dégâts feu (crit 10) et vole 1 PA",
+   "texte_jeu": "",
    "icone": "images/sorts/vol-du-temps.png"
   },
   {
@@ -8592,6 +9116,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8601,6 +9126,7 @@
    ],
    "classe": "Xel",
    "resume": "Invoque un cadran qui renvoie les sorts",
+   "texte_jeu": "Effet : Invoque un Cadran qui renvoie les dommages des sorts qui lui sont envoyés (mais est fragile contre les armes), il ne gêne pas les lignes de vues de son invocateur\nTemps de relance : Commun aux Xélors de l'équipe.",
    "icone": "images/sorts/cadran-de-xelor.png"
   },
   {
@@ -8631,6 +9157,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -8648,6 +9175,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 2,
       "parametres": [
@@ -8659,6 +9187,7 @@
    ],
    "classe": "Eca",
    "resume": "+1 PO et rend visibles les invisibles",
+   "texte_jeu": "",
    "icone": "images/sorts/perception.png"
   },
   {
@@ -8691,6 +9220,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8712,6 +9242,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8721,6 +9252,7 @@
    ],
    "classe": "Eca",
    "resume": "1D8+7 dégâts air (crit 2D8+7)",
+   "texte_jeu": "",
    "icone": "images/sorts/loterie.png"
   },
   {
@@ -8753,6 +9285,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 2,
       "parametres": [
@@ -8764,6 +9297,7 @@
    ],
    "classe": "Eca",
    "resume": "Tout le monde autour, lanceur compris, passe son tour",
+   "texte_jeu": "Effet : Pétrifie tous les combattants autour de l'Écaflip et l'Écaflip lui-même. Un personnage pétrifié passe son tour (1 tour).",
    "icone": "images/sorts/fascination.png"
   },
   {
@@ -8792,6 +9326,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8811,6 +9346,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8827,9 +9363,12 @@
      "moyenne": 6.0,
      "critique": false,
      "cibles": [
-      "tous"
+      "lanceur"
      ],
-     "masque_cible": 0,
+     "masque_cible": 2,
+     "declencheurs": [
+      "début du tour"
+     ],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8839,6 +9378,7 @@
    ],
    "classe": "Eni",
    "resume": "Lanceur invisible 1 tour, soin de 6 PV maintenant puis à chaque tour",
+   "texte_jeu": "Effet : Le lanceur devient invisible (1 tour), régénère 6 PDV immédiatement et 6 PDV au début de son tour (2 tours)",
    "icone": "images/sorts/mot-d-effacement.png"
   },
   {
@@ -8869,6 +9409,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -8878,6 +9419,7 @@
    ],
    "classe": "Eni",
    "resume": "Retire les effets actifs de la cible",
+   "texte_jeu": "",
    "icone": "images/sorts/mot-de-jouvence.png"
   },
   {
@@ -8908,6 +9450,7 @@
       "alliés"
      ],
      "masque_cible": 4,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -8927,6 +9470,7 @@
       "alliés"
      ],
      "masque_cible": 4,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -8946,6 +9490,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -8965,6 +9510,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -8974,6 +9520,7 @@
    ],
    "classe": "Eni",
    "resume": "+10 PV max aux alliés ; le lanceur perd 35 PV feu",
+   "texte_jeu": "Effet : Augmente le total de point de vie des alliés de 10, subit en retour 35 feu\nCritique : Augmente le total de point de vie des alliés de 12, subit en retour 30 feu",
    "icone": "images/sorts/mot-de-torture.png"
   },
   {
@@ -9004,6 +9551,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9023,6 +9571,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9032,6 +9581,7 @@
    ],
    "classe": "Iop",
    "resume": "Retire 20 % des PV actuels (crit 25 %)",
+   "texte_jeu": "Effet : Fait perdre 20% de ses PDV à la cible neutre\nCritique : Fait perdre 25% de ses PDV à la cible neutre",
    "icone": "images/sorts/couper.png"
   },
   {
@@ -9062,6 +9612,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 5,
       "parametres": [
@@ -9084,6 +9635,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 5,
       "parametres": [
@@ -9106,6 +9658,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 5,
       "parametres": [
@@ -9128,6 +9681,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 5,
       "parametres": [
@@ -9140,6 +9694,7 @@
    ],
    "classe": "Iop",
    "resume": "22 dégâts feu (crit 28), -40 % d'esquive",
+   "texte_jeu": "",
    "icone": "images/sorts/colere-de-iop.png"
   },
   {
@@ -9170,6 +9725,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 3,
       "parametres": [
@@ -9191,6 +9747,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 3,
       "parametres": [
@@ -9202,6 +9759,7 @@
    ],
    "classe": "Iop",
    "resume": "10 dégâts terre (crit 15) en zone",
+   "texte_jeu": "",
    "icone": "images/sorts/epee-celeste.png"
   },
   {
@@ -9232,6 +9790,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9251,6 +9810,7 @@
       "alliés"
      ],
      "masque_cible": 5,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9260,6 +9820,7 @@
    ],
    "classe": "Iop",
    "resume": "+15 % de dégâts sur la cible, 1 tour (2 cumuls max)",
+   "texte_jeu": "Effet : La cible gagne +15% (tous éléments) (1 tour).\nCritique : La cible gagne +20% (tous éléments) (1 tour).\nUtilisation : La cible ne peut bénéficier que de 2 amplifications par tour, La portée de ce sort ne peut pas être augmentée",
    "icone": "images/sorts/amplification.png"
   },
   {
@@ -9290,6 +9851,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9309,6 +9871,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9328,6 +9891,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9347,6 +9911,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9356,6 +9921,7 @@
    ],
    "classe": "Cra",
    "resume": "5 dégâts air (crit 7), repousse de 2 cases",
+   "texte_jeu": "",
    "icone": "images/sorts/fleche-de-recul.png"
   },
   {
@@ -9386,6 +9952,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 2,
       "parametres": [
@@ -9407,6 +9974,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 2,
       "parametres": [
@@ -9418,6 +9986,7 @@
    ],
    "classe": "Cra",
    "resume": "Zone : prend 25 % de bonus de dégâts aux cibles pour 1 tour",
+   "texte_jeu": "Effet : Vole 25% de bonus aux dégâts (tous éléments) (1 tour)\nCritique : Vole 40% de bonus aux dégâts (tous éléments) (1 tour)\nTemps de relance : Commun aux Crâs de l'équipe.",
    "icone": "images/sorts/fleche-absorbante.png"
   },
   {
@@ -9448,6 +10017,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9467,6 +10037,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9486,6 +10057,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9505,6 +10077,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9514,6 +10087,7 @@
    ],
    "classe": "Cra",
    "resume": "4 dégâts air (crit 6), bloque les déplacements 1 tour",
+   "texte_jeu": "Effet : Inflige 4 air, immobilise la cible (1 tour)\nCritique : Inflige 6 air, immobilise la cible ( 2 tours)",
    "icone": "images/sorts/tir-tranquilisant.png"
   },
   {
@@ -9544,6 +10118,7 @@
       "ennemis"
      ],
      "masque_cible": 8,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -9563,6 +10138,7 @@
       "ennemis"
      ],
      "masque_cible": 8,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -9572,6 +10148,7 @@
    ],
    "classe": "Cra",
    "resume": "-1 PO à toute l'équipe adverse, 2 tours",
+   "texte_jeu": "Effet : -1 PO (2 tours)\nCritique : -1 PO (3 tours)\nCible : Tous les ennemis",
    "icone": "images/sorts/tourmente-visuelle.png"
   },
   {
@@ -9601,12 +10178,15 @@
      "cibles": [
       "tous"
      ],
-     "masque_cible": 0,
+     "masque_cible": 1,
+     "declencheurs": [
+      "début du tour"
+     ],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 2
+     "duree": 3
     },
     {
      "effet": 210,
@@ -9620,16 +10200,20 @@
      "cibles": [
       "tous"
      ],
-     "masque_cible": 0,
+     "masque_cible": 1,
+     "declencheurs": [
+      "début du tour"
+     ],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 2
+     "duree": 3
     }
    ],
    "classe": "Sadi",
    "resume": "3 dégâts neutres au début du tour, 3 tours",
+   "texte_jeu": "Effet : Inflige 3 dégâts neutre à la cible au début de son tour (3 tours).\nCritique : Inflige 4 dégâts neutre à la cible au début de son tour (3 tours).\nUtilisation : Une cible ne peut être empoisonnée qu'une fois par tour.",
    "icone": "images/sorts/poison.png"
   },
   {
@@ -9660,6 +10244,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9669,6 +10254,7 @@
    ],
    "classe": "Sadi",
    "resume": "Invoque une poupée qui explose au contact",
+   "texte_jeu": "Effet : Invoque une sacrifiée (la sacrifiée charge l'ennemi le plus proche, en cas d'équidistance, elle choisit celui ayant le moins de PDV).",
    "icone": "images/sorts/la-sacrifiee.png"
   },
   {
@@ -9699,6 +10285,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9708,6 +10295,7 @@
    ],
    "classe": "Sadi",
    "resume": "Invoque un arbre immobile qui bloque le passage",
+   "texte_jeu": "Effet : Invoque un Arbre (Immobile et Stabilisé).",
    "icone": "images/sorts/arbre.png"
   },
   {
@@ -9735,9 +10323,10 @@
      "moyenne": 22.0,
      "critique": false,
      "cibles": [
-      "tous"
+      "alliés sauf lanceur"
      ],
      "masque_cible": 129,
+     "declencheurs": [],
      "zone": {
       "forme": 2,
       "parametres": [
@@ -9759,6 +10348,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -9768,6 +10358,7 @@
    ],
    "classe": "Sacri",
    "resume": "Soigne 22 PV en échange de 22 PV du lanceur",
+   "texte_jeu": "",
    "icone": "images/sorts/transfert-de-vie.png"
   },
   {
@@ -9796,6 +10387,7 @@
       "alliés"
      ],
      "masque_cible": 4,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -9815,6 +10407,7 @@
       "alliés"
      ],
      "masque_cible": 4,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -9824,6 +10417,7 @@
    ],
    "classe": "Panda",
    "resume": "Équipe impossible à déplacer, +20 % de blocage",
+   "texte_jeu": "Effet : Donne +20% de Blocage et stabilise toute l'équipe.",
    "icone": "images/sorts/stabilisation-de-groupe.png"
   },
   {
@@ -9854,6 +10448,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9873,6 +10468,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9892,6 +10488,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9911,6 +10508,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -9920,6 +10518,7 @@
    ],
    "classe": "Sacri",
    "resume": "7 dégâts terre (crit 12), -15 % de dégâts sur la cible",
+   "texte_jeu": "",
    "icone": "images/sorts/pied-du-sacrieur.png"
   },
   {
@@ -9950,6 +10549,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -9967,6 +10567,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -9985,16 +10586,20 @@
      "cibles": [
       "lanceur"
      ],
-     "masque_cible": 0,
+     "masque_cible": 2,
+     "declencheurs": [
+      "désenvoûtement"
+     ],
      "zone": {
       "forme": 32767,
       "parametres": []
      },
-     "duree": 2
+     "duree": "combat"
     }
    ],
    "classe": "Panda",
    "resume": "Rend ivre : +25 % de dégâts feu et +20 % d'esquive",
+   "texte_jeu": "Effet : +25% feu, +20% esquive.",
    "icone": "images/sorts/picole.png"
   },
   {
@@ -10025,6 +10630,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10044,6 +10650,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10053,6 +10660,7 @@
    ],
    "classe": "Panda",
    "resume": "-30 % de résistance (crit -45 %)",
+   "texte_jeu": "",
    "icone": "images/sorts/coup-de-bambou.png"
   },
   {
@@ -10083,6 +10691,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10102,6 +10711,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10111,6 +10721,7 @@
    ],
    "classe": "Sacri",
    "resume": "18 dégâts air + 18 terre, seulement sous 25 % de vie",
+   "texte_jeu": "Effet : Inflige 18 air et 18 terre\nUtilisation : Un lancer max par tour, Uniquement quand les PDV du Sacrieur sont inférieurs à 25% de son total de PDV. La portée de ce sort ne peut pas être augmentée",
    "icone": "images/sorts/demence.png"
   },
   {
@@ -10141,6 +10752,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10160,6 +10772,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10169,6 +10782,7 @@
    ],
    "classe": "Roub",
    "resume": "Vole 6 PV eau (crit 8)",
+   "texte_jeu": "Effet : Vole 6 PDV eau (Vole 8 PDV eau aux invocations)\nCritique : Vole 8 PDV eau (Vole 11 PDV eau aux invocations)",
    "icone": "images/sorts/larcin.png"
   },
   {
@@ -10199,6 +10813,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10218,6 +10833,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10237,6 +10853,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10256,6 +10873,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10275,6 +10893,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10294,6 +10913,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10313,11 +10933,12 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 9163,
@@ -10332,11 +10953,12 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 9166,
@@ -10351,11 +10973,12 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 9164,
@@ -10370,15 +10993,17 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     }
    ],
    "classe": "Roub",
    "resume": "6 dégâts feu + 2 air par PA et PM restants, puis vide PA et PM",
+   "texte_jeu": "",
    "icone": "images/sorts/pulsar.png"
   },
   {
@@ -10392,8 +11017,8 @@
    ],
    "relance": 0,
    "en_ligne": false,
-   "degats_moyens": 9.0,
-   "degats_critique": 11.0,
+   "degats_moyens": 6.0,
+   "degats_critique": 8.0,
    "degats_au_lanceur": 0,
    "effets": [
     {
@@ -10409,6 +11034,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10428,6 +11054,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10446,12 +11073,15 @@
      "cibles": [
       "tous"
      ],
-     "masque_cible": 0,
+     "masque_cible": 1,
+     "declencheurs": [
+      "par PM utilisé"
+     ],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 2
+     "duree": 1
     },
     {
      "effet": 9134,
@@ -10465,16 +11095,20 @@
      "cibles": [
       "tous"
      ],
-     "masque_cible": 0,
+     "masque_cible": 1,
+     "declencheurs": [
+      "par PM utilisé"
+     ],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 2
+     "duree": 1
     }
    ],
    "classe": "Roub",
    "resume": "6 dégâts eau, puis 3 par PM dépensé par la cible",
+   "texte_jeu": "Effet : Inflige 6 eau, Inflige 3 eau par PM utilisé par la cible à son prochain tour\nCritique : Inflige 8 eau, Inflige 3 eau par PM utilisé par la cible à son prochain tour",
    "icone": "images/sorts/cigue.png"
   },
   {
@@ -10505,11 +11139,12 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 9104,
@@ -10524,11 +11159,12 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
      },
-     "duree": 1
+     "duree": 0
     },
     {
      "effet": 9081,
@@ -10543,6 +11179,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10562,6 +11199,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10571,6 +11209,7 @@
    ],
    "classe": "Roub",
    "resume": "4 dégâts air, le lanceur recule d'une case",
+   "texte_jeu": "",
    "icone": "images/sorts/evasion.png"
   },
   {
@@ -10599,6 +11238,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10618,6 +11258,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10627,6 +11268,7 @@
    ],
    "classe": "Roub",
    "resume": "Piège une case ou inverse ses effets",
+   "texte_jeu": "",
    "icone": "images/sorts/mauvais-oeil.png"
   },
   {
@@ -10657,6 +11299,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -10675,16 +11318,20 @@
      "cibles": [
       "lanceur"
      ],
-     "masque_cible": 0,
+     "masque_cible": 2,
+     "declencheurs": [
+      "désenvoûtement"
+     ],
      "zone": {
       "forme": 32767,
       "parametres": []
      },
-     "duree": 2
+     "duree": "combat"
     }
    ],
    "classe": "Roub",
    "resume": "Permet une bombe de plus",
+   "texte_jeu": "",
    "icone": "images/sorts/arsenal.png"
   },
   {
@@ -10715,6 +11362,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10734,6 +11382,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10751,6 +11400,7 @@
       "lanceur"
      ],
      "masque_cible": 2,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10760,6 +11410,7 @@
    ],
    "classe": "Roub",
    "resume": "+60 % de résistance, mais très fragile aux zones",
+   "texte_jeu": "Effet : Le Roublard créé des images miroir sur sa case, et devient difficile à toucher (il obtient 60% de résistance à tout) mais il subit de plein fouet les sorts de zone (qui sont augmentés de 150%).",
    "icone": "images/sorts/evanescence.png"
   },
   {
@@ -10788,6 +11439,7 @@
       "lanceur"
      ],
      "masque_cible": 65536,
+     "declencheurs": [],
      "zone": {
       "forme": 32767,
       "parametres": []
@@ -10797,6 +11449,7 @@
    ],
    "classe": "Roub",
    "resume": "Au choix, 2 tours : +60 % de dégâts ou +60 % de résistance, l'inverse pour l'autre",
+   "texte_jeu": "Effet : La feinte défensive augmente les résistances de 60% et baisse les dommages d'autant. La feinte offensive augmente les dommages de 60% et baisse les résistances d'autant. (2 tours)",
    "icone": "images/sorts/feinte.png"
   },
   {
@@ -10827,6 +11480,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10836,6 +11490,7 @@
    ],
    "classe": "Roub",
    "resume": "Bombe de 12 PV : 15 dégâts feu à 2 cases en explosant",
+   "texte_jeu": "Effet : Le Roublard invoque une bombe disposant de 12 PDV, qui s'auto-inflige 2 dégâts par tour. Quand la bombe meurt, elle explose ce qui inflige 15 feu (2 cases autour d'elle).\nUtilisation : Le lanceur doit pouvoir invoquer, La portée de ce sort ne peut pas être augmentée",
    "icone": "images/sorts/bombe-incendiaire.png"
   },
   {
@@ -10866,6 +11521,7 @@
       "tous"
      ],
      "masque_cible": 1,
+     "declencheurs": [],
      "zone": {
       "forme": 1,
       "parametres": []
@@ -10875,6 +11531,7 @@
    ],
    "classe": "Roub",
    "resume": "Bombe de 12 PV : 4 dégâts eau, -2 PA et -1 PM en explosant",
+   "texte_jeu": "Effet : Le Roublard invoque une bombe disposant de 12 PDV, qui s'auto-inflige 2 dégâts par tour. Quand la bombe meurt, elle explose provoquant une perte de 2 PA, 1 PM et inflige 4 eau (2 cases autour d'elle).\nUtilisation : Le lanceur doit pouvoir invoquer, La portée de ce sort ne peut pas être augmentée",
    "icone": "images/sorts/bombe-a-eau.png"
   }
  ],
@@ -10914,6 +11571,7 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
@@ -10933,6 +11591,7 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
@@ -10978,6 +11637,7 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
@@ -10997,6 +11657,7 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
@@ -11016,11 +11677,12 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
        },
-       "duree": 1
+       "duree": 0
       },
       {
        "effet": 117,
@@ -11035,11 +11697,12 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
        },
-       "duree": 1
+       "duree": 0
       }
      ]
     }
@@ -11080,6 +11743,7 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
@@ -11099,6 +11763,7 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
@@ -11144,11 +11809,12 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
        },
-       "duree": 1
+       "duree": 0
       },
       {
        "effet": 1812,
@@ -11163,11 +11829,12 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
        },
-       "duree": 1
+       "duree": 0
       },
       {
        "effet": 120,
@@ -11182,11 +11849,12 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
        },
-       "duree": 1
+       "duree": 0
       }
      ]
     }
@@ -11243,6 +11911,7 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
@@ -11262,6 +11931,7 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
@@ -11279,6 +11949,7 @@
         "lanceur"
        ],
        "masque_cible": 2,
+       "declencheurs": [],
        "zone": {
         "forme": 32767,
         "parametres": []
@@ -11296,6 +11967,7 @@
         "lanceur"
        ],
        "masque_cible": 2,
+       "declencheurs": [],
        "zone": {
         "forme": 32767,
         "parametres": []
@@ -11341,6 +12013,7 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
@@ -11360,11 +12033,12 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
        },
-       "duree": 1
+       "duree": 0
       },
       {
        "effet": 319,
@@ -11379,6 +12053,7 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
@@ -11398,11 +12073,12 @@
         "tous"
        ],
        "masque_cible": 1,
+       "declencheurs": [],
        "zone": {
         "forme": 1,
         "parametres": []
        },
-       "duree": 1
+       "duree": 0
       }
      ]
     }
