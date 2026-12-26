@@ -6,7 +6,7 @@ Builder d'équipes en français pour Arena Returns, mode Élite. Site statique, 
 - **Objets** : tri par PA, PM, PO, PV, résistance, dégâts, critique, renvoi, esquive, blocage, initiative, soin, prix ou rentabilité.
 - **Sorts** : tri par dégâts par PA, dégâts par kama, soin, retrait de PA ou PM, portée.
 - **Partage** : l'équipe entière tient dans le lien.
-- **Jeu** : importe et exporte les fichiers `.atd` du dossier `saves/Teams`.
+- **Export** : chaque équipe s'exporte en `.atd`, en lien ou en texte. Le builder importe aussi les fichiers `.atd` du dossier `saves/Teams`.
 
 ## Lancer
 
@@ -18,4 +18,4 @@ Une régression sur les 52 objets portés donne le prix moyen de chaque stat (en
 
 ## Mentions
 
-Projet de fan non officiel, sans lien avec Ankama ni Arena Returns. Aucune image du jeu n'est utilisée. Les noms appartiennent à leurs auteurs.
+Projet de fan non officiel, sans lien avec Ankama ni Arena Returns. Les icônes sont originales, aucune image du jeu n'est utilisée. Les noms appartiennent à leurs auteurs.
