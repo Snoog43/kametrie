@@ -24,6 +24,8 @@ Une régression sur les 52 objets portés donne le prix moyen de chaque stat (en
 
 Sans image, le site garde son icône. N'ajoute que des images que tu as le droit de publier.
 
+`images/sprites` contient les personnages en pied, nommés `classe-sexe-tenue-orientation.png` (ex. `iop-m-tenue1-1.png`). Le site ne les utilise pas encore.
+
 ## Mentions
 
-Projet de fan non officiel, sans lien avec Ankama ni Arena Returns. Les icônes fournies sont originales. Les noms appartiennent à leurs auteurs.
+Projet de fan non officiel, sans lien avec Ankama ni Arena Returns. Les icônes dessinées en SVG sont originales. Les images de `images/` viennent du client Arena Returns et restent la propriété d'Ankama et de leurs auteurs. Les noms appartiennent à leurs auteurs.
