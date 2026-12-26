@@ -1,0 +1,131 @@
+﻿id;nom;classe;prix;pa;po_min;po_max;relance;en_ligne;degats_moyens;degats_critique;degats_au_lanceur;effets;effets_critique
+3;Flèche Chercheuse;Cra;200;3;5;8;0;0;5.0;7.0;0;Inflige 5 air;Inflige 7 air
+4;Pression;Iop;200;3;1;1;0;0;10.0;15.0;0;Inflige 10 terre;Inflige 15 terre
+5;Épée du destin;Iop;250;5;1;3;0;0;15.0;22.0;0;Inflige 10 air | Inflige 5 terre;Inflige 15 air | Inflige 7 terre
+6;Bond;Iop;150;2;1;2;0;0;0;0;0;Téléporte le combattant [lanceur];
+7;Vitalité;Iop;250;1;0;0;1 fois par combat;0;0;0;0;+25 PDV [lanceur] | +10% résistance [lanceur];+35 PDV [lanceur] | +15% résistance [lanceur]
+8;Guide de Bravoure;Iop;100;1;0;0;0;0;0;0;0;+15% (tous éléments);+20% (tous éléments)
+9;Mutilation;Iop;150;1;0;0;0;0;0;0;5.0;Inflige 5 air [lanceur] | +25% (tous éléments) [lanceur];
+10;Pile ou Face;Eca;200;3;2;5;0;0;7.5;11.0;0;Inflige 3D4 air | Soigne 1D4 PDV;Inflige 4D4+1 air
+11;Esprit Félin;Eca;200;3;1;1;0;0;13.0;16.5;8.0;Inflige 4D4+3 air | Inflige 2D4+3 eau [lanceur];Inflige 5D4+4 air | Inflige 1D4+1 eau [lanceur]
+12;Bond du Félin;Eca;100;2;1;1;0;0;0;0;0;Téléporte le combattant [lanceur];
+13;Tout ou Rien;Eca;100;2;0;0;3;0;0;0;0;Inflige 20% des PDV actuel de la cible neutre [lanceur] | Soigne 1D6+4 PDV [lanceur];
+14;Trèfle;Eca;150;4;0;2;1 fois par combat;0;0;0;0;+15% critique [alliés] | +15% critique [lanceur];+20% critique [alliés] | +20% critique [lanceur]
+15;Guigne;Eca;150;3;1;7;1;0;0;0;0;+100% EC | action 149;
+16;Flèche Magique;Cra;150;3;2;5;0;0;7.0;11.0;0;Inflige 7 feu;Inflige 11 feu
+17;Flèche Glacée;Cra;200;3;1;3;0;0;4.0;6.0;0;Inflige 4 eau | -1 PA | -1 PM;Inflige 6 eau | -1 PA | -2 PM
+18;Flèche Enflammée;Cra;350;6;2;5;1;1;16.0;22.0;0;Inflige 16 feu;Inflige 22 feu
+19;Œil de Taupe;Cra;100;1;1;7;0;0;0;0;0;-1 PO;-1 PO
+20;Œil de Lynx;Cra;100;1;0;1;1;0;0;0;0;+1 PO;
+21;Mot Curatif;Eni;100;3;0;0;0;0;0;0;0;Soigne 6 PDV [lanceur];Soigne 9 PDV [lanceur]
+22;Mot Soignant;Eni;200;3;1;2;0;0;0;0;0;Soigne 7 PDV;Soigne 9 PDV
+23;Mot Stimulant;Eni;150;3;0;2;1 fois par combat;0;0;0;0;+1 PA maximum [alliés] | Peut être relancé 3 tours après avoir été désenvouté;
+24;Mot de Sacrifice;Eni;100;3;1;2;0;0;0;0;9.0;Soigne 10 PDV | Inflige 9 feu [lanceur];Soigne 12 PDV | Inflige 7 feu [lanceur]
+25;Mot Revitalisant;Eni;200;5;0;0;0;0;0;0;0;Soigne 10 PDV;Soigne 15 PDV
+26;Assaut;Sacri;200;3;1;2;0;1;7.0;10.0;0;Inflige 7 air | Change de position avec la cible;Inflige 10 air | Change de position avec la cible
+27;Attirance;Sacri;100;4;1;7;0;1;0;0;0;Attire la cible de 3 cases;
+28;Transposition;Sacri;200;3;1;4;0;0;0;0;0;Change de position avec la cible;
+29;Folie Sanguinaire;Sacri;200;2;1;1;0;0;3.0;4.0;0;Vole 10 PDV terre [alliés] | Vole 3 PDV terre [ennemis];Vole 15 PDV terre [alliés] | Vole 4 PDV terre [ennemis]
+30;Furie;Sacri;150;2;1;1;0;0;5.0;7.0;0;Inflige 5 air | +15% air [lanceur];Inflige 7 air | +20% air [lanceur]
+31;Attaque Nuageuse;Feca;250;4;1;4;0;1;10.0;16.0;0;Inflige 5 eau | Inflige 5 feu;Inflige 8 eau | Inflige 8 feu
+32;Armure Orageuse;Feca;100;1;0;0;5;0;0;0;0;+25% rés. air [lanceur] | +25% rés. feu [lanceur] | Rend intransposable [lanceur] | Peut être relancé 2 tours après avoir été désenvouté [lanceur];
+33;Armure Avalanche;Feca;100;1;0;0;5;0;0;0;0;+25% rés. eau [lanceur] | +25% rés. terre [lanceur] | Rend impossible a porter [lanceur] | Peut être relancé 2 tours après avoir été désenvouté [lanceur];
+34;Immunité;Feca;150;2;0;1;8;0;0;0;0;Immunise la cible [alliés] | Stabilise la cible (impossible à pousser ou attirer) [alliés];
+35;Faiblesse;Feca;100;1;1;1;0;0;0;0;0;-25% (tous éléments) | -15% résistance | Esquive -20%;-30% (tous éléments) | -20% résistance | Esquive -40%
+36;Bouclier Féca;Feca;150;4;0;1;5;0;0;0;0;+20% résistance [alliés] | Blocage +20% [alliés] | Peut être relancé 2 tours après avoir été désenvouté | +30% résistance contre les sorts de zone [alliés];
+37;Maladresse;Enu;150;1;1;5;0;0;0;0;0;-1 PM | Esquive -20%;-2 PM | Esquive -20%
+38;Lancer de Pièces;Enu;250;2;1;4;0;0;5.0;7.0;0;Inflige 5 eau;Inflige 7 eau
+39;Accélération;Enu;100;2;0;3;2;0;0;0;0;+1 PM maximum [alliés] | Esquive +20% [alliés];+1 PM maximum [alliés] | Esquive +20% [alliés]
+40;Pelle Fantomatique;Enu;250;5;1;4;0;0;10.0;15.0;0;Désenvoûte la cible | Inflige 10 eau;Désenvoûte la cible | Inflige 15 eau
+41;Pelle Massacrante;Enu;300;6;1;3;0;0;16.0;22.0;0;Inflige 8 eau | Inflige 8 air;Inflige 11 eau | Inflige 11 air
+42;Ralentissement;Xel;200;1;1;6;0;0;0;0;0;-1 PA;-2 PA
+43;Aiguille;Xel;200;3;2;6;0;0;6.0;9.0;0;Inflige 6 feu [combattants] | Inflige 8 feu [invocations];Inflige 9 feu [combattants] | Inflige 11 feu [invocations]
+44;Horloge;Xel;300;6;2;7;0;1;21.0;26.0;0;Inflige 21 eau;Inflige 26 eau
+45;Fuite du temps;Xel;100;4;1;5;6;0;0;0;0;Téléporte le combattant [lanceur] | +2 PA [lanceur];Téléporte le combattant [lanceur] | +4 PA [lanceur]
+46;Dévouement;Xel;150;4;1;3;0;0;0;0;0;+2 PA maximum [alliés];+3 PA maximum [alliés]
+47;Momification;Xel;150;4;0;0;1 fois par combat;0;0;0;0;Change l'apparence [lanceur] | +100% rés. pertes de PA [lanceur] | +100% rés. pertes de PM [lanceur] | Esquive -20% [lanceur] | Peut être relancé 3 tours après avoir été désenvouté [lanceur];
+48;Altruisme;Eni;100;4;0;0;0;0;0;0;0;Soigne 7 PDV [lanceur];Soigne 9 PDV [lanceur]
+49;Force de l'Âge;Enu;100;2;0;0;2;0;0;0;0;+30% (tous éléments) [lanceur] | +2 PM [lanceur] | +100% rés. pertes de PM [lanceur];
+50;Punition;Sacri;300;6;1;1;0;0;25.0;30.0;8.0;Inflige 25 terre | Inflige 8 eau [lanceur];Inflige 30 terre | Inflige 4 eau [lanceur]
+51;Tofu;Osa;200;3;1;1;0;0;0;0;0;Invoque une créature;
+55;Bénédiction Animale;Osa;250;3;0;0;1 fois par combat;0;0;0;0;+1 invocation [lanceur] | Peut être relancé 3 tours après avoir été désenvouté [lanceur];
+57;Fouet;Osa;50;3;1;3;0;0;0;0;0;Inflige 15 terre [invocations];Inflige 20 terre [invocations]
+61;Corbeau;Osa;100;2;1;3;0;0;3.0;4.0;0;Inflige 3 feu;Inflige 4 feu
+63;Coup Sournois;Sram;150;4;1;1;0;0;9.0;14.0;0;Inflige 9 air | Pousse la cible de 3 cases;Inflige 14 air | Pousse la cible de 3 cases
+65;Diversion;Sram;100;2;0;7;0;0;0;0;0;Tourne le regard de la cible;
+67;Peur;Sram;150;1;1;1;0;0;0;0;0;Pousse la cible de 1 case;
+69;Double;Sram;200;6;1;1;5;0;0;0;0;Invoque un double;
+71;Vol de vie;Sram;200;3;1;1;0;0;6.0;8.0;0;Vole 6 PDV eau [combattants] | Vole 8 PDV eau [invocations];Vole 8 PDV eau [combattants] | Vole 11 PDV eau [invocations]
+73;Attaque Mortelle;Sram;350;6;1;1;0;0;22.0;30.0;0;Inflige 11 eau | Inflige 11 air;Inflige 15 eau | Inflige 15 air
+75;Ronce;Sadi;200;4;1;4;0;0;11.0;15.0;0;Inflige 11 terre;Inflige 15 terre
+79;Savoir Poupesque;Sadi;200;4;0;0;1 fois par combat;0;0;0;0;+1 invocation [lanceur] | Peut être relancé 3 tours après avoir été désenvouté [lanceur];
+83;Tremblement;Sadi;150;2;1;36;0;0;8.0;0;0;Inflige 8 terre;
+85;Sacrifice Poupesque;Sadi;150;3;1;1;0;0;0;0;0;Vole 13 PDV feu [alliés, invocations] | Inflige 13 feu [ennemis, invocations];
+109;La Folle;Sadi;200;4;1;1;0;0;0;0;0;Invoque une créature;
+110;Bouftou;Osa;250;4;1;1;2;0;0;0;0;Invoque une créature;
+111;Prespic;Osa;200;5;1;1;0;0;0;0;0;Invoque une créature;
+112;La Bloqueuse;Sadi;250;4;1;1;2;0;0;0;0;Invoque une créature;
+126;Karcham;Panda;200;4;1;1;0;0;0;0;0;Porte la cible. Celle-ci n'est plus ciblable par aucun effets (mais subit les effets de zone), en contrepartie, elle ne peut plus lancer de sort ou frapper avec une arme.;
+127;Karzam;Panda;150;4;1;4;0;1;12.0;0;0;Jette le combattant porté | Inflige 12 dommages neutre [ennemis];
+128;Flasque Explosive;Panda;350;4;1;4;0;0;7.0;11.0;0;Inflige 7 feu;Inflige 11 feu
+129;Pandatak;Panda;300;5;2;5;0;1;12.0;16.0;0;Inflige 12 terre;Inflige 16 terre
+130;Stabilisation;Panda;100;1;0;1;5;0;0;0;0;Stabilise la cible (impossible à pousser ou attirer) | Blocage +40%;
+131;Souffle Alcoolisé;Panda;150;3;1;1;0;0;9.0;13.0;0;Inflige 9 feu;Inflige 13 feu
+132;Chamrak;Panda;200;2;1;4;0;1;0;0;0;Jette le combattant porté;
+133;Mot de Régénération;Eni;250;3;0;3;0;0;0;0;0;Soigne 3 PDV;Soigne 5 PDV
+134;Roulette;Eca;100;1;0;0;3;0;0;0;0;Empoisonne la cible : 2 dommages neutre par PA utilisé [lanceur];Empoisonne la cible : 3 dommages neutre par PA utilisé [lanceur]
+135;Sacrifice;Sacri;150;3;1;3;4;0;0;0;0;Intercepte les dégâts directs subis par la cible et échange de position avec elle;
+136;Puissance Sylvestre;Sadi;100;2;0;0;6;0;0;0;0;Soigne 10 PDV [lanceur] | Immunise la cible [lanceur] | Pétrifie la cible [lanceur] | Stabilise la cible (impossible à pousser ou attirer) [lanceur] | Rend impossible a porter [lanceur] | Rend intransposable [lanceur];
+137;Bulle;Feca;350;3;5;5;0;0;9.0;12.0;0;Inflige 9 eau;Inflige 12 eau
+138;Rebond;Feca;100;2;0;0;4;0;0;0;0;Renvoie les dégâts occasionés par des sorts [lanceur] | Redirection des dégâts [lanceur];
+139;Trêve;Feca;100;3;0;0;6;0;0;0;0;Stabilise la cible (impossible à pousser ou attirer) [lanceur] | Immunise la cible [lanceur];
+140;Téléportation;Feca;150;4;1;5;6;0;0;0;0;Téléporte le combattant [lanceur];
+141;Piqûre Motivante;Osa;200;3;1;2;0;0;0;0;0;+6 PA maximum [alliés, invocations];
+142;Carapace;Osa;150;2;1;4;4;0;0;0;0;Immunise la cible [alliés, invocations] | Blocage +20% [alliés, invocations];
+143;Craqueleur;Osa;300;6;1;1;4;0;0;0;0;Invoque une créature;
+144;Cri de l'Ours;Osa;150;3;0;0;2;0;0;0;0;+100% critique [alliés, invocations];
+145;Tanière des Roches;Enu;200;2;0;0;7;0;0;0;0;La cible devient invisible [lanceur];
+147;Corruption;Enu;150;5;1;5;1;0;0;0;0;Immobilise la cible [ennemis] | Blocage -40% [ennemis] | Soigne 30 PDV [ennemis];Immobilise la cible [ennemis] | Blocage -60% [ennemis]
+148;Fossilisation;Enu;200;5;1;2;1;1;16.0;20.0;0;Vole 1 PM | Inflige 16 terre;Vole 2 PM | Inflige 20 terre
+149;Maladresse de Masse;Enu;150;2;0;0;6;0;0;0;0;-2 PM [lanceur] | Esquive -20% [lanceur];
+150;Contre;Xel;100;2;0;2;4;0;0;0;0;Renvoie 50% des dégâts reçus [lanceur] | Renvoie 30% des dégâts reçus;+2 PA [lanceur] | Renvoie 50% des dégâts reçus [lanceur] | Renvoie 30% des dégâts reçus
+151;Invisibilité;Sram;250;2;0;0;7;0;0;0;0;La cible devient invisible [lanceur];
+152;Invisibilité d'Autrui;Sram;150;2;1;1;7;0;0;0;0;La cible devient invisible [alliés];
+153;Brume;Sram;100;2;0;2;8;0;0;0;0;Pose un piège;Pose un piège
+154;Piège Mortel;Sram;400;7;1;1;6;0;0;0;0;Pose un piège;
+155;Poussière Temporelle;Xel;300;6;1;4;0;0;11.0;15.0;0;Inflige 11 feu;Inflige 15 feu
+156;Vol du Temps;Xel;200;4;1;3;0;0;6.0;10.0;0;Inflige 6 feu | Vole 1 PA;Inflige 10 feu | Vole 1 PA
+157;Cadran de Xélor;Xel;150;4;1;1;5;0;0;0;0;Invoque un Mirroir;
+158;Perception;Eca;100;1;1;4;1;0;0;0;0;+1 PO [lanceur] | Révèle les combattants invisibles;
+159;Loterie;Eca;200;5;2;5;0;0;11.5;16.0;0;Inflige 1D8+7 air;Inflige 2D8+7 air
+160;Fascination;Eca;150;6;0;0;2;0;0;0;0;Pétrifie la cible;
+161;Mot d'Effacement;Eni;100;1;0;0;6;0;0;0;0;La cible devient invisible [lanceur] | Soigne 6 PDV [lanceur] | Soigne 6 PDV;
+162;Mot de Jouvence;Eni;150;3;0;3;1;0;0;0;0;Désenvoûte la cible;
+163;Mot de Torture;Eni;250;4;0;0;1 fois par combat;0;0;0;35.0;+10 PDV [alliés] | Inflige 35 feu [lanceur];+12 PDV [alliés] | Inflige 30 feu [lanceur]
+164;Couper;Iop;150;3;1;2;1;1;0;0;0;Inflige 25% des PDV actuel de la cible neutre;Inflige 35% des PDV actuel de la cible neutre
+165;Colère de Iop;Iop;300;8;0;0;0;0;22.0;28.0;0;Inflige 22 feu | Esquive -40%;Inflige 28 feu | Esquive -60%
+166;Épée Céleste;Iop;200;4;1;3;0;1;10.0;15.0;0;Inflige 10 terre;Inflige 15 terre
+167;Amplification;Iop;100;2;0;1;0;0;0;0;0;+15% (tous éléments) [alliés];+20% (tous éléments) [alliés]
+168;Flèche de Recul;Cra;250;3;2;5;0;1;5.0;7.0;0;Inflige 5 air | Pousse la cible de 2 cases;Inflige 7 air | Pousse la cible de 3 cases
+169;Flèche Absorbante;Cra;150;4;1;6;1;0;0;0;0;Vole 25% de bonus aux dégâts (tous éléments);Vole 40% de bonus aux dégâts (tous éléments)
+170;Tir Tranquilisant;Cra;150;4;2;6;3;0;4.0;6.0;0;Inflige 4 air | Immobilise la cible;Inflige 6 air | Immobilise la cible
+171;Tourmente Visuelle;Cra;100;2;0;0;4;0;0;0;0;-1 PO [ennemis];-1 PO [ennemis]
+173;Poison;Sadi;150;2;1;4;0;0;0;0;0;Empoisonne la cible : 3 dommages neutre par PA utilisé;Empoisonne la cible : 4 dommages neutre par PA utilisé
+174;La Sacrifiée;Sadi;300;4;1;1;3;0;0;0;0;Invoque une créature;
+175;Arbre;Sadi;100;2;1;2;2;0;0;0;0;Invoque une créature;
+176;Transfert de Vie;Sacri;150;6;0;0;2;0;0;0;22.0;Soigne 22 PDV | Inflige 22 feu [lanceur];
+179;Stabilisation de groupe;Panda;100;2;0;0;6;0;0;0;0;Stabilise la cible (impossible à pousser ou attirer) [alliés] | Blocage +20% [alliés];
+204;Pied du sacrieur;Sacri;100;3;1;1;0;0;7.0;12.0;0;Inflige 7 terre | -15% (tous éléments);Inflige 12 terre | -20% (tous éléments)
+407;Picole;Panda;100;2;0;0;1 fois par combat;0;0;0;0;+20% feu [lanceur] | Ivre [lanceur] | Peut être relancé 2 tours après avoir été désenvouté [lanceur];
+408;Coup de bambou;Panda;100;2;1;6;0;0;0;0;0;-30% résistance;-45% résistance
+409;Démence;Sacri;200;4;1;1;0;0;36.0;0;0;Inflige 18 air | Inflige 18 terre;
+442;Larcin;Roub;200;3;1;3;0;0;5.0;8.0;0;Vole 5 PDV eau;Vole 8 PDV eau
+443;Pulsar;Roub;200;3;1;5;0;0;6.0;9.0;0;Inflige 6 feu | Inflige 2 air par PA possédé | Inflige 2 air par PM possédé | Perd tous ses PAs [lanceur] | Perd tous ses PMs [lanceur];Inflige 9 feu | Inflige 2 air par PA possédé | Inflige 2 air par PM possédé | Perd tous ses PAs [lanceur] | Perd tous ses PMs [lanceur]
+444;Cigüe;Roub;150;4;1;4;0;0;9.0;11.0;0;Inflige 6 eau | Inflige 3 eau;Inflige 8 eau | Inflige 3 eau
+445;Évasion;Roub;100;2;1;1;0;0;4.0;6.0;0;Est repoussé de 1 case dans la direction opposé à la cible | Inflige 4 air;Est repoussé de 1 case dans la direction opposé à la cible | Inflige 6 air
+449;Mauvais oeil;Roub;100;1;1;7;1;0;0;0;0;Maudit une case ou un piège en inversant ses bonus ou en doublant ses malus | Pose un piège;
+450;Arsenal;Roub;100;2;0;0;1 fois par combat;0;0;0;0;+1 invocation [lanceur] | Peut être relancé 3 tours après avoir été désenvouté [lanceur];
+451;Évanescence;Roub;100;2;0;0;3;0;0;0;0;-150% résistance contre les sorts de zone. [lanceur] | +60% résistance [lanceur] | Devient Evanescent [lanceur];
+452;Feinte;Roub;150;0;0;0;4;0;0;0;0;Pas d'effet [lanceur];
+456;Bombe incendiaire;Roub;150;4;1;1;1;0;0;0;0;Invoque une créature;
+457;Bombe à eau;Roub;100;3;1;1;1;0;0;0;0;Invoque une créature;

@@ -1,0 +1,76 @@
+﻿id;nom;emplacement;prix;pa;pm;po;pv;ini;cc;soin;renvoi;blocage;esquive;rzone;rf;rt;re;ra;df;dt;de;da;arme_pa;arme_po;arme_effets
+1;Razielle;arme;200;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;3;1-1;Inflige 8 eau | crit: Inflige 10 eau
+2;Kwaklame;arme;200;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;3;1-1;Inflige 8 air | crit: Inflige 10 air
+11;Lyoda Da;arme;200;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;3;1-1;Inflige 8 terre | crit: Inflige 10 terre
+12;Comète;arme;200;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;3;1-1;Inflige 8 feu | crit: Inflige 10 feu
+15;Bashers;arme;100;0;0;0;0;5;0;0;0;0;0;0;0;0;0;0;0;0;0;0;3;1-1;crit: Inflige 8 eau | Inflige 6 eau
+21;Fourbeuses;arme;100;0;0;0;0;10;0;0;0;0;0;0;0;0;0;0;0;0;0;0;3;1-1;Inflige 6 terre | crit: Inflige 8 terre
+22;Rafeuses;arme;100;0;0;0;0;15;0;0;0;0;0;0;0;0;0;0;0;0;0;0;3;1-1;crit: Inflige 8 air | Inflige 6 air
+23;Hishantes;arme;100;0;0;0;0;20;0;0;0;0;0;0;0;0;0;0;0;0;0;0;3;1-1;Inflige 6 feu | crit: Inflige 8 feu
+28;La Corde;arme;200;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;5;2-5;crit: Inflige 14 terre | Inflige 10 terre
+29;Arc Hidsad;arme;200;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;5;2-5;Inflige 11 feu | crit: Inflige 15 feu | Inflige 2 feu [lanceur] | crit: Inflige 2 feu [lanceur]
+34;Arc Scie Clone;arme;200;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;5;2-5;Inflige 8 eau à la cible et à toutes les entités de même classe dans son équipe
+37;Arc Ange;arme;250;0;0;0;0;0;0;0;0;0;40;0;0;0;0;0;0;0;0;0;5;2-5;Inflige 9 air | crit: Inflige 11 air
+40;Célestine;arme;100;0;0;0;0;0;0;20;0;0;0;0;0;0;0;0;0;0;0;0;4;1-3;Soigne 5 PDV | crit: Soigne 7 PDV
+43;Meneuse;arme;100;0;0;0;0;0;0;0;0;0;20;0;0;0;0;0;0;0;0;0;4;1-3;Esquive +60%
+49;Pataflone;arme;100;0;0;0;0;0;0;0;0;0;0;20;0;0;0;0;0;0;0;0;4;3-4;+60% résistance contre les sorts de zone
+65;Cerberus;arme;100;0;0;0;0;-20;0;0;0;0;0;0;0;0;0;0;0;0;0;0;6;1-1;Inflige 10 terre | crit: Inflige 14 terre
+69;Falistos;arme;100;0;0;0;0;-10;0;0;0;0;0;0;0;0;0;0;0;0;0;0;6;1-1;Inflige 10 feu | crit: Inflige 14 feu
+70;Kassgoul;arme;100;0;0;0;0;-15;0;0;0;0;0;0;0;0;0;0;0;0;0;0;6;1-1;crit: Inflige 14 eau | Inflige 10 eau
+73;Nitruhant;arme;100;0;0;0;0;-5;0;0;0;0;0;0;0;0;0;0;0;0;0;0;6;1-1;Inflige 10 air | crit: Inflige 14 air
+79;Pelle Melle;arme;200;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;4;1-1;crit: Inflige 15 eau | Inflige 10 eau
+82;Fossoyeuse Infidèle;arme;200;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;4;1-1;crit: Inflige 15 terre | Inflige 10 terre
+84;Lune Rouge;arme;200;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;4;1-1;crit: Inflige 15 feu | Inflige 10 feu
+85;Solote;arme;200;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;4;1-1;crit: Inflige 15 air | Inflige 10 air
+88;Chienchien;familier;50;0;0;0;0;-30;0;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+89;Chacha;familier;50;0;0;0;0;30;0;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+90;Wabbit;familier;200;0;0;1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+91;Bwak de Terre;familier;50;0;0;0;0;0;0;0;0;0;0;0;0;20;0;0;0;0;0;0;;;
+92;Bwak de Feu;familier;50;0;0;0;0;0;0;0;0;0;0;0;20;0;0;0;0;0;0;0;;;
+93;Bwak d'Air;familier;50;0;0;0;0;0;0;0;0;0;0;0;0;0;0;20;0;0;0;0;;;
+94;Bwak d'Eau;familier;50;0;0;0;0;0;0;0;0;0;0;0;0;0;20;0;0;0;0;0;;;
+95;Moon;familier;450;0;1;1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+96;Cape Tainflam;cape;50;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;5;0;0;0;;;
+97;Cape du Coq Hû;cape;50;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;5;0;;;
+98;Cape Orale;cape;200;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;15;15;15;15;;;
+99;Cape du Tofu Fou;cape;50;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;5;;;
+102;Dofusteuse;cape;300;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;25;25;25;25;;;
+103;Cape du Wa Wabbit;cape;300;1;0;0;10;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+104;La Guenille;cape;200;0;1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+105;Abracapa;cape;50;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;5;0;0;;;
+106;Cape Bouffante;cape;200;1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+107;Vegacape;cape;300;0;0;0;0;0;20;0;0;0;0;0;0;0;0;0;10;10;10;10;;;
+108;Coiffe du Ploukosse;coiffe;150;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;20;0;0;0;;;
+109;Kritter;coiffe;50;0;0;0;0;0;5;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+110;Dora;coiffe;50;0;0;0;0;0;0;0;0;0;20;0;0;0;0;0;0;0;0;0;;;
+111;Dantgoule;coiffe;150;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;20;0;0;;;
+112;Dragocoiffe;coiffe;150;0;0;0;10;0;0;0;0;0;0;0;10;10;10;10;0;0;0;0;;;
+113;Champo;coiffe;100;0;0;0;0;0;0;0;0;0;0;0;10;25;25;10;0;0;0;0;;;
+114;Clint;coiffe;100;0;0;0;0;0;0;0;0;0;0;0;25;10;10;25;0;0;0;0;;;
+115;Caracoiffe;coiffe;150;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;20;0;;;
+116;Corbacoiffe;coiffe;150;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;20;;;
+117;Cheveuleuse;coiffe;300;1;0;0;10;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+118;Dofus Émeraude;dofus;300;0;0;0;40;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+119;Dofus Turquoise;dofus;250;0;0;0;0;0;30;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+120;Dofus Pourpre;dofus;250;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;30;30;0;0;;;
+121;Dofus Cawotte;dofus;350;0;0;1;0;0;0;0;0;0;0;0;0;0;0;0;15;15;15;15;;;
+122;Dofus Vulbis;dofus;500;0;2;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+123;Dofus des Glaces;dofus;250;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;30;30;;;
+125;Coiffe du Bouftou;coiffe;350;1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;15;15;15;15;;;
+126;Champcoiffe;coiffe;150;0;0;0;5;0;10;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+127;Cape Champ-Champ;cape;150;0;0;0;0;0;20;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+128;Moskitogalurette;coiffe;300;0;0;1;10;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+129;Sac du petit Moskito;cape;300;0;0;1;10;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+130;Craquelocape;cape;200;0;0;0;20;0;0;0;0;20;0;0;0;0;0;0;0;0;0;0;;;
+131;Cape du Prespic;cape;250;0;0;0;0;0;0;0;35;0;0;0;0;0;0;0;0;0;0;0;;;
+132;Coiffe du Prespic;coiffe;150;0;0;0;0;0;0;0;20;0;0;0;0;0;0;0;0;0;0;0;;;
+133;Le Casqueleur;coiffe;200;0;0;0;10;0;0;0;0;40;0;0;0;0;0;0;0;0;0;0;;;
+156;Cape Plumelaches;cape;300;0;0;1;0;0;0;0;0;0;60;0;0;0;0;0;0;0;0;0;;;
+157;Couronne de Nidhane;coiffe;50;0;0;0;0;0;0;0;0;20;0;0;0;0;0;0;0;0;0;0;;;
+158;Tiduc;familier;300;0;1;0;0;0;0;0;0;0;40;0;0;0;0;0;0;0;0;0;;;
+159;Réhokul;familier;100;0;0;0;0;0;0;0;0;40;0;0;0;0;0;0;0;0;0;0;;;
+162;Fotome;familier;50;0;0;0;0;80;0;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+163;Kwoko;familier;250;0;0;0;15;0;0;0;0;0;0;0;20;20;20;20;0;0;0;0;;;
+164;Corbaka;familier;50;0;0;0;0;60;0;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+165;Atouin;familier;50;0;0;0;0;-80;0;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
+166;Abra;familier;50;0;0;0;0;-60;0;0;0;0;0;0;0;0;0;0;0;0;0;0;;;
