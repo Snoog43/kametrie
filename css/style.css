@@ -56,3 +56,4 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-grad
 .ico{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:hsl(var(--h) 95% 84%);background:linear-gradient(160deg,hsl(var(--h) 65% 48%/.62),hsl(var(--h) 65% 26%/.62));box-shadow:inset 0 1px 0 #ffffff4d,inset 0 0 0 1px hsl(var(--h) 80% 75%/.25)}
 .ico svg{width:62%;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.ico.grand{width:42px;height:42px;border-radius:14px}
 .puce .ico{width:23px;height:23px;border-radius:9px}.puce .ico svg{stroke-width:2.300}
+.ico img{display:none}.ico.photo svg{display:none}.ico.photo img{display:block;width:100%;height:100%;object-fit:contain;border-radius:inherit}

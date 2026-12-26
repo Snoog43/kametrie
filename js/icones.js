@@ -10,11 +10,17 @@ const C={feu:18,terre:38,eau:205,air:150,neutre:275,soin:340,def:225,bonus:50,ma
 const P={3:'fleche',16:'fleche',17:'fleche',18:'fleche',168:'pousse',169:'ondes',170:'verrou',171:'oeil',19:'oeil',20:'oeil',158:'oeil',4:'eclat',5:'epee',166:'epee',164:'epee',6:'saut',7:'soin',8:'haut',9:'sang',165:'flamme',167:'haut',10:'piece',11:'patte',12:'saut',13:'de',14:'feuille',15:'crane',134:'de',159:'de',160:'verrou',38:'piece',40:'eclat',41:'eclat',39:'botte',49:'chrono',148:'roche',147:'verrou',37:'bas',149:'bas',145:'ombre',42:'chrono',43:'sablier',44:'chrono',45:'saut',46:'plus',47:'verrou',150:'miroir',155:'ondes',156:'sablier',157:'miroir',26:'echange',28:'echange',27:'tire',29:'sang',30:'haut',50:'sang',135:'bouclier',176:'soin',204:'botte',409:'crane',31:'goutte',32:'vent',33:'roche',34:'bouclier',35:'bas',36:'bouclier',137:'goutte',138:'miroir',139:'verrou',140:'saut',75:'feuille',83:'roche',173:'poison',136:'feuille',175:'feuille',55:'plus',79:'plus',450:'plus',63:'pousse',67:'pousse',65:'oeil',71:'sang',73:'eclat',69:'echange',151:'ombre',152:'ombre',153:'vent',154:'piege',126:'haut',127:'pousse',132:'pousse',128:'flamme',129:'roche',130:'verrou',179:'verrou',131:'tonneau',407:'tonneau',408:'bas',442:'piece',443:'ondes',444:'poison',445:'saut',449:'piege',451:'echange',452:'echange',456:'bombe',457:'bombe',61:'vent',57:'eclat',141:'chrono',142:'bouclier',144:'haut',162:'eclat',163:'crane',161:'ombre'};
 const svg=(g,c,k)=>`<span class="ico ${k}" style="--h:${c}" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="${G[g]}"/></svg></span>`;
 const element=t=>/feu/.test(t)?C.feu:/terre/.test(t)?C.terre:/eau/.test(t)?C.eau:/ air|air /.test(t)?C.air:C.neutre;
-window.ICONES={
+const slug=s=>s.toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+// Une image déposée dans images/ remplace l'icône ; sinon, ou si elle ne charge pas, l'icône reste.
+const image=(d,nom,icone)=>{const f=window.IMAGES?.[d]?.[slug(nom)];return f?icone.replace('class="ico','class="ico photo').replace('</span>',`<img src="images/${d}/${f}" alt="" onerror="this.parentNode.classList.remove('photo');this.remove()"></span>`):icone};
+const dessin={
  classe:(c,h)=>svg(CLS[c],h,'grand'),
  sort(s){const g=s.g||[],t=g.includes('invocation');return svg(P[s.id]||(t?'patte':s.h?'soin':'eclat'),s.d||t&&/dégâts/.test(s.t)?element(s.t):s.h?C.soin:g.includes('protection')?C.def:g.includes('buff')||t?C.bonus:g.includes('debuff')?C.malus:C.neutre,'')},
  objet(o){const b=o.b;
   const el={df:C.feu,dt:C.terre,de:C.eau,da:C.air,rf:C.feu,rt:C.terre,re:C.eau,ra:C.air},cle=Object.keys(el).filter(k=>b[k]),deg=cle.filter(k=>k[0]=='d');
   const h=o.s==1?(o.h?C.soin:element(o.a||'')):b.pa?210:b.pm?130:deg.length&&deg.length<4?el[deg[0]]:cle.length==1?el[cle[0]]:b.pv?C.soin:b.renvoi?C.malus:b.po?185:deg.length?C.bonus:cle.length?C.def:C.neutre;
   return svg({1:'epee',2:'patte',3:'cape',4:'coiffe',5:'gemme'}[o.s],h,'')}};
+const D=window.DONNEES;
+window.ICONES={classe:(c,h)=>image('classes',D.classes[c].n,dessin.classe(c,h)),sort:s=>image('sorts',s.n,dessin.sort(s)),objet:o=>image('objets',o.n,dessin.objet(o))};
+if(Object.values(window.IMAGES||{}).some(x=>Object.keys(x).length))document.querySelector('footer').append(' Images du jeu © Ankama. Site gratuit, sans but commercial.');
 })();

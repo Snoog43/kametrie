@@ -16,6 +16,14 @@ Ouvre `index.html` dans un navigateur. Aucune installation.
 
 Une régression sur les 52 objets portés donne le prix moyen de chaque stat (environ 190 K le PA, 220 K le PM, 190 K le PO, 8 K le PV). La valeur est le prix estimé divisé par le prix payé. Les bonus d'élément sont moyennés sur les quatre éléments, donc un bonus d'un seul élément est sous-estimé pour un perso mono-élément. Les armes ne sont pas notées.
 
+## Ajouter des images
+
+1. Dépose les fichiers dans `images/classes`, `images/sorts` ou `images/objets`, nommés comme dans `images/NOMS.md`.
+2. Lance `node images/maj.js`.
+3. Envoie les changements sur GitHub.
+
+Sans image, le site garde son icône. N'ajoute que des images que tu as le droit de publier.
+
 ## Mentions
 
-Projet de fan non officiel, sans lien avec Ankama ni Arena Returns. Les icônes sont originales, aucune image du jeu n'est utilisée. Les noms appartiennent à leurs auteurs.
+Projet de fan non officiel, sans lien avec Ankama ni Arena Returns. Les icônes fournies sont originales. Les noms appartiennent à leurs auteurs.
