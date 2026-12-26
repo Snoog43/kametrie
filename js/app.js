@@ -1,0 +1,117 @@
+(()=>{'use strict';
+const {classes:CL,objets:OB,sorts:SO}=window.DONNEES,EQ=window.EQUIPES;
+const BUDGET=6000,BASE=600,MAX=6;
+const TYPE={1:'Arme',2:'Familier',3:'Cape',4:'Coiffe',5:'Dofus'};
+const ORDRE=Object.keys(CL),TEINTE=Object.fromEntries(ORDRE.map((c,i)=>[c,Math.round(i*360/ORDRE.length)]));
+const oById=new Map(OB.map(o=>[o.id,o])),sById=new Map(SO.map(s=>[s.id,s]));
+const $=(q,r=document)=>r.querySelector(q);
+const h=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nu=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/œ/g,'oe');
+const nb=n=>Math.round(n*100)/100+'',K=n=>n.toLocaleString('fr-FR')+' K',fr=n=>nb(n).replace('.',',');
+
+/* ---------- bonus ---------- */
+const RES=['rf','rt','re','ra'],DMG=['df','dt','de','da'],EL=['feu','terre','eau','air'];
+const moy=(b,ks)=>ks.reduce((s,k)=>s+(b[k]||0),0)/4,maxi=(b,ks)=>Math.max(...ks.map(k=>b[k]||0));
+const STATS={pa:['PA',b=>b.pa],pm:['PM',b=>b.pm],po:['PO',b=>b.po],pv:['PV',b=>b.pv],res:['Résistance',b=>maxi(b,RES),b=>moy(b,RES)],dmg:['Dégâts',b=>maxi(b,DMG),b=>moy(b,DMG)],cc:['Critique',b=>b.cc],renvoi:['Renvoi',b=>b.renvoi],esquive:['Esquive',b=>b.esquive],blocage:['Blocage',b=>b.blocage],ini:['Initiative',b=>b.ini],soin:['Soin',b=>b.soin]};
+const PCT=new Set(['res','dmg','cc','renvoi','esquive','blocage','soin']);
+function texteBonus(b){const r=[],sg=v=>(v>0?'+':'−')+Math.abs(v);
+ if(b.pa)r.push(sg(b.pa)+' PA');if(b.pm)r.push(sg(b.pm)+' PM');if(b.po)r.push(sg(b.po)+' PO');if(b.pv)r.push(sg(b.pv)+' PV');
+ for(const[ks,l]of[[RES,'résistance'],[DMG,'dégâts']]){const v=ks.map(k=>b[k]||0),m=Math.min(...v);if(m)r.push(sg(m)+' % '+l);
+  const par={};v.forEach((x,i)=>{if(x>m)(par[x-m]||=[]).push(EL[i])});for(const x in par)r.push(`${sg(+x)} % ${l} ${par[x].join(' et ')}`)}
+ for(const[k,l]of[['cc','critique'],['renvoi','renvoi de dégâts'],['esquive','esquive'],['blocage','blocage'],['soin','soins'],['rzone','résistance aux zones']])if(b[k])r.push(sg(b[k])+' % '+l);
+ if(b.ini)r.push(sg(b.ini)+' initiative');return r.join(', ')}
+const texteObjet=o=>[o.a&&`${o.a}, ${o.pa} PA, ${o.po[1]>1?`PO ${o.po[0]}-${o.po[1]}`:'au contact'}`,texteBonus(o.b)].filter(Boolean).join(' · ');
+
+/* ---------- état ---------- */
+const vide=()=>({nom:'Nouvelle équipe',p:[]});
+let E=vide(),sel=0,onglet='sorts',choix=false;
+const vue={o:{tri:'v',type:0,q:''},s:{tri:'dpa',cls:'',tag:'',q:''}};
+const cout=p=>BASE+p.s.reduce((a,i)=>a+sById.get(i).k,0)+p.o.reduce((a,i)=>a+oById.get(i).k,0);
+const total=e=>e.p.reduce((a,p)=>a+cout(p),0);
+function bilan(p){const c=CL[p.c],b={pa:6,pm:3,po:0,pv:c.pv,ini:c.ini,blocage:c.bl,esquive:100};for(const i of p.o)for(const[k,v]of Object.entries(oById.get(i).b))b[k]=(b[k]||0)+v;return b}
+const coder=e=>[encodeURIComponent(e.nom),...e.p.map(p=>[p.c,p.s.join('.'),p.o.join('.'),encodeURIComponent(p.n||'')].join(':'))].join(';');
+function decoder(t){const[n,...ps]=t.split(';'),e={nom:decodeURIComponent(n).slice(0,60)||'Équipe',p:[]};
+ for(const x of ps.slice(0,MAX)){const[c,s='',o='',nm='']=x.split(':');if(!Object.hasOwn(CL,c)||e.p.filter(p=>p.c==c).length>1)continue;
+  const p={c,s:[],o:[],n:decodeURIComponent(nm).slice(0,30)};for(const i of s.split('.').map(Number))if(sById.get(i)?.c==c&&!p.s.includes(i))p.s.push(i);
+  for(const i of o.split('.').map(Number)){const y=oById.get(i);if(y&&!p.o.some(j=>oById.get(j).s==y.s))p.o.push(i)}e.p.push(p)}return e}
+const lire=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const ecrire=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
+const garder=()=>ecrire('kametrie.courante',coder(E));
+let tt;const dire=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2600)};
+
+/* ---------- fichiers .atd du jeu ---------- */
+const RACE=['','Feca','Osa','Enu','Sram','Xel','Eca','Eni','Iop','Cra','Sadi','Sacri','Panda','Roub'];
+function lireAtd(buf,nom){const d=new DataView(buf),e={nom,p:[]};let o=2;const n=d.getUint16(0);
+ for(let k=0;k<n;k++){const l=d.getUint16(o);let q=o+2;o+=2+l;const c=RACE[d.getUint8(q+3)],nl=d.getUint8(q+4),nm=new TextDecoder().decode(new Uint8Array(buf,q+5,nl));q+=5+nl;
+  const ap=[...new Uint8Array(buf,q,5)];q+=5;const s=[],ob=[];let z=d.getUint16(q);q+=2;for(let i=0;i<z;i+=4)s.push(d.getInt32(q+i));q+=z;z=d.getUint16(q);q+=2;for(let i=0;i<z;i+=6)ob.push(d.getInt32(q+i+2));
+  if(!c)throw Error('classe inconnue');e.p.push({c,n:nm,ap,s:s.filter(i=>sById.get(i)?.c==c),o:ob.filter(i=>oById.has(i))})}return e}
+function ecrireAtd(e){const out=[],u16=(a,v)=>a.push(v>>8&255,v&255),i32=(a,v)=>a.push(v>>>24&255,v>>16&255,v>>8&255,v&255);u16(out,e.p.length);
+ e.p.forEach((p,i)=>{const r=[1];u16(r,cout(p));r.push(RACE.indexOf(p.c));let nm=[...new TextEncoder().encode(p.n||CL[p.c].n+(i+1))];if(nm.length>255)nm=nm.slice(0,255);r.push(nm.length,...nm,...(p.ap||[0,255,1,8,25]));
+  u16(r,p.s.length*4);p.s.forEach(x=>i32(r,x));u16(r,p.o.length*6);p.o.forEach(x=>{u16(r,oById.get(x).s-1);i32(r,x)});u16(out,r.length);out.push(...r)});return new Uint8Array(out)}
+
+/* ---------- morceaux d'écran ---------- */
+const jeton=c=>`<span class="jeton" style="--h:${TEINTE[c]}" aria-hidden="true">${CL[c].n.slice(0,2)}</span>`;
+const F=(attr,val,act,txt)=>`<button class="f" data-${attr}="${val}" aria-pressed="${act}">${txt}</button>`;
+const jauge=e=>`<div class="jauge" aria-hidden="true">${e.p.map(p=>`<i style="--h:${TEINTE[p.c]};width:${cout(p)/Math.max(BUDGET,total(e))*100}%"></i>`).join('')}</div>`;
+const badge=o=>o.v?`<span class="val ${o.v>=1?'bon':o.v<.8?'trop':''}" title="Prix juste estimé : ${o.juste} K">valeur ${fr(o.v)}</span>`:'';
+function statsPerso(p){const b=bilan(p),r=moy(b,RES),d=moy(b,DMG);return `<div class="stats"><span><b>${b.pv}</b> PV</span><span><b>${b.pa}</b> PA</span><span><b>${b.pm}</b> PM</span>${b.po?`<span><b>+${b.po}</b> PO</span>`:''}<span><b>${b.ini}</b> ini.</span>${r?`<span><b>${fr(r)} %</b> rés. moy.</span>`:''}${d?`<span><b>+${fr(d)} %</b> dég. moy.</span>`:''}${b.renvoi?`<span><b>${b.renvoi} %</b> renvoi</span>`:''}${b.cc?`<span><b>+${b.cc} %</b> crit.</span>`:''}</div>`}
+function listeObjets(ajout){const v=vue.o,st=STATS[v.tri],val=o=>st?st[1](o.b)||0:0,moyen=o=>st?.[2]?st[2](o.b):0;
+ let l=OB.filter(o=>(!v.type||o.s==v.type)&&(!v.q||nu(o.n).includes(nu(v.q)))&&(!st||(v.tri=='ini'?val(o)!=0:val(o)>0)));
+ l.sort(st?(a,b)=>val(b)-val(a)||moyen(b)-moyen(a)||a.k-b.k:v.tri=='k'?(a,b)=>a.k-b.k||(b.v||0)-(a.v||0):(a,b)=>(b.v||0)-(a.v||0)||a.k-b.k);
+ const p=ajout&&E.p[sel],reste=BUDGET-total(E);
+ return `<div class="filtres"><div class="groupe" role="group" aria-label="Trier par"><span>Trier par</span>${F('trio','v',v.tri=='v','Rentabilité')}${F('trio','k',v.tri=='k','Prix')}${Object.entries(STATS).map(([k,s])=>F('trio',k,v.tri==k,s[0])).join('')}</div>
+ <div class="groupe" role="group" aria-label="Type"><span>Type</span>${F('type',0,!v.type,'Tous')}${Object.entries(TYPE).map(([k,t])=>F('type',k,v.type==k,t)).join('')}</div>
+ <input class="cherche" data-q="o" type="search" placeholder="Chercher un objet" aria-label="Chercher un objet" value="${h(v.q)}"></div>
+ <div>${l.map(o=>{const mis=p&&p.o.includes(o.id),anc=p&&p.o.find(i=>oById.get(i).s==o.s),diff=o.k-(anc&&!mis?oById.get(anc).k:0);
+  const x=st?Math.abs(val(o)):0,info=st?`${fr(o.k/x)} K par ${PCT.has(v.tri)?'%':v.tri=='ini'?'point':st[0]}`:TYPE[o.s];
+  return `<div class="rang"><div><span class="t">${h(o.n)}</span> ${badge(o)}<div class="e">${st?TYPE[o.s]+' · ':''}${texteObjet(o)}</div></div><div class="k"><b>${K(o.k)}</b><small>${info}</small></div>${p?`<button class="btn petit ajout" data-obj="${o.id}" ${mis?'aria-pressed="true"':''}>${mis?'Retirer':anc?'Remplacer':'Équiper'}${!mis&&diff>reste?' <span class="trop">(hors budget)</span>':''}</button>`:''}</div>`}).join('')||'<p class="vide">Aucun objet ne correspond. Change le type ou efface la recherche.</p>'}</div>`}
+const TRIS={dpa:['Dégâts / PA',s=>s.d?s.d/Math.max(1,s.pa):0,x=>fr(x)+' dég./PA'],dk:['Dégâts / prix',s=>s.d?s.d/s.k*100:0,x=>fr(x)+' dég./100 K'],d:['Dégâts',s=>s.d||0,x=>fr(x)+' dégâts'],h:['Soin',s=>s.h||0,x=>fr(x)+' PV'],rpa:['Retrait PA',s=>s.rpa||0,x=>'−'+x+' PA'],rpm:['Retrait PM',s=>s.rpm||0,x=>x>=3?'immobilise':'−'+x+' PM'],po:['Portée',s=>s.po[1]>1&&s.po[1]<30?s.po[1]:0,x=>x+' cases'],pa:['Coût en PA',s=>-s.pa],k:['Prix',s=>-s.k]};
+const TAGS=['zone','placement','buff','debuff','protection','invocation','poison','invisible','piège'],NT={buff:'Bonus',debuff:'Malus',invisible:'Invisibilité'};
+function listeSorts(ajout){const v=vue.s,t=TRIS[v.tri],p=ajout&&E.p[sel],cls=p?p.c:v.cls,reste=BUDGET-total(E),neg=v.tri=='pa'||v.tri=='k';
+ let l=SO.filter(s=>(!cls||s.c==cls)&&(p||!v.tag||s.g?.includes(v.tag))&&(!v.q||nu(s.n+' '+s.t).includes(nu(v.q))));if(!p&&!neg)l=l.filter(s=>t[1](s)>0);
+ l.sort((a,b)=>t[1](b)-t[1](a)||a.k-b.k);
+ return `<div class="filtres"><div class="groupe" role="group" aria-label="Trier par"><span>Trier par</span>${Object.entries(TRIS).map(([k,x])=>F('tris',k,v.tri==k,x[0])).join('')}</div>
+ ${p?'':`<div class="groupe" role="group" aria-label="Classe"><span>Classe</span>${F('cls','',!v.cls,'Toutes')}${ORDRE.map(c=>F('cls',c,v.cls==c,CL[c].n)).join('')}</div><div class="groupe" role="group" aria-label="Effet"><span>Effet</span>${F('tag','',!v.tag,'Tous')}${TAGS.map(g=>F('tag',g,v.tag==g,NT[g]||g[0].toUpperCase()+g.slice(1))).join('')}</div><input class="cherche" data-q="s" type="search" placeholder="Chercher un sort" aria-label="Chercher un sort" value="${h(v.q)}">`}</div>
+ <div>${l.map(s=>{const mis=p&&p.s.includes(s.id),x=t[1](s);return `<div class="rang"><div><span class="t">${h(s.n)}</span> ${p?'':`<span class="doux">${CL[s.c].n}</span>`}<div class="e">${h(s.t)}</div><div class="e">${s.pa} PA · ${s.po[1]==0?'sur soi':s.po[1]>30?'toute la carte':s.po[0]==s.po[1]?'PO '+s.po[0]:`PO ${s.po[0]}-${s.po[1]}`}${s.li?' en ligne':''}${s.cd=='0'?'':s.cd=='1 fois'?' · 1 fois par combat':` · relance ${s.cd} tour${s.cd>1?'s':''}`}</div></div><div class="k"><b>${K(s.k)}</b><small>${!neg&&x>0?t[2](x):''}</small></div>${p?`<button class="btn petit ajout" data-sort="${s.id}">${mis?'Retirer':'Ajouter'}${!mis&&s.k>reste?' <span class="trop">(hors budget)</span>':''}</button>`:''}</div>`}).join('')||'<p class="vide">Aucun sort ne correspond. Enlève un filtre pour en voir plus.</p>'}</div>`}
+function conseils(p){const reste=BUDGET-total(E),r=[];for(const i of p.o){const o=oById.get(i);if(o.v&&o.v<.8){const m=OB.filter(x=>x.s==o.s&&x.k<=o.k&&x.v>o.v+.2).sort((a,b)=>b.v-a.v)[0];if(m)r.push(`<p>${h(o.n)} est cher pour son bonus général. Regarde ${h(m.n)} (${K(m.k)}), sauf si ce perso ne joue qu'un élément.</p>`)}}
+ const pris=new Set(p.o.map(i=>oById.get(i).s)),best=OB.filter(o=>o.v>=1&&o.k<=reste&&o.s!=1&&!pris.has(o.s)).sort((a,b)=>b.v-a.v).slice(0,3);
+ if(best.length)r.push(`<p>Bons achats possibles avec les ${K(reste)} restants : ${best.map(o=>`${h(o.n)} (${K(o.k)})`).join(', ')}.</p>`);
+ if(!p.s.some(i=>sById.get(i).d||sById.get(i).g?.includes('invocation'))&&!p.o.some(i=>oById.get(i).d))r.push('<p>Ce perso n\'a aucun moyen de faire des dégâts.</p>');return r.length?`<div class="conseil">${r.join('')}</div>`:''}
+const grille=()=>`<div class="classes">${ORDRE.map(c=>`<button data-classe="${c}" ${E.p.filter(p=>p.c==c).length>1?'disabled title="Deux par classe au maximum"':''}>${jeton(c)}<span>${CL[c].n}<small>${CL[c].pv} PV</small></span></button>`).join('')}</div>`;
+function pageBuilder(){const t=total(E),r=BUDGET-t,p=E.p[sel],ch=choix||!p;const S=E.p.map(bilan),so=k=>S.reduce((a,b)=>a+b[k],0);
+ return `<div class="barre"><input class="nom" id="nom" maxlength="60" aria-label="Nom de l'équipe" value="${h(E.nom)}"><button class="btn" data-a="neuve">Nouvelle</button><button class="btn" data-a="importer">Importer un .atd</button><button class="btn" data-a="exporter" ${E.p.length?'':'disabled'}>Exporter pour le jeu</button><button class="btn" data-a="lien" ${E.p.length?'':'disabled'}>Copier le lien</button><button class="btn fort" data-a="sauver" ${E.p.length?'':'disabled'}>Enregistrer</button></div>
+ <section class="compte" aria-label="Budget"><div class="lig"><span class="gros ${r<0?'trop':''}">${K(t)} <small>sur ${K(BUDGET)}</small></span><span class="${r<0?'trop':'bon'}">${r<0?K(-r)+' de trop':K(r)+' restants'}</span><span class="stats"><span><b>${so('pv')}</b> PV</span><span><b>${so('pa')}</b> PA</span><span><b>${so('pm')}</b> PM</span></span></div>${jauge(E)}</section>
+ <div class="atelier"><section class="liste" aria-label="Équipe">${E.p.map((q,i)=>`<article class="perso ${i==sel&&!ch?'actif':''}"><div class="tete">${jeton(q.c)}<button class="qui" data-sel="${i}">${h(q.n||CL[q.c].n)}<small>${q.n?CL[q.c].n+' · ':''}${K(cout(q))}</small></button><button class="btn petit" data-dup="${i}" ${E.p.length>=MAX||E.p.filter(x=>x.c==q.c).length>1?'disabled':''}>Copier</button><button class="btn petit" data-sup="${i}" aria-label="Retirer ${CL[q.c].n}">Retirer</button></div>${statsPerso(q)}<div class="puces">${q.s.map(x=>`<button class="puce sort" data-ps="${i}.${x}" title="Retirer ce sort">${h(sById.get(x).n)}</button>`).join('')}${q.o.map(x=>`<button class="puce" data-po="${i}.${x}" title="Retirer cet objet">${h(oById.get(x).n)}</button>`).join('')}${q.s.length+q.o.length?'':'<span class="doux">Pas encore de sort ni d\'objet</span>'}</div></article>`).join('')}${E.p.length<MAX&&!ch?`<button class="btn" data-a="ajouter">Ajouter un combattant (${E.p.length} sur ${MAX})</button>`:''}</section>
+ <section class="panneau">${ch?`<div><h2>Choisis une classe</h2><p class="intro">600 K par combattant, deux par classe au maximum.</p></div>${grille()}${E.p.length?'<div><button class="btn" data-a="annuler">Annuler</button></div>':''}`:`<h2>${h(p.n||CL[p.c].n)}</h2>${conseils(p)}<div class="onglets"><button data-ong="sorts" aria-pressed="${onglet=='sorts'}">Sorts (${p.s.length})</button><button data-ong="objets" aria-pressed="${onglet=='objets'}">Objets (${p.o.length} sur 5)</button></div>${onglet=='sorts'?listeSorts(1):listeObjets(1)}`}</section></div>`}
+const membres=e=>`<div class="membres">${e.p.map(p=>`<div class="membre"><div class="tete">${jeton(p.c)}<strong>${CL[p.c].n}<br><small class="doux">${K(cout(p))}</small></strong></div>${statsPerso(p)}<div class="puces">${p.s.map(i=>`<span class="puce sort fixe">${h(sById.get(i).n)}</span>`).join('')}${p.o.map(i=>`<span class="puce fixe">${h(oById.get(i).n)}</span>`).join('')}</div></div>`).join('')}</div>`;
+function pageEquipes(){const m=lire('kametrie.equipes',[]);return `<div><h1>Équipes optimisées</h1><p class="intro">Trois façons de dépenser 6 000 K. Le score vient d'un simulateur simplifié contre 42 équipes de joueurs : il sert à comparer les équipes entre elles. Il n'a deviné que 5 vrais combats sur 10, donc ne le lis pas comme un taux de victoire.</p></div>
+ ${EQ.map((q,i)=>{const e=decoder(q.code);return `<article class="equipe"><div class="barre"><div style="flex:1 1 300px"><h2>${h(q.nom)}</h2><p class="intro">${h(q.idee)}</p></div><span class="doux">${K(total(e))} · score ${q.score} %</span><button class="btn fort" data-ouvre="${i}">Ouvrir dans le builder</button></div>${jauge(e)}${membres(e)}<ul>${q.notes.map(n=>`<li>${h(n)}</li>`).join('')}</ul></article>`}).join('')}
+ <div><h1>Mes équipes</h1><p class="intro">Gardées dans ce navigateur seulement.</p></div>${m.map((c,i)=>{const e=decoder(c);return `<article class="equipe"><div class="barre"><h2 style="flex:1">${h(e.nom)}</h2><span class="doux">${K(total(e))}</span><button class="btn" data-mienne="${i}">Ouvrir</button><button class="btn" data-oublie="${i}">Supprimer</button></div>${membres(e)}</article>`}).join('')||'<p class="vide">Aucune équipe enregistrée. Compose-en une dans le builder, puis clique sur Enregistrer.</p>'}`}
+const PAGES={builder:pageBuilder,equipes:pageEquipes,objets:()=>`<div><h1>Objets</h1><p class="intro">Clique sur PA, PM ou une autre stat pour ne voir que les objets qui en donnent, du plus fort au moins cher. La valeur compare le prix payé au prix juste : au-dessus de 1, tu fais une affaire. Un bonus sur un seul élément y vaut moins, même s'il peut suffire à un perso mono-élément.</p></div><section class="panneau">${listeObjets()}</section>`,sorts:()=>`<div><h1>Sorts</h1><p class="intro">Dégâts moyens sur une seule cible, hors critique et bonus. Couper est compté sur une cible à 70 PV et Pulsar avec 3 PA et 3 PM restants.</p></div><section class="panneau">${listeSorts()}</section>`};
+
+/* ---------- navigation ---------- */
+let page='builder';
+function dessiner(){const a=document.activeElement,q=a?.dataset?.q,pos=q&&a.selectionStart;$('#page').innerHTML=PAGES[page]();document.querySelectorAll('nav a').forEach(l=>l.hash=='#'+page?l.setAttribute('aria-current','page'):l.removeAttribute('aria-current'));if(q){const n=$(`[data-q="${q}"]`);if(n){n.focus();try{n.setSelectionRange(pos,pos)}catch{}}}}
+function route(){const x=location.hash.slice(1);if(x.startsWith('e=')){try{E=decoder(x.slice(2));sel=0;choix=false;garder()}catch{dire('Ce lien est abîmé')}history.replaceState(null,'','#builder');page='builder'}else page=Object.hasOwn(PAGES,x)?x:'builder';dessiner();scrollTo(0,0)}
+const ouvrir=e=>{E=e;sel=0;choix=false;garder();if(location.hash=='#builder')route();else location.hash='builder'};
+const maj=()=>{garder();dessiner()};
+const bascule=(l,i)=>{const k=l.indexOf(i);k<0?l.push(i):l.splice(k,1)};
+const ACT={neuve(){if(E.p.length&&!confirm("Vider l'équipe en cours ? Enregistre-la d'abord si tu veux la garder."))return;E=vide();sel=0;choix=false;maj()},importer(){$('#fichier').click()},ajouter(){choix=true;dessiner()},annuler(){choix=false;dessiner()},
+ exporter(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ecrireAtd(E)]));a.download=E.nom.replace(/[\\/:*?"<>|]/g,'_')+'.atd';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);dire(total(E)>BUDGET?'Exportée, mais elle dépasse le budget':'Fichier .atd téléchargé')},
+ async lien(){const u=location.href.split('#')[0]+'#e='+coder(E);try{await navigator.clipboard.writeText(u);dire('Lien copié')}catch{prompt('Copie ce lien :',u)}},
+ sauver(){const m=lire('kametrie.equipes',[]),i=m.findIndex(c=>decoder(c).nom==E.nom);i<0?m.unshift(coder(E)):m[i]=coder(E);dire(ecrire('kametrie.equipes',m)?i<0?'Équipe enregistrée':'Équipe mise à jour':'Le navigateur refuse l\'enregistrement')}};
+document.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;const d=b.dataset,p=E.p[sel];
+ if(d.a)return ACT[d.a]();if(d.classe){E.p.push({c:d.classe,s:[],o:[]});sel=E.p.length-1;choix=false;onglet='sorts';return maj()}
+ if(d.sel){sel=+d.sel;choix=false;return dessiner()}if(d.dup){const q=E.p[+d.dup];E.p.splice(+d.dup+1,0,{c:q.c,s:[...q.s],o:[...q.o]});sel=+d.dup+1;return maj()}
+ if(d.sup){E.p.splice(+d.sup,1);if(sel>=E.p.length||sel>+d.sup)sel=Math.max(0,sel-1);return maj()}
+ if(d.ps){const[i,x]=d.ps.split('.').map(Number);bascule(E.p[i].s,x);return maj()}if(d.po){const[i,x]=d.po.split('.').map(Number);bascule(E.p[i].o,x);return maj()}
+ if(d.sort){bascule(p.s,+d.sort);return maj()}if(d.obj){const i=+d.obj,o=oById.get(i);if(p.o.includes(i))bascule(p.o,i);else{p.o=p.o.filter(j=>oById.get(j).s!=o.s);p.o.push(i)}return maj()}
+ if(d.ong){onglet=d.ong;return dessiner()}if('trio'in d)vue.o.tri=d.trio;else if('type'in d)vue.o.type=+d.type;else if('tris'in d)vue.s.tri=d.tris;else if('cls'in d)vue.s.cls=d.cls;else if('tag'in d){vue.s.tag=d.tag;if(d.tag&&!['pa','k'].includes(vue.s.tri))vue.s.tri='k'}
+ else if(d.ouvre)return ouvrir(decoder(EQ[+d.ouvre].code));else if(d.mienne)return ouvrir(decoder(lire('kametrie.equipes',[])[+d.mienne]));
+ else if(d.oublie){const m=lire('kametrie.equipes',[]);if(!confirm(`Supprimer « ${decoder(m[+d.oublie]).nom} » ?`))return;m.splice(+d.oublie,1);ecrire('kametrie.equipes',m)}else return;dessiner()});
+document.addEventListener('input',ev=>{const t=ev.target;if(t.id=='nom'){E.nom=t.value||'Équipe';garder()}else if(t.dataset.q){vue[t.dataset.q].q=t.value;dessiner()}});
+$('#fichier').addEventListener('change',async ev=>{const f=ev.target.files[0];ev.target.value='';if(!f)return;try{const e=lireAtd(await f.arrayBuffer(),f.name.replace(/\.atd$/i,''));ouvrir(e);dire('Équipe importée')}catch{dire('Fichier illisible : choisis un .atd du dossier saves/Teams')}});
+addEventListener('hashchange',route);
+const c0=lire('kametrie.courante','');if(c0)try{E=decoder(c0)}catch{}
+window.KAMETRIE={lireAtd,ecrireAtd,decoder,coder,total};
+route()})();
