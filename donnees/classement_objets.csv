@@ -1,0 +1,53 @@
+﻿nom;emplacement;prix;defense;attaque;gain;valeur;valeur_multi;solidite;porte_par
+Champo;coiffe;100;19,2;0,0;19,2;19,2;19,2;94;15
+Clint;coiffe;100;19,2;0,0;19,2;19,2;19,2;95;30
+Kwoko;familier;250;42,2;0,0;42,2;16,9;16,9;95;19
+Dragocoiffe;coiffe;150;24,3;0,0;24,3;16,2;16,2;92;26
+Dofus Émeraude;dofus;300;46,3;0,0;46,3;15,4;15,4;75;15
+Craquelocape;cape;200;27,2;0,0;27,2;13,6;13,6;65;8
+Coiffe du Ploukosse;coiffe;150;0,0;18,2;18,2;12,2;3,3;25;2
+Dantgoule;coiffe;150;0,0;18,2;18,2;12,2;3,3;27;10
+Caracoiffe;coiffe;150;0,0;18,2;18,2;12,2;3,3;31;5
+Corbacoiffe;coiffe;150;0,0;18,2;18,2;12,2;3,3;31;20
+Coiffe du Prespic;coiffe;150;0,0;18,2;18,2;12,2;12,2;62;6
+Cape du Prespic;cape;250;0,0;30,0;30,0;12,0;12,0;68;6
+Dofus Pourpre;dofus;250;0,0;26,2;26,2;10,5;5,6;11;5
+Dofus des Glaces;dofus;250;0,0;26,2;26,2;10,5;5,6;14;3
+Bwak de Terre;familier;50;5,1;0,0;5,1;10,3;10,3;22;0
+Bwak de Feu;familier;50;5,1;0,0;5,1;10,3;10,3;26;10
+Bwak d'Air;familier;50;5,1;0,0;5,1;10,3;10,3;37;2
+Bwak d'Eau;familier;50;5,1;0,0;5,1;10,3;10,3;38;2
+Cape Tainflam;cape;50;0,0;4,9;4,9;9,8;2,5;1;0
+Cape du Coq Hû;cape;50;0,0;4,9;4,9;9,8;2,5;1;2
+Cape du Tofu Fou;cape;50;0,0;4,9;4,9;9,8;2,5;1;4
+Abracapa;cape;50;0,0;4,9;4,9;9,8;2,5;2;7
+Cape du Wa Wabbit;cape;300;13,7;13,5;27,3;9,1;9,1;15;18
+Cheveuleuse;coiffe;300;13,7;13,5;27,3;9,1;9,1;19;16
+Le Casqueleur;coiffe;200;16,5;0,0;16,5;8,3;8,3;9;0
+Fotome;familier;50;0,0;3,9;3,9;7,8;7,8;8;12
+Atouin;familier;50;0,0;3,9;3,9;7,8;7,8;8;4
+Champcoiffe;coiffe;150;7,1;4,4;11,5;7,7;7,7;4;0
+Dofusteuse;cape;300;0,0;22,3;22,3;7,4;7,4;10;2
+Coiffe du Bouftou;coiffe;350;0,0;25,9;25,9;7,4;7,4;6;5
+Cape Orale;cape;200;0,0;14,0;14,0;7,0;7,0;4;0
+Cape Bouffante;cape;200;0,0;13,5;13,5;6,8;6,8;3;41
+Moskitogalurette;coiffe;300;13,7;4,4;18,1;6,0;6,0;0;1
+Sac du petit Moskito;cape;300;13,7;4,4;18,1;6,0;6,0;0;1
+Corbaka;familier;50;0,0;3,0;3,0;5,9;5,9;0;9
+Abra;familier;50;0,0;3,0;3,0;5,9;5,9;0;5
+Vegacape;cape;300;0,0;17,4;17,4;5,8;5,8;0;2
+Cape Champ-Champ;cape;150;0,0;8,6;8,6;5,7;5,7;1;2
+Dofus Turquoise;dofus;250;0,0;12,7;12,7;5,1;5,1;0;5
+Dofus Cawotte;dofus;350;0,0;17,8;17,8;5,1;5,1;0;3
+Kritter;coiffe;50;0,0;2,2;2,2;4,5;4,5;0;2
+La Guenille;cape;200;0,0;7,7;7,7;3,8;3,8;0;5
+Tiduc;familier;300;3,2;7,7;10,9;3,6;3,6;0;8
+Dora;coiffe;50;1,6;0,0;1,6;3,2;3,2;0;7
+Cape Plumelaches;cape;300;4,8;4,4;9,2;3,1;3,1;0;1
+Chienchien;familier;50;0,0;1,5;1,5;3,0;3,0;0;3
+Chacha;familier;50;0,0;1,5;1,5;3,0;3,0;0;18
+Dofus Vulbis;dofus;500;0,0;14,8;14,8;3,0;3,0;0;2
+Couronne de Nidhane;coiffe;50;1,4;0,0;1,4;2,8;2,8;0;2
+Réhokul;familier;100;2,8;0,0;2,8;2,8;2,8;0;0
+Moon;familier;450;0,0;11,8;11,8;2,6;2,6;0;1
+Wabbit;familier;200;0,0;4,4;4,4;2,2;2,2;0;7
