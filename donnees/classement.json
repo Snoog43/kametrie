@@ -690,6 +690,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 8.8,
    "impact_par_tour": 9.15,
    "impact_par_pa": 1.53,
@@ -710,6 +712,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 6.2,
    "impact_par_tour": 6.45,
    "impact_par_pa": 3.22,
@@ -730,11 +734,13 @@
     1,
     4
    ],
+   "cibles": 1,
+   "accessible": 0.58,
    "impact_par_lancer": 8.5,
-   "impact_par_tour": 10.03,
-   "impact_par_pa": 2.51,
-   "gain": 7.43,
-   "valeur": 4.95,
+   "impact_par_tour": 9.86,
+   "impact_par_pa": 2.46,
+   "gain": 7.26,
+   "valeur": 4.84,
    "joue_par": 1,
    "classe_vue": 19,
    "base": "3 x 3 tours",
@@ -750,6 +756,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 51.7,
    "impact_par_tour": 15.5,
    "impact_par_pa": 7.75,
@@ -761,26 +769,6 @@
    "type": "effet"
   },
   {
-   "id": 164,
-   "nom": "Couper",
-   "classe": "Iop",
-   "prix": 150,
-   "pa": 3,
-   "po": [
-    1,
-    2
-   ],
-   "impact_par_lancer": 16.5,
-   "impact_par_tour": 8.58,
-   "impact_par_pa": 2.86,
-   "gain": 6.63,
-   "valeur": 4.42,
-   "joue_par": 23,
-   "classe_vue": 27,
-   "base": "16,5 dégâts réels en moyenne sur 68 coups",
-   "type": "dégâts"
-  },
-  {
    "id": 25,
    "nom": "Mot Revitalisant",
    "classe": "Éniripsa",
@@ -790,6 +778,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 12.8,
    "impact_par_tour": 11.52,
    "impact_par_pa": 2.3,
@@ -810,6 +800,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 11.0,
    "impact_par_tour": 11.44,
    "impact_par_pa": 1.91,
@@ -830,6 +822,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 6.0,
    "impact_par_tour": 9.36,
    "impact_par_pa": 1.56,
@@ -841,24 +835,26 @@
    "type": "dégâts"
   },
   {
-   "id": 408,
-   "nom": "Coup de bambou",
-   "classe": "Pandawa",
-   "prix": 100,
-   "pa": 2,
+   "id": 164,
+   "nom": "Couper",
+   "classe": "Iop",
+   "prix": 150,
+   "pa": 3,
    "po": [
     1,
-    6
+    2
    ],
-   "impact_par_lancer": 4.7,
-   "impact_par_tour": 6.18,
-   "impact_par_pa": 1.54,
-   "gain": 3.58,
-   "valeur": 3.58,
-   "joue_par": 6,
-   "classe_vue": 13,
-   "base": "-30 % de résistance",
-   "type": "effet"
+   "cibles": 1,
+   "accessible": 0.44,
+   "impact_par_lancer": 16.5,
+   "impact_par_tour": 7.29,
+   "impact_par_pa": 2.43,
+   "gain": 5.34,
+   "valeur": 3.56,
+   "joue_par": 23,
+   "classe_vue": 27,
+   "base": "16,5 dégâts réels en moyenne sur 68 coups",
+   "type": "dégâts"
   },
   {
    "id": 161,
@@ -870,6 +866,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 24.3,
    "impact_par_tour": 3.65,
    "impact_par_pa": 21.87,
@@ -890,6 +888,8 @@
     0,
     3
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 7.0,
    "impact_par_tour": 12.6,
    "impact_par_pa": 2.1,
@@ -898,6 +898,72 @@
    "joue_par": 0,
    "classe_vue": 8,
    "base": "soin 3 x 3 tours",
+   "type": "effet"
+  },
+  {
+   "id": 110,
+   "nom": "Bouftou",
+   "classe": "Osamodas",
+   "prix": 250,
+   "pa": 4,
+   "po": [
+    1,
+    1
+   ],
+   "cibles": 1,
+   "accessible": 0.9,
+   "impact_par_lancer": 21.5,
+   "impact_par_tour": 9.68,
+   "impact_par_pa": 4.84,
+   "gain": 8.38,
+   "valeur": 3.35,
+   "joue_par": 5,
+   "classe_vue": 30,
+   "base": "20 PV, 8 dégâts par tour",
+   "type": "effet"
+  },
+  {
+   "id": 4,
+   "nom": "Pression",
+   "classe": "Iop",
+   "prix": 200,
+   "pa": 3,
+   "po": [
+    1,
+    1
+   ],
+   "cibles": 1,
+   "accessible": 0.52,
+   "impact_par_lancer": 10.1,
+   "impact_par_tour": 10.51,
+   "impact_par_pa": 1.75,
+   "gain": 6.61,
+   "valeur": 3.31,
+   "joue_par": 19,
+   "classe_vue": 27,
+   "base": "dégâts du sort",
+   "type": "dégâts"
+  },
+  {
+   "id": 408,
+   "nom": "Coup de bambou",
+   "classe": "Pandawa",
+   "prix": 100,
+   "pa": 2,
+   "po": [
+    1,
+    6
+   ],
+   "cibles": 1,
+   "accessible": 0.62,
+   "impact_par_lancer": 4.7,
+   "impact_par_tour": 5.8,
+   "impact_par_pa": 1.45,
+   "gain": 3.2,
+   "valeur": 3.2,
+   "joue_par": 6,
+   "classe_vue": 13,
+   "base": "-30 % de résistance",
    "type": "effet"
   },
   {
@@ -910,114 +976,16 @@
     1,
     3
    ],
+   "cibles": 1,
+   "accessible": 0.55,
    "impact_par_lancer": 9.0,
-   "impact_par_tour": 10.62,
-   "impact_par_pa": 1.77,
-   "gain": 6.72,
-   "valeur": 3.36,
+   "impact_par_tour": 9.9,
+   "impact_par_pa": 1.65,
+   "gain": 6.0,
+   "valeur": 3.0,
    "joue_par": 0,
    "classe_vue": 19,
    "base": "vole 5",
-   "type": "dégâts"
-  },
-  {
-   "id": 110,
-   "nom": "Bouftou",
-   "classe": "Osamodas",
-   "prix": 250,
-   "pa": 4,
-   "po": [
-    1,
-    1
-   ],
-   "impact_par_lancer": 21.5,
-   "impact_par_tour": 9.68,
-   "impact_par_pa": 4.84,
-   "gain": 8.38,
-   "valeur": 3.35,
-   "joue_par": 5,
-   "classe_vue": 30,
-   "base": "20 PV, 8 dégâts par tour",
-   "type": "effet"
-  },
-  {
-   "id": 44,
-   "nom": "Horloge",
-   "classe": "Xélor",
-   "prix": 300,
-   "pa": 6,
-   "po": [
-    2,
-    7
-   ],
-   "impact_par_lancer": 21.0,
-   "impact_par_tour": 13.86,
-   "impact_par_pa": 2.31,
-   "gain": 9.96,
-   "valeur": 3.32,
-   "joue_par": 3,
-   "classe_vue": 31,
-   "base": "dégâts du sort",
-   "type": "dégâts"
-  },
-  {
-   "id": 4,
-   "nom": "Pression",
-   "classe": "Iop",
-   "prix": 200,
-   "pa": 3,
-   "po": [
-    1,
-    1
-   ],
-   "impact_par_lancer": 10.0,
-   "impact_par_tour": 10.4,
-   "impact_par_pa": 1.73,
-   "gain": 6.5,
-   "valeur": 3.25,
-   "joue_par": 19,
-   "classe_vue": 27,
-   "base": "dégâts du sort",
-   "type": "dégâts"
-  },
-  {
-   "id": 148,
-   "nom": "Fossilisation",
-   "classe": "Énutrof",
-   "prix": 200,
-   "pa": 5,
-   "po": [
-    1,
-    2
-   ],
-   "impact_par_lancer": 18.0,
-   "impact_par_tour": 9.36,
-   "impact_par_pa": 1.87,
-   "gain": 6.11,
-   "valeur": 3.05,
-   "joue_par": 10,
-   "classe_vue": 23,
-   "base": "16 dégâts, vole 1 PM",
-   "type": "dégâts"
-  },
-  {
-   "id": 131,
-   "nom": "Souffle Alcoolisé",
-   "classe": "Pandawa",
-   "prix": 150,
-   "pa": 3,
-   "po": [
-    1,
-    1
-   ],
-   "impact_par_lancer": 10.8,
-   "impact_par_tour": 11.23,
-   "impact_par_pa": 1.87,
-   "gain": 7.33,
-   "valeur": 2.93,
-   "joue_par": 3,
-   "classe_vue": 13,
-   "base": "touche 1,2 cible en moyenne",
    "type": "dégâts"
   },
   {
@@ -1030,11 +998,13 @@
     2,
     5
    ],
-   "impact_par_lancer": 7.0,
-   "impact_par_tour": 8.26,
-   "impact_par_pa": 1.38,
-   "gain": 4.36,
-   "valeur": 2.91,
+   "cibles": 1,
+   "accessible": 0.58,
+   "impact_par_lancer": 7.1,
+   "impact_par_tour": 8.25,
+   "impact_par_pa": 1.37,
+   "gain": 4.35,
+   "valeur": 2.9,
    "joue_par": 5,
    "classe_vue": 37,
    "base": "dégâts du sort",
@@ -1050,34 +1020,38 @@
     1,
     4
    ],
-   "impact_par_lancer": 20.9,
-   "impact_par_tour": 12.33,
-   "impact_par_pa": 2.06,
-   "gain": 8.43,
-   "valeur": 2.81,
+   "cibles": 1.91,
+   "accessible": 0.58,
+   "impact_par_lancer": 21.2,
+   "impact_par_tour": 12.28,
+   "impact_par_pa": 2.05,
+   "gain": 8.38,
+   "valeur": 2.79,
    "joue_par": 3,
    "classe_vue": 31,
    "base": "touche 1,9 cible en moyenne",
    "type": "dégâts"
   },
   {
-   "id": 444,
-   "nom": "Cigüe",
-   "classe": "Roublard",
+   "id": 131,
+   "nom": "Souffle Alcoolisé",
+   "classe": "Pandawa",
    "prix": 150,
-   "pa": 4,
+   "pa": 3,
    "po": [
     1,
-    4
+    1
    ],
-   "impact_par_lancer": 11.0,
-   "impact_par_tour": 6.49,
-   "impact_par_pa": 1.62,
-   "gain": 3.89,
-   "valeur": 2.59,
-   "joue_par": 0,
-   "classe_vue": 19,
-   "base": "6 dégâts et 3 par PM utilisé",
+   "cibles": 1.12,
+   "accessible": 0.52,
+   "impact_par_lancer": 10.2,
+   "impact_par_tour": 10.58,
+   "impact_par_pa": 1.76,
+   "gain": 6.68,
+   "valeur": 2.67,
+   "joue_par": 3,
+   "classe_vue": 13,
+   "base": "touche 1,1 cible en moyenne",
    "type": "dégâts"
   },
   {
@@ -1090,6 +1064,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 10.0,
    "impact_par_tour": 2.99,
    "impact_par_pa": 4.48,
@@ -1110,14 +1086,60 @@
     1,
     5
    ],
+   "cibles": 1,
+   "accessible": 0.6,
    "impact_par_lancer": 15.0,
-   "impact_par_tour": 8.85,
-   "impact_par_pa": 1.47,
-   "gain": 4.95,
-   "valeur": 2.47,
+   "impact_par_tour": 9.0,
+   "impact_par_pa": 1.5,
+   "gain": 5.1,
+   "valeur": 2.55,
    "joue_par": 18,
    "classe_vue": 19,
    "base": "vide les PA et PM : compté 6 PA, 15 dégâts (réel : 15)",
+   "type": "dégâts"
+  },
+  {
+   "id": 444,
+   "nom": "Cigüe",
+   "classe": "Roublard",
+   "prix": 150,
+   "pa": 4,
+   "po": [
+    1,
+    4
+   ],
+   "cibles": 1,
+   "accessible": 0.58,
+   "impact_par_lancer": 11.0,
+   "impact_par_tour": 6.38,
+   "impact_par_pa": 1.59,
+   "gain": 3.78,
+   "valeur": 2.52,
+   "joue_par": 0,
+   "classe_vue": 19,
+   "base": "6 dégâts et 3 par PM utilisé",
+   "type": "dégâts"
+  },
+  {
+   "id": 44,
+   "nom": "Horloge",
+   "classe": "Xélor",
+   "prix": 300,
+   "pa": 6,
+   "po": [
+    2,
+    7
+   ],
+   "cibles": 1,
+   "accessible": 0.54,
+   "impact_par_lancer": 21.1,
+   "impact_par_tour": 11.31,
+   "impact_par_pa": 1.89,
+   "gain": 7.41,
+   "valeur": 2.47,
+   "joue_par": 3,
+   "classe_vue": 31,
+   "base": "dégâts du sort",
    "type": "dégâts"
   },
   {
@@ -1130,6 +1152,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 12.0,
    "impact_par_tour": 6.24,
    "impact_par_pa": 1.56,
@@ -1141,46 +1165,6 @@
    "type": "dégâts"
   },
   {
-   "id": 166,
-   "nom": "Épée Céleste",
-   "classe": "Iop",
-   "prix": 200,
-   "pa": 4,
-   "po": [
-    1,
-    3
-   ],
-   "impact_par_lancer": 12.5,
-   "impact_par_tour": 7.38,
-   "impact_par_pa": 1.84,
-   "gain": 4.78,
-   "valeur": 2.39,
-   "joue_par": 0,
-   "classe_vue": 27,
-   "base": "touche 1,2 cible en moyenne",
-   "type": "dégâts"
-  },
-  {
-   "id": 69,
-   "nom": "Double",
-   "classe": "Sram",
-   "prix": 200,
-   "pa": 6,
-   "po": [
-    1,
-    1
-   ],
-   "impact_par_lancer": 20.0,
-   "impact_par_tour": 6.0,
-   "impact_par_pa": 3.0,
-   "gain": 4.7,
-   "valeur": 2.35,
-   "joue_par": 11,
-   "classe_vue": 12,
-   "base": "leurre de 70 PV",
-   "type": "effet"
-  },
-  {
    "id": 15,
    "nom": "Bashers",
    "classe": "arme",
@@ -1190,11 +1174,13 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 6.0,
-   "impact_par_tour": 6.24,
-   "impact_par_pa": 1.04,
-   "gain": 2.34,
-   "valeur": 2.34,
+   "impact_par_tour": 6.28,
+   "impact_par_pa": 1.05,
+   "gain": 2.38,
+   "valeur": 2.38,
    "joue_par": 6,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
@@ -1210,11 +1196,13 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 6.0,
-   "impact_par_tour": 6.24,
-   "impact_par_pa": 1.04,
-   "gain": 2.34,
-   "valeur": 2.34,
+   "impact_par_tour": 6.28,
+   "impact_par_pa": 1.05,
+   "gain": 2.38,
+   "valeur": 2.38,
    "joue_par": 8,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
@@ -1230,11 +1218,13 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 6.0,
-   "impact_par_tour": 6.24,
-   "impact_par_pa": 1.04,
-   "gain": 2.34,
-   "valeur": 2.34,
+   "impact_par_tour": 6.28,
+   "impact_par_pa": 1.05,
+   "gain": 2.38,
+   "valeur": 2.38,
    "joue_par": 4,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
@@ -1250,74 +1240,60 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 6.0,
-   "impact_par_tour": 6.24,
-   "impact_par_pa": 1.04,
-   "gain": 2.34,
-   "valeur": 2.34,
+   "impact_par_tour": 6.28,
+   "impact_par_pa": 1.05,
+   "gain": 2.38,
+   "valeur": 2.38,
    "joue_par": 2,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
    "type": "dégâts"
   },
   {
-   "id": 18,
-   "nom": "Flèche Enflammée",
-   "classe": "Crâ",
-   "prix": 350,
+   "id": 69,
+   "nom": "Double",
+   "classe": "Sram",
+   "prix": 200,
    "pa": 6,
    "po": [
-    2,
-    5
-   ],
-   "impact_par_lancer": 20.0,
-   "impact_par_tour": 11.8,
-   "impact_par_pa": 1.97,
-   "gain": 7.9,
-   "valeur": 2.26,
-   "joue_par": 3,
-   "classe_vue": 37,
-   "base": "touche 1,2 cible en moyenne",
-   "type": "dégâts"
-  },
-  {
-   "id": 5,
-   "nom": "Épée du destin",
-   "classe": "Iop",
-   "prix": 250,
-   "pa": 5,
-   "po": [
     1,
-    3
+    1
    ],
-   "impact_par_lancer": 15.0,
-   "impact_par_tour": 8.85,
-   "impact_par_pa": 1.77,
-   "gain": 5.6,
-   "valeur": 2.24,
-   "joue_par": 0,
-   "classe_vue": 27,
-   "base": "dégâts du sort",
-   "type": "dégâts"
+   "cibles": 1,
+   "accessible": 0.9,
+   "impact_par_lancer": 20.0,
+   "impact_par_tour": 6.0,
+   "impact_par_pa": 3.0,
+   "gain": 4.7,
+   "valeur": 2.35,
+   "joue_par": 11,
+   "classe_vue": 12,
+   "base": "leurre de 70 PV",
+   "type": "effet"
   },
   {
-   "id": 26,
-   "nom": "Assaut",
-   "classe": "Sacrieur",
+   "id": 148,
+   "nom": "Fossilisation",
+   "classe": "Énutrof",
    "prix": 200,
-   "pa": 3,
+   "pa": 5,
    "po": [
     1,
     2
    ],
-   "impact_par_lancer": 8.0,
-   "impact_par_tour": 8.32,
-   "impact_par_pa": 1.39,
-   "gain": 4.42,
-   "valeur": 2.21,
-   "joue_par": 28,
-   "classe_vue": 35,
-   "base": "7 dégâts et échange de place",
+   "cibles": 1,
+   "accessible": 0.44,
+   "impact_par_lancer": 18.0,
+   "impact_par_tour": 7.96,
+   "impact_par_pa": 1.59,
+   "gain": 4.71,
+   "valeur": 2.35,
+   "joue_par": 10,
+   "classe_vue": 23,
+   "base": "16 dégâts, vole 1 PM",
    "type": "dégâts"
   },
   {
@@ -1330,11 +1306,13 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 8.0,
-   "impact_par_tour": 8.32,
+   "impact_par_tour": 8.36,
    "impact_par_pa": 1.39,
-   "gain": 4.42,
-   "valeur": 2.21,
+   "gain": 4.46,
+   "valeur": 2.23,
    "joue_par": 13,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
@@ -1350,11 +1328,13 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 8.0,
-   "impact_par_tour": 8.32,
+   "impact_par_tour": 8.36,
    "impact_par_pa": 1.39,
-   "gain": 4.42,
-   "valeur": 2.21,
+   "gain": 4.46,
+   "valeur": 2.23,
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
@@ -1370,11 +1350,13 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 8.0,
-   "impact_par_tour": 8.32,
+   "impact_par_tour": 8.36,
    "impact_par_pa": 1.39,
-   "gain": 4.42,
-   "valeur": 2.21,
+   "gain": 4.46,
+   "valeur": 2.23,
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
@@ -1390,34 +1372,16 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 8.0,
-   "impact_par_tour": 8.32,
+   "impact_par_tour": 8.36,
    "impact_par_pa": 1.39,
-   "gain": 4.42,
-   "valeur": 2.21,
+   "gain": 4.46,
+   "valeur": 2.23,
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
-   "type": "dégâts"
-  },
-  {
-   "id": 17,
-   "nom": "Flèche Glacée",
-   "classe": "Crâ",
-   "prix": 200,
-   "pa": 3,
-   "po": [
-    1,
-    3
-   ],
-   "impact_par_lancer": 7.0,
-   "impact_par_tour": 8.26,
-   "impact_par_pa": 1.38,
-   "gain": 4.36,
-   "valeur": 2.18,
-   "joue_par": 2,
-   "classe_vue": 37,
-   "base": "4 dégâts, -1 PA, -1 PM",
    "type": "dégâts"
   },
   {
@@ -1430,11 +1394,13 @@
     1,
     1
    ],
-   "impact_par_lancer": 22.0,
-   "impact_par_tour": 11.44,
-   "impact_par_pa": 1.91,
-   "gain": 7.54,
-   "valeur": 2.15,
+   "cibles": 1,
+   "accessible": 0.52,
+   "impact_par_lancer": 22.2,
+   "impact_par_tour": 11.53,
+   "impact_par_pa": 1.92,
+   "gain": 7.63,
+   "valeur": 2.18,
    "joue_par": 0,
    "classe_vue": 12,
    "base": "dégâts du sort",
@@ -1450,6 +1416,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 4.5,
    "impact_par_tour": 4.05,
    "impact_par_pa": 1.35,
@@ -1461,63 +1429,25 @@
    "type": "effet"
   },
   {
-   "id": 43,
-   "nom": "Aiguille",
-   "classe": "Xélor",
-   "prix": 200,
-   "pa": 3,
-   "po": [
-    2,
-    6
-   ],
-   "impact_par_lancer": 6.0,
-   "impact_par_tour": 7.92,
-   "impact_par_pa": 1.32,
-   "gain": 4.02,
-   "valeur": 2.01,
-   "joue_par": 12,
-   "classe_vue": 31,
-   "base": "dégâts du sort",
-   "type": "dégâts"
-  },
-  {
-   "id": 38,
-   "nom": "Lancer de Pièces",
-   "classe": "Énutrof",
+   "id": 5,
+   "nom": "Épée du destin",
+   "classe": "Iop",
    "prix": 250,
-   "pa": 2,
+   "pa": 5,
    "po": [
     1,
-    4
+    3
    ],
-   "impact_par_lancer": 5.0,
-   "impact_par_tour": 8.85,
-   "impact_par_pa": 1.47,
-   "gain": 4.95,
-   "valeur": 1.98,
-   "joue_par": 8,
-   "classe_vue": 23,
+   "cibles": 1,
+   "accessible": 0.55,
+   "impact_par_lancer": 15.2,
+   "impact_par_tour": 8.33,
+   "impact_par_pa": 1.67,
+   "gain": 5.08,
+   "valeur": 2.03,
+   "joue_par": 0,
+   "classe_vue": 27,
    "base": "dégâts du sort",
-   "type": "dégâts"
-  },
-  {
-   "id": 168,
-   "nom": "Flèche de Recul",
-   "classe": "Crâ",
-   "prix": 250,
-   "pa": 3,
-   "po": [
-    2,
-    5
-   ],
-   "impact_par_lancer": 7.5,
-   "impact_par_tour": 8.85,
-   "impact_par_pa": 1.47,
-   "gain": 4.95,
-   "valeur": 1.98,
-   "joue_par": 3,
-   "classe_vue": 37,
-   "base": "5 dégâts, poussée de 2 (réel : 9,5 avec obstacles)",
    "type": "dégâts"
   },
   {
@@ -1530,6 +1460,8 @@
     1,
     2
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 8.0,
    "impact_par_tour": 2.4,
    "impact_par_pa": 3.6,
@@ -1550,6 +1482,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 12.3,
    "impact_par_tour": 5.54,
    "impact_par_pa": 2.21,
@@ -1570,6 +1504,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 7.5,
    "impact_par_tour": 7.8,
    "impact_par_pa": 1.3,
@@ -1590,6 +1526,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 5.0,
    "impact_par_tour": 7.8,
    "impact_par_pa": 1.3,
@@ -1598,6 +1536,28 @@
    "joue_par": 1,
    "classe_vue": 35,
    "base": "vole 3",
+   "type": "dégâts"
+  },
+  {
+   "id": 38,
+   "nom": "Lancer de Pièces",
+   "classe": "Énutrof",
+   "prix": 250,
+   "pa": 2,
+   "po": [
+    1,
+    4
+   ],
+   "cibles": 1,
+   "accessible": 0.58,
+   "impact_par_lancer": 5.0,
+   "impact_par_tour": 8.77,
+   "impact_par_pa": 1.46,
+   "gain": 4.87,
+   "valeur": 1.95,
+   "joue_par": 8,
+   "classe_vue": 23,
+   "base": "dégâts du sort",
    "type": "dégâts"
   },
   {
@@ -1610,34 +1570,38 @@
     1,
     4
    ],
-   "impact_par_lancer": 11.0,
-   "impact_par_tour": 6.49,
-   "impact_par_pa": 1.62,
-   "gain": 3.89,
-   "valeur": 1.94,
+   "cibles": 1,
+   "accessible": 0.58,
+   "impact_par_lancer": 11.1,
+   "impact_par_tour": 6.43,
+   "impact_par_pa": 1.61,
+   "gain": 3.83,
+   "valeur": 1.91,
    "joue_par": 15,
    "classe_vue": 19,
    "base": "dégâts du sort",
    "type": "dégâts"
   },
   {
-   "id": 137,
-   "nom": "Bulle",
-   "classe": "Féca",
-   "prix": 350,
+   "id": 17,
+   "nom": "Flèche Glacée",
+   "classe": "Crâ",
+   "prix": 200,
    "pa": 3,
    "po": [
-    5,
-    5
+    1,
+    3
    ],
-   "impact_par_lancer": 9.0,
-   "impact_par_tour": 10.62,
-   "impact_par_pa": 1.77,
-   "gain": 6.72,
-   "valeur": 1.92,
-   "joue_par": 6,
-   "classe_vue": 20,
-   "base": "dégâts du sort",
+   "cibles": 1,
+   "accessible": 0.55,
+   "impact_par_lancer": 7.0,
+   "impact_par_tour": 7.7,
+   "impact_par_pa": 1.28,
+   "gain": 3.8,
+   "valeur": 1.9,
+   "joue_par": 2,
+   "classe_vue": 37,
+   "base": "4 dégâts, -1 PA, -1 PM",
    "type": "dégâts"
   },
   {
@@ -1650,6 +1614,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 5.6,
    "impact_par_tour": 2.52,
    "impact_par_pa": 2.52,
@@ -1658,46 +1624,6 @@
    "joue_par": 0,
    "classe_vue": 23,
    "base": "+30 % et 2 PM pour ce tour",
-   "type": "effet"
-  },
-  {
-   "id": 41,
-   "nom": "Pelle Massacrante",
-   "classe": "Énutrof",
-   "prix": 300,
-   "pa": 6,
-   "po": [
-    1,
-    3
-   ],
-   "impact_par_lancer": 16.0,
-   "impact_par_tour": 9.44,
-   "impact_par_pa": 1.57,
-   "gain": 5.54,
-   "valeur": 1.85,
-   "joue_par": 2,
-   "classe_vue": 23,
-   "base": "dégâts du sort",
-   "type": "dégâts"
-  },
-  {
-   "id": 109,
-   "nom": "La Folle",
-   "classe": "Sadida",
-   "prix": 200,
-   "pa": 4,
-   "po": [
-    1,
-    1
-   ],
-   "impact_par_lancer": 11.1,
-   "impact_par_tour": 5.0,
-   "impact_par_pa": 2.5,
-   "gain": 3.7,
-   "valeur": 1.85,
-   "joue_par": 8,
-   "classe_vue": 19,
-   "base": "12 PV, retire des PA",
    "type": "effet"
   },
   {
@@ -1710,15 +1636,39 @@
     1,
     36
    ],
+   "cibles": 1,
+   "accessible": 0.6,
    "impact_par_lancer": 6.8,
-   "impact_par_tour": 4.01,
-   "impact_par_pa": 2.01,
-   "gain": 2.71,
-   "valeur": 1.81,
+   "impact_par_tour": 4.08,
+   "impact_par_pa": 2.04,
+   "gain": 2.78,
+   "valeur": 1.85,
    "joue_par": 14,
    "classe_vue": 19,
    "base": "8 en zone, touche aussi ton équipe ; demande une invocation",
    "type": "dégâts"
+  },
+  {
+   "id": 109,
+   "nom": "La Folle",
+   "classe": "Sadida",
+   "prix": 200,
+   "pa": 4,
+   "po": [
+    1,
+    1
+   ],
+   "cibles": 1,
+   "accessible": 0.9,
+   "impact_par_lancer": 11.1,
+   "impact_par_tour": 5.0,
+   "impact_par_pa": 2.5,
+   "gain": 3.7,
+   "valeur": 1.85,
+   "joue_par": 8,
+   "classe_vue": 19,
+   "base": "12 PV, retire des PA",
+   "type": "effet"
   },
   {
    "id": 150,
@@ -1730,6 +1680,8 @@
     0,
     2
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 7.5,
    "impact_par_tour": 2.24,
    "impact_par_pa": 3.36,
@@ -1750,6 +1702,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 7.5,
    "impact_par_tour": 2.24,
    "impact_par_pa": 3.36,
@@ -1770,6 +1724,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 2.7,
    "impact_par_tour": 2.43,
    "impact_par_pa": 2.43,
@@ -1778,26 +1734,6 @@
    "joue_par": 2,
    "classe_vue": 27,
    "base": "+15 % à 1,5 combattant",
-   "type": "effet"
-  },
-  {
-   "id": 15,
-   "nom": "Guigne",
-   "classe": "Écaflip",
-   "prix": 150,
-   "pa": 3,
-   "po": [
-    1,
-    7
-   ],
-   "impact_par_lancer": 7.0,
-   "impact_par_tour": 4.62,
-   "impact_par_pa": 1.54,
-   "gain": 2.67,
-   "valeur": 1.78,
-   "joue_par": 19,
-   "classe_vue": 22,
-   "base": "annule un sort adverse",
    "type": "effet"
   },
   {
@@ -1810,6 +1746,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 8.9,
    "impact_par_tour": 2.68,
    "impact_par_pa": null,
@@ -1821,26 +1759,6 @@
    "type": "effet"
   },
   {
-   "id": 159,
-   "nom": "Loterie",
-   "classe": "Écaflip",
-   "prix": 200,
-   "pa": 5,
-   "po": [
-    2,
-    5
-   ],
-   "impact_par_lancer": 11.5,
-   "impact_par_tour": 6.78,
-   "impact_par_pa": 1.36,
-   "gain": 3.53,
-   "valeur": 1.77,
-   "joue_par": 0,
-   "classe_vue": 22,
-   "base": "dégâts du sort",
-   "type": "dégâts"
-  },
-  {
    "id": 7,
    "nom": "Vitalité",
    "classe": "Iop",
@@ -1850,6 +1768,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 30.0,
    "impact_par_tour": 4.5,
    "impact_par_pa": 26.98,
@@ -1870,6 +1790,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 8.0,
    "impact_par_tour": 3.6,
    "impact_par_pa": 2.4,
@@ -1878,6 +1800,50 @@
    "joue_par": 0,
    "classe_vue": 30,
    "base": "critique garanti des invocations",
+   "type": "effet"
+  },
+  {
+   "id": 159,
+   "nom": "Loterie",
+   "classe": "Écaflip",
+   "prix": 200,
+   "pa": 5,
+   "po": [
+    2,
+    5
+   ],
+   "cibles": 1,
+   "accessible": 0.58,
+   "impact_par_lancer": 11.6,
+   "impact_par_tour": 6.75,
+   "impact_par_pa": 1.35,
+   "gain": 3.5,
+   "valeur": 1.75,
+   "joue_par": 0,
+   "classe_vue": 22,
+   "base": "dégâts du sort",
+   "type": "dégâts"
+  },
+  {
+   "id": 15,
+   "nom": "Guigne",
+   "classe": "Écaflip",
+   "prix": 150,
+   "pa": 3,
+   "po": [
+    1,
+    7
+   ],
+   "cibles": 1,
+   "accessible": 0.65,
+   "impact_par_lancer": 7.0,
+   "impact_par_tour": 4.55,
+   "impact_par_pa": 1.52,
+   "gain": 2.6,
+   "valeur": 1.73,
+   "joue_par": 19,
+   "classe_vue": 22,
+   "base": "annule un sort adverse",
    "type": "effet"
   },
   {
@@ -1890,6 +1856,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 7.2,
    "impact_par_tour": 2.16,
    "impact_par_pa": 3.24,
@@ -1901,6 +1869,50 @@
    "type": "effet"
   },
   {
+   "id": 43,
+   "nom": "Aiguille",
+   "classe": "Xélor",
+   "prix": 200,
+   "pa": 3,
+   "po": [
+    2,
+    6
+   ],
+   "cibles": 1,
+   "accessible": 0.6,
+   "impact_par_lancer": 6.1,
+   "impact_par_tour": 7.29,
+   "impact_par_pa": 1.22,
+   "gain": 3.39,
+   "valeur": 1.7,
+   "joue_par": 12,
+   "classe_vue": 31,
+   "base": "dégâts du sort",
+   "type": "dégâts"
+  },
+  {
+   "id": 41,
+   "nom": "Pelle Massacrante",
+   "classe": "Énutrof",
+   "prix": 300,
+   "pa": 6,
+   "po": [
+    1,
+    3
+   ],
+   "cibles": 1,
+   "accessible": 0.55,
+   "impact_par_lancer": 16.1,
+   "impact_par_tour": 8.87,
+   "impact_par_pa": 1.48,
+   "gain": 4.97,
+   "valeur": 1.66,
+   "joue_par": 2,
+   "classe_vue": 23,
+   "base": "dégâts du sort",
+   "type": "dégâts"
+  },
+  {
    "id": 50,
    "nom": "Punition",
    "classe": "Sacrieur",
@@ -1910,6 +1922,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 17.0,
    "impact_par_tour": 8.84,
    "impact_par_pa": 1.47,
@@ -1918,6 +1932,50 @@
    "joue_par": 0,
    "classe_vue": 35,
    "base": "25 dégâts, coûte 8",
+   "type": "dégâts"
+  },
+  {
+   "id": 26,
+   "nom": "Assaut",
+   "classe": "Sacrieur",
+   "prix": 200,
+   "pa": 3,
+   "po": [
+    1,
+    2
+   ],
+   "cibles": 1,
+   "accessible": 0.44,
+   "impact_par_lancer": 8.0,
+   "impact_par_tour": 7.07,
+   "impact_par_pa": 1.18,
+   "gain": 3.17,
+   "valeur": 1.59,
+   "joue_par": 28,
+   "classe_vue": 35,
+   "base": "7 dégâts et échange de place",
+   "type": "dégâts"
+  },
+  {
+   "id": 166,
+   "nom": "Épée Céleste",
+   "classe": "Iop",
+   "prix": 200,
+   "pa": 4,
+   "po": [
+    1,
+    3
+   ],
+   "cibles": 1.22,
+   "accessible": 0.47,
+   "impact_par_lancer": 12.3,
+   "impact_par_tour": 5.76,
+   "impact_par_pa": 1.44,
+   "gain": 3.16,
+   "valeur": 1.58,
+   "joue_par": 0,
+   "classe_vue": 27,
+   "base": "touche 1,2 cible en moyenne",
    "type": "dégâts"
   },
   {
@@ -1930,6 +1988,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 4.0,
    "impact_par_tour": 4.16,
    "impact_par_pa": 1.04,
@@ -1938,6 +1998,50 @@
    "joue_par": 0,
    "classe_vue": 19,
    "base": "4 dégâts et recul",
+   "type": "dégâts"
+  },
+  {
+   "id": 128,
+   "nom": "Flasque Explosive",
+   "classe": "Pandawa",
+   "prix": 350,
+   "pa": 4,
+   "po": [
+    1,
+    4
+   ],
+   "cibles": 1.94,
+   "accessible": 0.58,
+   "impact_par_lancer": 13.7,
+   "impact_par_tour": 7.97,
+   "impact_par_pa": 1.99,
+   "gain": 5.37,
+   "valeur": 1.54,
+   "joue_par": 2,
+   "classe_vue": 13,
+   "base": "touche 1,9 cible en moyenne",
+   "type": "dégâts"
+  },
+  {
+   "id": 18,
+   "nom": "Flèche Enflammée",
+   "classe": "Crâ",
+   "prix": 350,
+   "pa": 6,
+   "po": [
+    2,
+    5
+   ],
+   "cibles": 1.16,
+   "accessible": 0.49,
+   "impact_par_lancer": 18.7,
+   "impact_par_tour": 9.26,
+   "impact_par_pa": 1.54,
+   "gain": 5.36,
+   "valeur": 1.53,
+   "joue_par": 3,
+   "classe_vue": 37,
+   "base": "touche 1,2 cible en moyenne",
    "type": "dégâts"
   },
   {
@@ -1950,6 +2054,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 5.7,
    "impact_par_tour": 1.71,
    "impact_par_pa": 5.14,
@@ -1961,103 +2067,25 @@
    "type": "effet"
   },
   {
-   "id": 128,
-   "nom": "Flasque Explosive",
-   "classe": "Pandawa",
-   "prix": 350,
-   "pa": 4,
-   "po": [
-    1,
-    4
-   ],
-   "impact_par_lancer": 13.3,
-   "impact_par_tour": 7.85,
-   "impact_par_pa": 1.96,
-   "gain": 5.25,
-   "valeur": 1.5,
-   "joue_par": 2,
-   "classe_vue": 13,
-   "base": "touche 1,9 cible en moyenne",
-   "type": "dégâts"
-  },
-  {
-   "id": 40,
-   "nom": "Pelle Fantomatique",
-   "classe": "Énutrof",
+   "id": 168,
+   "nom": "Flèche de Recul",
+   "classe": "Crâ",
    "prix": 250,
-   "pa": 5,
-   "po": [
-    1,
-    4
-   ],
-   "impact_par_lancer": 11.5,
-   "impact_par_tour": 6.78,
-   "impact_par_pa": 1.36,
-   "gain": 3.53,
-   "valeur": 1.41,
-   "joue_par": 7,
-   "classe_vue": 23,
-   "base": "10 dégâts et désenvoûte",
-   "type": "dégâts"
-  },
-  {
-   "id": 61,
-   "nom": "Corbeau",
-   "classe": "Osamodas",
-   "prix": 100,
-   "pa": 2,
-   "po": [
-    1,
-    3
-   ],
-   "impact_par_lancer": 3.0,
-   "impact_par_tour": 5.31,
-   "impact_par_pa": 0.89,
-   "gain": 1.41,
-   "valeur": 1.41,
-   "joue_par": 20,
-   "classe_vue": 30,
-   "base": "dégâts du sort",
-   "type": "dégâts"
-  },
-  {
-   "id": 156,
-   "nom": "Vol du Temps",
-   "classe": "Xélor",
-   "prix": 200,
-   "pa": 4,
-   "po": [
-    1,
-    3
-   ],
-   "impact_par_lancer": 9.2,
-   "impact_par_tour": 5.43,
-   "impact_par_pa": 1.36,
-   "gain": 2.83,
-   "valeur": 1.41,
-   "joue_par": 9,
-   "classe_vue": 31,
-   "base": "6 dégâts, vole 1 PA",
-   "type": "dégâts"
-  },
-  {
-   "id": 129,
-   "nom": "Pandatak",
-   "classe": "Pandawa",
-   "prix": 300,
-   "pa": 5,
+   "pa": 3,
    "po": [
     2,
     5
    ],
-   "impact_par_lancer": 12.6,
-   "impact_par_tour": 7.43,
-   "impact_par_pa": 1.49,
-   "gain": 4.18,
-   "valeur": 1.39,
-   "joue_par": 4,
-   "classe_vue": 13,
-   "base": "touche 1,1 cible en moyenne",
+   "cibles": 1,
+   "accessible": 0.49,
+   "impact_par_lancer": 7.5,
+   "impact_par_tour": 7.42,
+   "impact_par_pa": 1.24,
+   "gain": 3.52,
+   "valeur": 1.41,
+   "joue_par": 3,
+   "classe_vue": 37,
+   "base": "5 dégâts, poussée de 2 (réel : 9,5 avec obstacles)",
    "type": "dégâts"
   },
   {
@@ -2070,6 +2098,8 @@
     0,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 9.8,
    "impact_par_tour": 2.94,
    "impact_par_pa": 2.21,
@@ -2081,23 +2111,25 @@
    "type": "effet"
   },
   {
-   "id": 3,
-   "nom": "Flèche Chercheuse",
-   "classe": "Crâ",
-   "prix": 200,
-   "pa": 3,
+   "id": 40,
+   "nom": "Pelle Fantomatique",
+   "classe": "Énutrof",
+   "prix": 250,
+   "pa": 5,
    "po": [
-    5,
-    8
+    1,
+    4
    ],
-   "impact_par_lancer": 5.0,
-   "impact_par_tour": 6.6,
-   "impact_par_pa": 1.1,
-   "gain": 2.7,
-   "valeur": 1.35,
-   "joue_par": 30,
-   "classe_vue": 37,
-   "base": "dégâts du sort",
+   "cibles": 1,
+   "accessible": 0.58,
+   "impact_par_lancer": 11.5,
+   "impact_par_tour": 6.67,
+   "impact_par_pa": 1.33,
+   "gain": 3.42,
+   "valeur": 1.37,
+   "joue_par": 7,
+   "classe_vue": 23,
+   "base": "10 dégâts et désenvoûte",
    "type": "dégâts"
   },
   {
@@ -2110,6 +2142,8 @@
     0,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 14.9,
    "impact_par_tour": 2.24,
    "impact_par_pa": 6.72,
@@ -2130,6 +2164,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 16.3,
    "impact_par_tour": 4.89,
    "impact_par_pa": 3.67,
@@ -2150,6 +2186,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 36.0,
    "impact_par_tour": 3.12,
    "impact_par_pa": 4.68,
@@ -2161,6 +2199,94 @@
    "type": "effet"
   },
   {
+   "id": 65,
+   "nom": "Cerberus",
+   "classe": "arme",
+   "prix": 100,
+   "pa": 6,
+   "po": [
+    1,
+    1
+   ],
+   "cibles": 1,
+   "accessible": 0.52,
+   "impact_par_lancer": 10.1,
+   "impact_par_tour": 5.24,
+   "impact_par_pa": 0.87,
+   "gain": 1.34,
+   "valeur": 1.34,
+   "joue_par": 1,
+   "classe_vue": 301,
+   "base": "dégâts de l'arme",
+   "type": "dégâts"
+  },
+  {
+   "id": 69,
+   "nom": "Falistos",
+   "classe": "arme",
+   "prix": 100,
+   "pa": 6,
+   "po": [
+    1,
+    1
+   ],
+   "cibles": 1,
+   "accessible": 0.52,
+   "impact_par_lancer": 10.1,
+   "impact_par_tour": 5.24,
+   "impact_par_pa": 0.87,
+   "gain": 1.34,
+   "valeur": 1.34,
+   "joue_par": 0,
+   "classe_vue": 301,
+   "base": "dégâts de l'arme",
+   "type": "dégâts"
+  },
+  {
+   "id": 70,
+   "nom": "Kassgoul",
+   "classe": "arme",
+   "prix": 100,
+   "pa": 6,
+   "po": [
+    1,
+    1
+   ],
+   "cibles": 1,
+   "accessible": 0.52,
+   "impact_par_lancer": 10.1,
+   "impact_par_tour": 5.24,
+   "impact_par_pa": 0.87,
+   "gain": 1.34,
+   "valeur": 1.34,
+   "joue_par": 1,
+   "classe_vue": 301,
+   "base": "dégâts de l'arme",
+   "type": "dégâts"
+  },
+  {
+   "id": 73,
+   "nom": "Nitruhant",
+   "classe": "arme",
+   "prix": 100,
+   "pa": 6,
+   "po": [
+    1,
+    1
+   ],
+   "cibles": 1,
+   "accessible": 0.52,
+   "impact_par_lancer": 10.1,
+   "impact_par_tour": 5.24,
+   "impact_par_pa": 0.87,
+   "gain": 1.34,
+   "valeur": 1.34,
+   "joue_par": 1,
+   "classe_vue": 301,
+   "base": "dégâts de l'arme",
+   "type": "dégâts"
+  },
+  {
    "id": 112,
    "nom": "La Bloqueuse",
    "classe": "Sadida",
@@ -2170,6 +2296,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 14.0,
    "impact_par_tour": 4.2,
    "impact_par_pa": 3.15,
@@ -2181,23 +2309,91 @@
    "type": "effet"
   },
   {
-   "id": 31,
-   "nom": "Attaque Nuageuse",
-   "classe": "Féca",
-   "prix": 250,
+   "id": 79,
+   "nom": "Pelle Melle",
+   "classe": "arme",
+   "prix": 200,
    "pa": 4,
    "po": [
     1,
-    4
+    1
    ],
-   "impact_par_lancer": 10.0,
-   "impact_par_tour": 5.9,
-   "impact_par_pa": 1.47,
-   "gain": 3.3,
-   "valeur": 1.32,
-   "joue_par": 4,
-   "classe_vue": 20,
-   "base": "dégâts du sort",
+   "cibles": 1,
+   "accessible": 0.52,
+   "impact_par_lancer": 10.1,
+   "impact_par_tour": 5.26,
+   "impact_par_pa": 1.31,
+   "gain": 2.66,
+   "valeur": 1.33,
+   "joue_par": 0,
+   "classe_vue": 301,
+   "base": "dégâts de l'arme",
+   "type": "dégâts"
+  },
+  {
+   "id": 82,
+   "nom": "Fossoyeuse Infidèle",
+   "classe": "arme",
+   "prix": 200,
+   "pa": 4,
+   "po": [
+    1,
+    1
+   ],
+   "cibles": 1,
+   "accessible": 0.52,
+   "impact_par_lancer": 10.1,
+   "impact_par_tour": 5.26,
+   "impact_par_pa": 1.31,
+   "gain": 2.66,
+   "valeur": 1.33,
+   "joue_par": 0,
+   "classe_vue": 301,
+   "base": "dégâts de l'arme",
+   "type": "dégâts"
+  },
+  {
+   "id": 84,
+   "nom": "Lune Rouge",
+   "classe": "arme",
+   "prix": 200,
+   "pa": 4,
+   "po": [
+    1,
+    1
+   ],
+   "cibles": 1,
+   "accessible": 0.52,
+   "impact_par_lancer": 10.1,
+   "impact_par_tour": 5.26,
+   "impact_par_pa": 1.31,
+   "gain": 2.66,
+   "valeur": 1.33,
+   "joue_par": 0,
+   "classe_vue": 301,
+   "base": "dégâts de l'arme",
+   "type": "dégâts"
+  },
+  {
+   "id": 85,
+   "nom": "Solote",
+   "classe": "arme",
+   "prix": 200,
+   "pa": 4,
+   "po": [
+    1,
+    1
+   ],
+   "cibles": 1,
+   "accessible": 0.52,
+   "impact_par_lancer": 10.1,
+   "impact_par_tour": 5.26,
+   "impact_par_pa": 1.31,
+   "gain": 2.66,
+   "valeur": 1.33,
+   "joue_par": 0,
+   "classe_vue": 301,
+   "base": "dégâts de l'arme",
    "type": "dégâts"
   },
   {
@@ -2210,6 +2406,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 8.0,
    "impact_par_tour": 3.62,
    "impact_par_pa": 2.41,
@@ -2230,172 +2428,14 @@
     2,
     5
    ],
-   "impact_par_lancer": 10.0,
-   "impact_par_tour": 5.9,
-   "impact_par_pa": 1.18,
-   "gain": 2.65,
-   "valeur": 1.32,
+   "cibles": 1,
+   "accessible": 0.58,
+   "impact_par_lancer": 10.1,
+   "impact_par_tour": 5.87,
+   "impact_par_pa": 1.17,
+   "gain": 2.62,
+   "valeur": 1.31,
    "joue_par": 2,
-   "classe_vue": 301,
-   "base": "dégâts de l'arme",
-   "type": "dégâts"
-  },
-  {
-   "id": 65,
-   "nom": "Cerberus",
-   "classe": "arme",
-   "prix": 100,
-   "pa": 6,
-   "po": [
-    1,
-    1
-   ],
-   "impact_par_lancer": 10.0,
-   "impact_par_tour": 5.2,
-   "impact_par_pa": 0.87,
-   "gain": 1.3,
-   "valeur": 1.3,
-   "joue_par": 1,
-   "classe_vue": 301,
-   "base": "dégâts de l'arme",
-   "type": "dégâts"
-  },
-  {
-   "id": 69,
-   "nom": "Falistos",
-   "classe": "arme",
-   "prix": 100,
-   "pa": 6,
-   "po": [
-    1,
-    1
-   ],
-   "impact_par_lancer": 10.0,
-   "impact_par_tour": 5.2,
-   "impact_par_pa": 0.87,
-   "gain": 1.3,
-   "valeur": 1.3,
-   "joue_par": 0,
-   "classe_vue": 301,
-   "base": "dégâts de l'arme",
-   "type": "dégâts"
-  },
-  {
-   "id": 70,
-   "nom": "Kassgoul",
-   "classe": "arme",
-   "prix": 100,
-   "pa": 6,
-   "po": [
-    1,
-    1
-   ],
-   "impact_par_lancer": 10.0,
-   "impact_par_tour": 5.2,
-   "impact_par_pa": 0.87,
-   "gain": 1.3,
-   "valeur": 1.3,
-   "joue_par": 1,
-   "classe_vue": 301,
-   "base": "dégâts de l'arme",
-   "type": "dégâts"
-  },
-  {
-   "id": 73,
-   "nom": "Nitruhant",
-   "classe": "arme",
-   "prix": 100,
-   "pa": 6,
-   "po": [
-    1,
-    1
-   ],
-   "impact_par_lancer": 10.0,
-   "impact_par_tour": 5.2,
-   "impact_par_pa": 0.87,
-   "gain": 1.3,
-   "valeur": 1.3,
-   "joue_par": 1,
-   "classe_vue": 301,
-   "base": "dégâts de l'arme",
-   "type": "dégâts"
-  },
-  {
-   "id": 79,
-   "nom": "Pelle Melle",
-   "classe": "arme",
-   "prix": 200,
-   "pa": 4,
-   "po": [
-    1,
-    1
-   ],
-   "impact_par_lancer": 10.0,
-   "impact_par_tour": 5.2,
-   "impact_par_pa": 1.3,
-   "gain": 2.6,
-   "valeur": 1.3,
-   "joue_par": 0,
-   "classe_vue": 301,
-   "base": "dégâts de l'arme",
-   "type": "dégâts"
-  },
-  {
-   "id": 82,
-   "nom": "Fossoyeuse Infidèle",
-   "classe": "arme",
-   "prix": 200,
-   "pa": 4,
-   "po": [
-    1,
-    1
-   ],
-   "impact_par_lancer": 10.0,
-   "impact_par_tour": 5.2,
-   "impact_par_pa": 1.3,
-   "gain": 2.6,
-   "valeur": 1.3,
-   "joue_par": 0,
-   "classe_vue": 301,
-   "base": "dégâts de l'arme",
-   "type": "dégâts"
-  },
-  {
-   "id": 84,
-   "nom": "Lune Rouge",
-   "classe": "arme",
-   "prix": 200,
-   "pa": 4,
-   "po": [
-    1,
-    1
-   ],
-   "impact_par_lancer": 10.0,
-   "impact_par_tour": 5.2,
-   "impact_par_pa": 1.3,
-   "gain": 2.6,
-   "valeur": 1.3,
-   "joue_par": 0,
-   "classe_vue": 301,
-   "base": "dégâts de l'arme",
-   "type": "dégâts"
-  },
-  {
-   "id": 85,
-   "nom": "Solote",
-   "classe": "arme",
-   "prix": 200,
-   "pa": 4,
-   "po": [
-    1,
-    1
-   ],
-   "impact_par_lancer": 10.0,
-   "impact_par_tour": 5.2,
-   "impact_par_pa": 1.3,
-   "gain": 2.6,
-   "valeur": 1.3,
-   "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
    "type": "dégâts"
@@ -2410,14 +2450,38 @@
     2,
     5
    ],
+   "cibles": 1,
+   "accessible": 0.58,
    "impact_par_lancer": 5.5,
-   "impact_par_tour": 6.49,
-   "impact_par_pa": 1.08,
-   "gain": 2.59,
-   "valeur": 1.29,
+   "impact_par_tour": 6.4,
+   "impact_par_pa": 1.07,
+   "gain": 2.5,
+   "valeur": 1.25,
    "joue_par": 11,
    "classe_vue": 22,
    "base": "7,5 dégâts mais soigne la cible de 2,5",
+   "type": "dégâts"
+  },
+  {
+   "id": 156,
+   "nom": "Vol du Temps",
+   "classe": "Xélor",
+   "prix": 200,
+   "pa": 4,
+   "po": [
+    1,
+    3
+   ],
+   "cibles": 1,
+   "accessible": 0.55,
+   "impact_par_lancer": 9.2,
+   "impact_par_tour": 5.06,
+   "impact_par_pa": 1.26,
+   "gain": 2.46,
+   "valeur": 1.23,
+   "joue_par": 9,
+   "classe_vue": 31,
+   "base": "6 dégâts, vole 1 PA",
    "type": "dégâts"
   },
   {
@@ -2430,6 +2494,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 9.5,
    "impact_par_tour": 1.43,
    "impact_par_pa": 4.28,
@@ -2450,6 +2516,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 4.7,
    "impact_par_tour": 1.4,
    "impact_par_pa": 4.2,
@@ -2470,6 +2538,8 @@
     1,
     2
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 6.0,
    "impact_par_tour": 6.24,
    "impact_par_pa": 1.04,
@@ -2490,6 +2560,8 @@
     0,
     3
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 4.0,
    "impact_par_tour": 1.8,
    "impact_par_pa": 1.8,
@@ -2510,6 +2582,8 @@
     0,
     2
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 9.0,
    "impact_par_tour": 1.35,
    "impact_par_pa": 4.05,
@@ -2521,24 +2595,26 @@
    "type": "effet"
   },
   {
-   "id": 42,
-   "nom": "Ralentissement",
-   "classe": "Xélor",
-   "prix": 200,
-   "pa": 1,
+   "id": 129,
+   "nom": "Pandatak",
+   "classe": "Pandawa",
+   "prix": 300,
+   "pa": 5,
    "po": [
-    1,
-    6
+    2,
+    5
    ],
-   "impact_par_lancer": 2.1,
-   "impact_par_tour": 4.16,
-   "impact_par_pa": 1.39,
-   "gain": 2.21,
-   "valeur": 1.1,
-   "joue_par": 27,
-   "classe_vue": 31,
-   "base": "-1 PA pour 1 PA",
-   "type": "effet"
+   "cibles": 1.1,
+   "accessible": 0.49,
+   "impact_par_lancer": 13.3,
+   "impact_par_tour": 6.58,
+   "impact_par_pa": 1.32,
+   "gain": 3.33,
+   "valeur": 1.11,
+   "joue_par": 4,
+   "classe_vue": 13,
+   "base": "touche 1,1 cible en moyenne",
+   "type": "dégâts"
   },
   {
    "id": 162,
@@ -2550,6 +2626,8 @@
     0,
     3
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 4.0,
    "impact_par_tour": 3.6,
    "impact_par_pa": 1.2,
@@ -2561,6 +2639,28 @@
    "type": "effet"
   },
   {
+   "id": 61,
+   "nom": "Corbeau",
+   "classe": "Osamodas",
+   "prix": 100,
+   "pa": 2,
+   "po": [
+    1,
+    3
+   ],
+   "cibles": 1,
+   "accessible": 0.55,
+   "impact_par_lancer": 3.0,
+   "impact_par_tour": 4.99,
+   "impact_par_pa": 0.83,
+   "gain": 1.09,
+   "valeur": 1.09,
+   "joue_par": 20,
+   "classe_vue": 30,
+   "base": "dégâts du sort",
+   "type": "dégâts"
+  },
+  {
    "id": 13,
    "nom": "Tout ou Rien",
    "classe": "Écaflip",
@@ -2570,6 +2670,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 5.0,
    "impact_par_tour": 1.5,
    "impact_par_pa": 2.25,
@@ -2581,6 +2683,50 @@
    "type": "effet"
   },
   {
+   "id": 137,
+   "nom": "Bulle",
+   "classe": "Féca",
+   "prix": 350,
+   "pa": 3,
+   "po": [
+    5,
+    5
+   ],
+   "cibles": 1,
+   "accessible": 0.42,
+   "impact_par_lancer": 9.1,
+   "impact_par_tour": 7.66,
+   "impact_par_pa": 1.28,
+   "gain": 3.76,
+   "valeur": 1.07,
+   "joue_par": 6,
+   "classe_vue": 20,
+   "base": "dégâts du sort",
+   "type": "dégâts"
+  },
+  {
+   "id": 3,
+   "nom": "Flèche Chercheuse",
+   "classe": "Crâ",
+   "prix": 200,
+   "pa": 3,
+   "po": [
+    5,
+    8
+   ],
+   "cibles": 1,
+   "accessible": 0.59,
+   "impact_par_lancer": 5.0,
+   "impact_par_tour": 5.95,
+   "impact_par_pa": 0.99,
+   "gain": 2.05,
+   "valeur": 1.02,
+   "joue_par": 30,
+   "classe_vue": 37,
+   "base": "dégâts du sort",
+   "type": "dégâts"
+  },
+  {
    "id": 29,
    "nom": "Arc Hidsad",
    "classe": "arme",
@@ -2590,11 +2736,13 @@
     2,
     5
    ],
-   "impact_par_lancer": 9.0,
-   "impact_par_tour": 5.31,
+   "cibles": 1,
+   "accessible": 0.58,
+   "impact_par_lancer": 9.1,
+   "impact_par_tour": 5.29,
    "impact_par_pa": 1.06,
-   "gain": 2.06,
-   "valeur": 1.03,
+   "gain": 2.04,
+   "valeur": 1.02,
    "joue_par": 1,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
@@ -2610,6 +2758,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 18.3,
    "impact_par_tour": 2.74,
    "impact_par_pa": 8.22,
@@ -2621,24 +2771,48 @@
    "type": "effet"
   },
   {
-   "id": 169,
-   "nom": "Flèche Absorbante",
-   "classe": "Crâ",
-   "prix": 150,
-   "pa": 4,
+   "id": 42,
+   "nom": "Ralentissement",
+   "classe": "Xélor",
+   "prix": 200,
+   "pa": 1,
    "po": [
     1,
     6
    ],
-   "impact_par_lancer": 6.0,
-   "impact_par_tour": 3.96,
-   "impact_par_pa": 0.99,
-   "gain": 1.36,
-   "valeur": 0.91,
-   "joue_par": 3,
-   "classe_vue": 37,
-   "base": "vole 25 % de dégâts",
+   "cibles": 1,
+   "accessible": 0.62,
+   "impact_par_lancer": 2.1,
+   "impact_par_tour": 3.91,
+   "impact_par_pa": 1.3,
+   "gain": 1.96,
+   "valeur": 0.98,
+   "joue_par": 27,
+   "classe_vue": 31,
+   "base": "-1 PA pour 1 PA",
    "type": "effet"
+  },
+  {
+   "id": 31,
+   "nom": "Attaque Nuageuse",
+   "classe": "Féca",
+   "prix": 250,
+   "pa": 4,
+   "po": [
+    1,
+    4
+   ],
+   "cibles": 1,
+   "accessible": 0.49,
+   "impact_par_lancer": 10.1,
+   "impact_par_tour": 4.99,
+   "impact_par_pa": 1.25,
+   "gain": 2.39,
+   "valeur": 0.96,
+   "joue_par": 4,
+   "classe_vue": 20,
+   "base": "dégâts du sort",
+   "type": "dégâts"
   },
   {
    "id": 145,
@@ -2650,6 +2824,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 13.3,
    "impact_par_tour": 1.99,
    "impact_par_pa": 5.98,
@@ -2670,6 +2846,8 @@
     0,
     7
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 2.4,
    "impact_par_tour": 2.16,
    "impact_par_pa": 1.08,
@@ -2690,6 +2868,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 7.2,
    "impact_par_tour": 3.24,
    "impact_par_pa": 1.08,
@@ -2710,6 +2890,8 @@
     1,
     2
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 7.0,
    "impact_par_tour": 3.64,
    "impact_par_pa": 1.21,
@@ -2730,11 +2912,13 @@
     2,
     5
    ],
+   "cibles": 1,
+   "accessible": 0.58,
    "impact_par_lancer": 9.0,
-   "impact_par_tour": 5.31,
-   "impact_par_pa": 1.06,
-   "gain": 2.06,
-   "valeur": 0.82,
+   "impact_par_tour": 5.26,
+   "impact_par_pa": 1.05,
+   "gain": 2.01,
+   "valeur": 0.81,
    "joue_par": 2,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
@@ -2750,6 +2934,8 @@
     0,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 1.6,
    "impact_par_tour": 1.44,
    "impact_par_pa": 1.44,
@@ -2770,6 +2956,8 @@
     0,
     2
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 10.0,
    "impact_par_tour": 1.5,
    "impact_par_pa": 3.0,
@@ -2790,6 +2978,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 6.9,
    "impact_par_tour": 3.1,
    "impact_par_pa": 1.03,
@@ -2798,6 +2988,28 @@
    "joue_par": 6,
    "classe_vue": 35,
    "base": "soin 22 à 1,7 allié, coûte 22",
+   "type": "effet"
+  },
+  {
+   "id": 169,
+   "nom": "Flèche Absorbante",
+   "classe": "Crâ",
+   "prix": 150,
+   "pa": 4,
+   "po": [
+    1,
+    6
+   ],
+   "cibles": 1,
+   "accessible": 0.62,
+   "impact_par_lancer": 6.0,
+   "impact_par_tour": 3.72,
+   "impact_par_pa": 0.93,
+   "gain": 1.12,
+   "valeur": 0.75,
+   "joue_par": 3,
+   "classe_vue": 37,
+   "base": "vole 25 % de dégâts",
    "type": "effet"
   },
   {
@@ -2810,6 +3022,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 15.0,
    "impact_par_tour": 2.25,
    "impact_par_pa": 3.38,
@@ -2830,11 +3044,13 @@
     2,
     5
    ],
+   "cibles": 1,
+   "accessible": 0.58,
    "impact_par_lancer": 8.0,
-   "impact_par_tour": 4.72,
-   "impact_par_pa": 0.94,
-   "gain": 1.47,
-   "valeur": 0.73,
+   "impact_par_tour": 4.66,
+   "impact_par_pa": 0.93,
+   "gain": 1.41,
+   "valeur": 0.7,
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
@@ -2850,6 +3066,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 9.0,
    "impact_par_tour": 2.34,
    "impact_par_pa": 1.17,
@@ -2870,6 +3088,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 6.4,
    "impact_par_tour": 1.66,
    "impact_par_pa": 1.11,
@@ -2890,6 +3110,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 6.0,
    "impact_par_tour": 0.9,
    "impact_par_pa": 2.7,
@@ -2910,11 +3132,13 @@
     1,
     7
    ],
+   "cibles": 1,
+   "accessible": 0.65,
    "impact_par_lancer": 2.0,
-   "impact_par_tour": 1.32,
-   "impact_par_pa": 1.32,
-   "gain": 0.67,
-   "valeur": 0.67,
+   "impact_par_tour": 1.3,
+   "impact_par_pa": 1.3,
+   "gain": 0.65,
+   "valeur": 0.65,
    "joue_par": 4,
    "classe_vue": 19,
    "base": "maudit une case",
@@ -2930,6 +3154,8 @@
     0,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 1.8,
    "impact_par_tour": 3.24,
    "impact_par_pa": 0.81,
@@ -2950,6 +3176,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 13.3,
    "impact_par_tour": 1.15,
    "impact_par_pa": 3.45,
@@ -2970,6 +3198,8 @@
     0,
     2
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 9.0,
    "impact_par_tour": 1.35,
    "impact_par_pa": 2.02,
@@ -2990,6 +3220,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 10.0,
    "impact_par_tour": 1.73,
    "impact_par_pa": 1.3,
@@ -3010,11 +3242,13 @@
     1,
     5
    ],
+   "cibles": 1,
+   "accessible": 0.6,
    "impact_par_lancer": 1.6,
-   "impact_par_tour": 2.74,
-   "impact_par_pa": 0.91,
-   "gain": 0.79,
-   "valeur": 0.53,
+   "impact_par_tour": 2.79,
+   "impact_par_pa": 0.93,
+   "gain": 0.84,
+   "valeur": 0.56,
    "joue_par": 6,
    "classe_vue": 23,
    "base": "-1 PM",
@@ -3030,6 +3264,8 @@
     0,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 2.5,
    "impact_par_tour": 0.75,
    "impact_par_pa": 2.25,
@@ -3050,6 +3286,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 5.0,
    "impact_par_tour": 0.75,
    "impact_par_pa": 2.25,
@@ -3070,6 +3308,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 2.0,
    "impact_par_tour": 2.08,
    "impact_par_pa": 1.04,
@@ -3081,26 +3321,6 @@
    "type": "effet"
   },
   {
-   "id": 170,
-   "nom": "Tir Tranquilisant",
-   "classe": "Crâ",
-   "prix": 150,
-   "pa": 4,
-   "po": [
-    2,
-    6
-   ],
-   "impact_par_lancer": 7.5,
-   "impact_par_tour": 1.65,
-   "impact_par_pa": 1.24,
-   "gain": 0.78,
-   "valeur": 0.52,
-   "joue_par": 4,
-   "classe_vue": 37,
-   "base": "4 dégâts et immobilise",
-   "type": "dégâts"
-  },
-  {
    "id": 47,
    "nom": "Momification",
    "classe": "Xélor",
@@ -3110,6 +3330,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 8.0,
    "impact_par_tour": 1.2,
    "impact_par_pa": 1.8,
@@ -3130,15 +3352,39 @@
     1,
     5
    ],
+   "cibles": 1,
+   "accessible": 0.6,
    "impact_par_lancer": 9.0,
-   "impact_par_tour": 0.88,
-   "impact_par_pa": 1.33,
-   "gain": 0.45,
-   "valeur": 0.45,
+   "impact_par_tour": 0.9,
+   "impact_par_pa": 1.35,
+   "gain": 0.47,
+   "valeur": 0.47,
    "joue_par": 15,
    "classe_vue": 31,
    "base": "téléportation, rend 2 PA",
    "type": "effet"
+  },
+  {
+   "id": 170,
+   "nom": "Tir Tranquilisant",
+   "classe": "Crâ",
+   "prix": 150,
+   "pa": 4,
+   "po": [
+    2,
+    6
+   ],
+   "cibles": 1,
+   "accessible": 0.6,
+   "impact_par_lancer": 7.5,
+   "impact_par_tour": 1.5,
+   "impact_par_pa": 1.13,
+   "gain": 0.64,
+   "valeur": 0.42,
+   "joue_par": 4,
+   "classe_vue": 37,
+   "base": "4 dégâts et immobilise",
+   "type": "dégâts"
   },
   {
    "id": 134,
@@ -3150,6 +3396,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 2.0,
    "impact_par_tour": 0.6,
    "impact_par_pa": 1.8,
@@ -3170,6 +3418,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 4.0,
    "impact_par_tour": 0.6,
    "impact_par_pa": 1.8,
@@ -3190,11 +3440,13 @@
     1,
     4
    ],
+   "cibles": 1,
+   "accessible": 0.58,
    "impact_par_lancer": 5.0,
-   "impact_par_tour": 0.98,
-   "impact_par_pa": 1.47,
-   "gain": 0.55,
-   "valeur": 0.37,
+   "impact_par_tour": 0.97,
+   "impact_par_pa": 1.45,
+   "gain": 0.53,
+   "valeur": 0.36,
    "joue_par": 0,
    "classe_vue": 30,
    "base": "protège l'invocation",
@@ -3210,6 +3462,8 @@
     1,
     2
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 3.5,
    "impact_par_tour": 1.82,
    "impact_par_pa": 0.91,
@@ -3230,6 +3484,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 4.0,
    "impact_par_tour": 0.6,
    "impact_par_pa": 1.2,
@@ -3238,26 +3494,6 @@
    "joue_par": 6,
    "classe_vue": 20,
    "base": "tempo",
-   "type": "effet"
-  },
-  {
-   "id": 132,
-   "nom": "Chamrak",
-   "classe": "Pandawa",
-   "prix": 200,
-   "pa": 2,
-   "po": [
-    1,
-    4
-   ],
-   "impact_par_lancer": 3.0,
-   "impact_par_tour": 1.77,
-   "impact_par_pa": 0.89,
-   "gain": 0.47,
-   "valeur": 0.24,
-   "joue_par": 6,
-   "classe_vue": 13,
-   "base": "lance un allié",
    "type": "effet"
   },
   {
@@ -3270,6 +3506,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 6.0,
    "impact_par_tour": 0.9,
    "impact_par_pa": 1.8,
@@ -3290,6 +3528,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 6.0,
    "impact_par_tour": 0.9,
    "impact_par_pa": 1.35,
@@ -3298,46 +3538,6 @@
    "joue_par": 3,
    "classe_vue": 19,
    "base": "une invocation de plus",
-   "type": "effet"
-  },
-  {
-   "id": 127,
-   "nom": "Karzam",
-   "classe": "Pandawa",
-   "prix": 150,
-   "pa": 4,
-   "po": [
-    1,
-    4
-   ],
-   "impact_par_lancer": 4.8,
-   "impact_par_tour": 2.83,
-   "impact_par_pa": 0.71,
-   "gain": 0.23,
-   "valeur": 0.15,
-   "joue_par": 0,
-   "classe_vue": 13,
-   "base": "demande de porter un adversaire",
-   "type": "effet"
-  },
-  {
-   "id": 158,
-   "nom": "Perception",
-   "classe": "Écaflip",
-   "prix": 100,
-   "pa": 1,
-   "po": [
-    1,
-    4
-   ],
-   "impact_par_lancer": 1.3,
-   "impact_par_tour": 0.77,
-   "impact_par_pa": 0.77,
-   "gain": 0.12,
-   "valeur": 0.12,
-   "joue_par": 0,
-   "classe_vue": 22,
-   "base": "PO, révèle",
    "type": "effet"
   },
   {
@@ -3350,14 +3550,60 @@
     1,
     5
    ],
+   "cibles": 1,
+   "accessible": 0.6,
    "impact_par_lancer": 6.0,
-   "impact_par_tour": 0.59,
-   "impact_par_pa": 0.89,
-   "gain": 0.16,
-   "valeur": 0.1,
+   "impact_par_tour": 0.6,
+   "impact_par_pa": 0.9,
+   "gain": 0.17,
+   "valeur": 0.11,
    "joue_par": 11,
    "classe_vue": 20,
    "base": "mobilité",
+   "type": "effet"
+  },
+  {
+   "id": 158,
+   "nom": "Perception",
+   "classe": "Écaflip",
+   "prix": 100,
+   "pa": 1,
+   "po": [
+    1,
+    4
+   ],
+   "cibles": 1,
+   "accessible": 0.58,
+   "impact_par_lancer": 1.3,
+   "impact_par_tour": 0.75,
+   "impact_par_pa": 0.75,
+   "gain": 0.1,
+   "valeur": 0.1,
+   "joue_par": 0,
+   "classe_vue": 22,
+   "base": "PO, révèle",
+   "type": "effet"
+  },
+  {
+   "id": 132,
+   "nom": "Chamrak",
+   "classe": "Pandawa",
+   "prix": 200,
+   "pa": 2,
+   "po": [
+    1,
+    4
+   ],
+   "cibles": 1,
+   "accessible": 0.49,
+   "impact_par_lancer": 3.0,
+   "impact_par_tour": 1.48,
+   "impact_par_pa": 0.74,
+   "gain": 0.18,
+   "valeur": 0.09,
+   "joue_par": 6,
+   "classe_vue": 13,
+   "base": "lance un allié",
    "type": "effet"
   },
   {
@@ -3370,34 +3616,16 @@
     1,
     3
    ],
+   "cibles": 1,
+   "accessible": 0.55,
    "impact_par_lancer": 4.0,
-   "impact_par_tour": 0.79,
-   "impact_par_pa": 0.79,
-   "gain": 0.14,
-   "valeur": 0.09,
+   "impact_par_tour": 0.73,
+   "impact_par_pa": 0.73,
+   "gain": 0.08,
+   "valeur": 0.06,
    "joue_par": 0,
    "classe_vue": 35,
    "base": "protège un allié, sans gain de PV total",
-   "type": "effet"
-  },
-  {
-   "id": 28,
-   "nom": "Transposition",
-   "classe": "Sacrieur",
-   "prix": 200,
-   "pa": 3,
-   "po": [
-    1,
-    4
-   ],
-   "impact_par_lancer": 3.5,
-   "impact_par_tour": 2.06,
-   "impact_par_pa": 0.69,
-   "gain": 0.11,
-   "valeur": 0.06,
-   "joue_par": 28,
-   "classe_vue": 35,
-   "base": "échange de place",
    "type": "effet"
   },
   {
@@ -3410,6 +3638,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 2.0,
    "impact_par_tour": 0.3,
    "impact_par_pa": 0.9,
@@ -3421,23 +3651,25 @@
    "type": "effet"
   },
   {
-   "id": 40,
-   "nom": "Célestine",
-   "classe": "arme",
-   "prix": 100,
-   "pa": 4,
+   "id": 28,
+   "nom": "Transposition",
+   "classe": "Sacrieur",
+   "prix": 200,
+   "pa": 3,
    "po": [
     1,
-    3
+    4
    ],
-   "impact_par_lancer": 4.5,
-   "impact_par_tour": 2.65,
-   "impact_par_pa": 0.66,
-   "gain": 0.05,
-   "valeur": 0.05,
-   "joue_par": 33,
-   "classe_vue": 301,
-   "base": "dégâts de l'arme",
+   "cibles": 1,
+   "accessible": 0.58,
+   "impact_par_lancer": 3.5,
+   "impact_par_tour": 2.03,
+   "impact_par_pa": 0.68,
+   "gain": 0.08,
+   "valeur": 0.04,
+   "joue_par": 28,
+   "classe_vue": 35,
+   "base": "échange de place",
    "type": "effet"
   },
   {
@@ -3450,6 +3682,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 16.0,
    "impact_par_tour": 0.0,
    "impact_par_pa": 1.19,
@@ -3470,15 +3704,61 @@
     0,
     0
    ],
-   "impact_par_lancer": 33.0,
+   "cibles": 1.78,
+   "accessible": 0.9,
+   "impact_par_lancer": 39.4,
    "impact_par_tour": 0.0,
-   "impact_par_pa": 3.71,
+   "impact_par_pa": 4.43,
    "gain": 0.0,
    "valeur": 0.0,
    "joue_par": 0,
    "classe_vue": 27,
-   "base": "touche 1,5 cible en moyenne",
+   "base": "touche 1,8 cible en moyenne",
    "type": "dégâts"
+  },
+  {
+   "id": 40,
+   "nom": "Célestine",
+   "classe": "arme",
+   "prix": 100,
+   "pa": 4,
+   "po": [
+    1,
+    3
+   ],
+   "cibles": 1,
+   "accessible": 0.55,
+   "impact_par_lancer": 4.5,
+   "impact_par_tour": 2.48,
+   "impact_par_pa": 0.62,
+   "gain": -0.12,
+   "valeur": -0.12,
+   "joue_par": 33,
+   "classe_vue": 301,
+   "base": "dégâts de l'arme",
+   "type": "effet"
+  },
+  {
+   "id": 127,
+   "nom": "Karzam",
+   "classe": "Pandawa",
+   "prix": 150,
+   "pa": 4,
+   "po": [
+    1,
+    4
+   ],
+   "cibles": 1,
+   "accessible": 0.49,
+   "impact_par_lancer": 4.8,
+   "impact_par_tour": 2.37,
+   "impact_par_pa": 0.59,
+   "gain": -0.23,
+   "valeur": -0.16,
+   "joue_par": 0,
+   "classe_vue": 13,
+   "base": "demande de porter un adversaire",
+   "type": "effet"
   },
   {
    "id": 46,
@@ -3490,11 +3770,13 @@
     1,
     3
    ],
+   "cibles": 1,
+   "accessible": 0.55,
    "impact_par_lancer": 4.1,
-   "impact_par_tour": 2.42,
-   "impact_par_pa": 0.6,
-   "gain": -0.18,
-   "valeur": -0.12,
+   "impact_par_tour": 2.25,
+   "impact_par_pa": 0.56,
+   "gain": -0.35,
+   "valeur": -0.23,
    "joue_par": 3,
    "classe_vue": 31,
    "base": "+2 PA à un allié",
@@ -3510,11 +3792,13 @@
     1,
     7
    ],
+   "cibles": 1,
+   "accessible": 0.65,
    "impact_par_lancer": 0.8,
-   "impact_par_tour": 1.06,
-   "impact_par_pa": 0.53,
-   "gain": -0.24,
-   "valeur": -0.24,
+   "impact_par_tour": 1.04,
+   "impact_par_pa": 0.52,
+   "gain": -0.26,
+   "valeur": -0.26,
    "joue_par": 0,
    "classe_vue": 37,
    "base": "-1 PO",
@@ -3530,6 +3814,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 3.0,
    "impact_par_tour": 1.56,
    "impact_par_pa": 0.52,
@@ -3550,6 +3836,8 @@
     1,
     1
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 4.0,
    "impact_par_tour": 2.08,
    "impact_par_pa": 0.52,
@@ -3558,66 +3846,6 @@
    "joue_par": 7,
    "classe_vue": 13,
    "base": "porte",
-   "type": "effet"
-  },
-  {
-   "id": 27,
-   "nom": "Attirance",
-   "classe": "Sacrieur",
-   "prix": 100,
-   "pa": 4,
-   "po": [
-    1,
-    7
-   ],
-   "impact_par_lancer": 3.5,
-   "impact_par_tour": 2.31,
-   "impact_par_pa": 0.58,
-   "gain": -0.29,
-   "valeur": -0.29,
-   "joue_par": 20,
-   "classe_vue": 35,
-   "base": "attire de 3",
-   "type": "effet"
-  },
-  {
-   "id": 12,
-   "nom": "Bond du Félin",
-   "classe": "Écaflip",
-   "prix": 100,
-   "pa": 2,
-   "po": [
-    1,
-    1
-   ],
-   "impact_par_lancer": 1.8,
-   "impact_par_tour": 0.94,
-   "impact_par_pa": 0.47,
-   "gain": -0.36,
-   "valeur": -0.36,
-   "joue_par": 5,
-   "classe_vue": 22,
-   "base": "mobilité",
-   "type": "effet"
-  },
-  {
-   "id": 147,
-   "nom": "Corruption",
-   "classe": "Énutrof",
-   "prix": 150,
-   "pa": 5,
-   "po": [
-    1,
-    5
-   ],
-   "impact_par_lancer": 3.0,
-   "impact_par_tour": 1.77,
-   "impact_par_pa": 0.35,
-   "gain": -1.48,
-   "valeur": -0.99,
-   "joue_par": 2,
-   "classe_vue": 23,
-   "base": "immobilise mais soigne de 30",
    "type": "effet"
   },
   {
@@ -3630,14 +3858,82 @@
     1,
     3
    ],
-   "impact_par_lancer": 2.0,
-   "impact_par_tour": 1.18,
-   "impact_par_pa": 0.39,
-   "gain": -0.77,
-   "valeur": -1.54,
+   "cibles": 1,
+   "accessible": 0.55,
+   "impact_par_lancer": 3.3,
+   "impact_par_tour": 1.82,
+   "impact_par_pa": 0.6,
+   "gain": -0.14,
+   "valeur": -0.27,
    "joue_par": 0,
    "classe_vue": 30,
-   "base": "seulement contre les invocations",
+   "base": "15 dégâts, seulement sur une invocation : il y en a une en face 44 % des tours",
+   "type": "effet"
+  },
+  {
+   "id": 12,
+   "nom": "Bond du Félin",
+   "classe": "Écaflip",
+   "prix": 100,
+   "pa": 2,
+   "po": [
+    1,
+    1
+   ],
+   "cibles": 1,
+   "accessible": 0.52,
+   "impact_par_lancer": 1.8,
+   "impact_par_tour": 0.94,
+   "impact_par_pa": 0.47,
+   "gain": -0.36,
+   "valeur": -0.36,
+   "joue_par": 5,
+   "classe_vue": 22,
+   "base": "mobilité",
+   "type": "effet"
+  },
+  {
+   "id": 27,
+   "nom": "Attirance",
+   "classe": "Sacrieur",
+   "prix": 100,
+   "pa": 4,
+   "po": [
+    1,
+    7
+   ],
+   "cibles": 1,
+   "accessible": 0.55,
+   "impact_par_lancer": 3.5,
+   "impact_par_tour": 1.93,
+   "impact_par_pa": 0.48,
+   "gain": -0.67,
+   "valeur": -0.67,
+   "joue_par": 20,
+   "classe_vue": 35,
+   "base": "attire de 3",
+   "type": "effet"
+  },
+  {
+   "id": 147,
+   "nom": "Corruption",
+   "classe": "Énutrof",
+   "prix": 150,
+   "pa": 5,
+   "po": [
+    1,
+    5
+   ],
+   "cibles": 1,
+   "accessible": 0.6,
+   "impact_par_lancer": 3.0,
+   "impact_par_tour": 1.8,
+   "impact_par_pa": 0.36,
+   "gain": -1.45,
+   "valeur": -0.97,
+   "joue_par": 2,
+   "classe_vue": 23,
+   "base": "immobilise mais soigne de 30",
    "type": "effet"
   },
   {
@@ -3650,6 +3946,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": -2.0,
    "impact_par_tour": -1.8,
    "impact_par_pa": -1.8,
@@ -3670,6 +3968,8 @@
     0,
     0
    ],
+   "cibles": 1,
+   "accessible": 0.9,
    "impact_par_lancer": 1.0,
    "impact_par_tour": 0.9,
    "impact_par_pa": 0.23,
@@ -3690,11 +3990,13 @@
     1,
     3
    ],
+   "cibles": 1,
+   "accessible": 0.55,
    "impact_par_lancer": 1.5,
-   "impact_par_tour": 0.89,
-   "impact_par_pa": 0.22,
-   "gain": -1.71,
-   "valeur": -1.71,
+   "impact_par_tour": 0.83,
+   "impact_par_pa": 0.21,
+   "gain": -1.77,
+   "valeur": -1.77,
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
@@ -3710,11 +4012,13 @@
     3,
     4
    ],
+   "cibles": 1,
+   "accessible": 0.55,
    "impact_par_lancer": 1.0,
-   "impact_par_tour": 0.59,
-   "impact_par_pa": 0.15,
-   "gain": -2.01,
-   "valeur": -2.01,
+   "impact_par_tour": 0.55,
+   "impact_par_pa": 0.14,
+   "gain": -2.05,
+   "valeur": -2.05,
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
@@ -3730,6 +4034,8 @@
     1,
     2
    ],
+   "cibles": 1,
+   "accessible": 0.52,
    "impact_par_lancer": 1.5,
    "impact_par_tour": 1.56,
    "impact_par_pa": 0.26,
@@ -3744,9 +4050,38 @@
  "equipes": [
   {
    "nom": "Cinq combattants",
-   "score": 159.1,
-   "lien": "https://snoog43.github.io/kametrie/#e=Cinq%20combattants;Osa:143:163.113.118:;Iop:4.164:163.113:;Iop:4.164:163.113:;Sacri:26:113:;Sacri:26:99.113:",
+   "score": 153.6,
+   "lien": "https://snoog43.github.io/kametrie/#e=Cinq%20combattants;Sacri:26::;Osa:110:163.113:;Iop:4:118:;Osa:143:163.113.118:;Iop:4.164:163.105.113:",
    "combattants": [
+    {
+     "classe": "Sacrieur",
+     "prix": 800,
+     "sorts": [
+      "Assaut"
+     ],
+     "objets": []
+    },
+    {
+     "classe": "Osamodas",
+     "prix": 1200,
+     "sorts": [
+      "Bouftou"
+     ],
+     "objets": [
+      "Kwoko",
+      "Champo"
+     ]
+    },
+    {
+     "classe": "Iop",
+     "prix": 1100,
+     "sorts": [
+      "Pression"
+     ],
+     "objets": [
+      "Dofus Émeraude"
+     ]
+    },
     {
      "classe": "Osamodas",
      "prix": 1550,
@@ -3761,46 +4096,14 @@
     },
     {
      "classe": "Iop",
-     "prix": 1300,
+     "prix": 1350,
      "sorts": [
       "Pression",
       "Couper"
      ],
      "objets": [
       "Kwoko",
-      "Champo"
-     ]
-    },
-    {
-     "classe": "Iop",
-     "prix": 1300,
-     "sorts": [
-      "Pression",
-      "Couper"
-     ],
-     "objets": [
-      "Kwoko",
-      "Champo"
-     ]
-    },
-    {
-     "classe": "Sacrieur",
-     "prix": 900,
-     "sorts": [
-      "Assaut"
-     ],
-     "objets": [
-      "Champo"
-     ]
-    },
-    {
-     "classe": "Sacrieur",
-     "prix": 950,
-     "sorts": [
-      "Assaut"
-     ],
-     "objets": [
-      "Cape du Tofu Fou",
+      "Abracapa",
       "Champo"
      ]
     }
@@ -3808,15 +4111,73 @@
   },
   {
    "nom": "Quatre blindés",
-   "score": 159.2,
-   "lien": "https://snoog43.github.io/kametrie/#e=Quatre%20blind%C3%A9s;Iop:4.164:163.113:;Iop:4.7.164:163.105.113.118:;Osa:61.143:163.130.113.118:;Sacri:26:91.113:",
+   "score": 155.3,
+   "lien": "https://snoog43.github.io/kametrie/#e=Quatre%20blind%C3%A9s;Osa:61.143:163.130.113.118:;Iop:4:163.105.113:;Iop:4.7:163.105.113.118:;Osa:110:163.113:",
    "combattants": [
     {
+     "classe": "Osamodas",
+     "prix": 1850,
+     "sorts": [
+      "Corbeau",
+      "Craqueleur"
+     ],
+     "objets": [
+      "Kwoko",
+      "Craquelocape",
+      "Champo",
+      "Dofus Émeraude"
+     ]
+    },
+    {
      "classe": "Iop",
-     "prix": 1300,
+     "prix": 1200,
+     "sorts": [
+      "Pression"
+     ],
+     "objets": [
+      "Kwoko",
+      "Abracapa",
+      "Champo"
+     ]
+    },
+    {
+     "classe": "Iop",
+     "prix": 1750,
      "sorts": [
       "Pression",
-      "Couper"
+      "Vitalité"
+     ],
+     "objets": [
+      "Kwoko",
+      "Abracapa",
+      "Champo",
+      "Dofus Émeraude"
+     ]
+    },
+    {
+     "classe": "Osamodas",
+     "prix": 1200,
+     "sorts": [
+      "Bouftou"
+     ],
+     "objets": [
+      "Kwoko",
+      "Champo"
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Cinq classes différentes",
+   "score": 148.7,
+   "lien": "https://snoog43.github.io/kametrie/#e=Cinq%20classes%20diff%C3%A9rentes;Roub:443.452:163.113:;Sacri:26::;Sram:69:113:;Osa:61.143:163.130.113.118:;Iop:4:163.113:",
+   "combattants": [
+    {
+     "classe": "Roublard",
+     "prix": 1300,
+     "sorts": [
+      "Pulsar",
+      "Feinte"
      ],
      "objets": [
       "Kwoko",
@@ -3824,18 +4185,21 @@
      ]
     },
     {
-     "classe": "Iop",
-     "prix": 1900,
+     "classe": "Sacrieur",
+     "prix": 800,
      "sorts": [
-      "Pression",
-      "Vitalité",
-      "Couper"
+      "Assaut"
+     ],
+     "objets": []
+    },
+    {
+     "classe": "Sram",
+     "prix": 900,
+     "sorts": [
+      "Double"
      ],
      "objets": [
-      "Kwoko",
-      "Abracapa",
-      "Champo",
-      "Dofus Émeraude"
+      "Champo"
      ]
     },
     {
@@ -3853,74 +4217,14 @@
      ]
     },
     {
-     "classe": "Sacrieur",
-     "prix": 950,
-     "sorts": [
-      "Assaut"
-     ],
-     "objets": [
-      "Bwak de Terre",
-      "Champo"
-     ]
-    }
-   ]
-  },
-  {
-   "nom": "Cinq classes différentes",
-   "score": 152.3,
-   "lien": "https://snoog43.github.io/kametrie/#e=Cinq%20classes%20diff%C3%A9rentes;Osa:61.143:163.113.118:;Iop:4.164:163.113:;Enu:148:163:;Sacri:26::;Feca:137:163:",
-   "combattants": [
-    {
-     "classe": "Osamodas",
-     "prix": 1650,
-     "sorts": [
-      "Corbeau",
-      "Craqueleur"
-     ],
-     "objets": [
-      "Kwoko",
-      "Champo",
-      "Dofus Émeraude"
-     ]
-    },
-    {
      "classe": "Iop",
-     "prix": 1300,
+     "prix": 1150,
      "sorts": [
-      "Pression",
-      "Couper"
+      "Pression"
      ],
      "objets": [
       "Kwoko",
       "Champo"
-     ]
-    },
-    {
-     "classe": "Énutrof",
-     "prix": 1050,
-     "sorts": [
-      "Fossilisation"
-     ],
-     "objets": [
-      "Kwoko"
-     ]
-    },
-    {
-     "classe": "Sacrieur",
-     "prix": 800,
-     "sorts": [
-      "Assaut"
-     ],
-     "objets": []
-    },
-    {
-     "classe": "Féca",
-     "prix": 1200,
-     "sorts": [
-      "Bulle"
-     ],
-     "objets": [
-      "Kwoko"
      ]
     }
    ]

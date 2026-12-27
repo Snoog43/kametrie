@@ -46,35 +46,35 @@ La page Objets du site utilise une autre mesure : le prix payé comparé au prix
 
 ## Sorts et armes de dégâts
 
-**Impact par tour** = dégâts en 6 PA, plus les effets annexes convertis en PV, corrigés de la part des tours où un combattant attaque vraiment (52 % au contact, 59 % à moyenne portée, 66 % de loin). **Valeur** = gain par tour sur les mains nues, pour 100 K.
+**Impact par tour** = dégâts en 6 PA, plus les effets annexes convertis en PV, corrigés du nombre moyen de cibles touchées (zones) et de la part des tours où la cible est à portée : 52 % au contact, jusqu'à 67 % à 8 cases, moins si le sort se lance en ligne, a une portée minimale ou vise une distance exacte (ces trois gênes sont estimées). **Valeur** = gain par tour sur les mains nues, pour 100 K.
 
 |#|Sort|Classe|Prix|PA|Impact/tour|Valeur|Joué par|
 |---|---|---|---|---|---|---|---|
 |1|Pied du sacrieur|Sacrieur|100|3|9,2|5,2|1 sur 35|
-|2|Couper|Iop|150|3|8,6|4,4|23 sur 27|
-|3|Vol de vie|Sram|200|3|11,4|3,8|0 sur 12|
-|4|Furie|Sacrieur|150|2|9,4|3,6|1 sur 35|
-|5|Larcin|Roublard|200|3|10,6|3,4|0 sur 19|
-|6|Horloge|Xélor|300|6|13,9|3,3|3 sur 31|
-|7|Pression|Iop|200|3|10,4|3,2|19 sur 27|
-|8|Fossilisation|Énutrof|200|5|9,4|3,0|10 sur 23|
-|9|Souffle Alcoolisé|Pandawa|150|3|11,2|2,9|3 sur 13|
-|10|Flèche Magique|Crâ|150|3|8,3|2,9|5 sur 37|
-|11|Poussière Temporelle|Xélor|300|6|12,3|2,8|3 sur 31|
-|12|Cigüe|Roublard|150|4|6,5|2,6|0 sur 19|
-|13|Pulsar|Roublard|200|3|8,8|2,5|18 sur 19|
-|14|Coup Sournois|Sram|150|4|6,2|2,4|8 sur 12|
-|15|Épée Céleste|Iop|200|4|7,4|2,4|0 sur 27|
-|16|Bashers|arme|100|3|6,2|2,3|6 sur 301|
-|17|Fourbeuses|arme|100|3|6,2|2,3|8 sur 301|
-|18|Rafeuses|arme|100|3|6,2|2,3|4 sur 301|
-|19|Hishantes|arme|100|3|6,2|2,3|2 sur 301|
-|20|Flèche Enflammée|Crâ|350|6|11,8|2,3|3 sur 37|
-|21|Épée du destin|Iop|250|5|8,8|2,2|0 sur 27|
-|22|Assaut|Sacrieur|200|3|8,3|2,2|28 sur 35|
-|23|Razielle|arme|200|3|8,3|2,2|13 sur 301|
-|24|Kwaklame|arme|200|3|8,3|2,2|0 sur 301|
-|25|Lyoda Da|arme|200|3|8,3|2,2|0 sur 301|
+|2|Vol de vie|Sram|200|3|11,4|3,8|0 sur 12|
+|3|Furie|Sacrieur|150|2|9,4|3,6|1 sur 35|
+|4|Couper|Iop|150|3|7,3|3,6|23 sur 27|
+|5|Pression|Iop|200|3|10,5|3,3|19 sur 27|
+|6|Larcin|Roublard|200|3|9,9|3,0|0 sur 19|
+|7|Flèche Magique|Crâ|150|3|8,2|2,9|5 sur 37|
+|8|Poussière Temporelle|Xélor|300|6|12,3|2,8|3 sur 31|
+|9|Souffle Alcoolisé|Pandawa|150|3|10,6|2,7|3 sur 13|
+|10|Pulsar|Roublard|200|3|9,0|2,5|18 sur 19|
+|11|Cigüe|Roublard|150|4|6,4|2,5|0 sur 19|
+|12|Horloge|Xélor|300|6|11,3|2,5|3 sur 31|
+|13|Coup Sournois|Sram|150|4|6,2|2,4|8 sur 12|
+|14|Bashers|arme|100|3|6,3|2,4|6 sur 301|
+|15|Fourbeuses|arme|100|3|6,3|2,4|8 sur 301|
+|16|Rafeuses|arme|100|3|6,3|2,4|4 sur 301|
+|17|Hishantes|arme|100|3|6,3|2,4|2 sur 301|
+|18|Fossilisation|Énutrof|200|5|8,0|2,4|10 sur 23|
+|19|Razielle|arme|200|3|8,4|2,2|13 sur 301|
+|20|Kwaklame|arme|200|3|8,4|2,2|0 sur 301|
+|21|Lyoda Da|arme|200|3|8,4|2,2|0 sur 301|
+|22|Comète|arme|200|3|8,4|2,2|0 sur 301|
+|23|Attaque Mortelle|Sram|350|6|11,5|2,2|0 sur 12|
+|24|Épée du destin|Iop|250|5|8,3|2,0|0 sur 27|
+|25|Esprit Félin|Écaflip|200|3|7,8|1,9|4 sur 22|
 
 Souffle Alcoolisé exige Picole : sa valeur est calculée sur 250 K. La valeur baisse quand un sort est cher, même s'il frappe fort : regarde aussi l'impact par tour.
 
@@ -82,19 +82,19 @@ Souffle Alcoolisé exige Picole : sa valeur est calculée sur 250 K. La valeur b
 
 |Classe|Meilleurs sorts de dégâts (valeur)|Meilleurs effets (estimation)|
 |---|---|---|
-|Crâ|Flèche Magique (2,9), Flèche Enflammée (2,3), Flèche Glacée (2,2)|Tourmente Visuelle, Flèche Absorbante|
-|Féca|Bulle (1,9), Attaque Nuageuse (1,3)|Faiblesse, Rebond|
-|Iop|Couper (4,4), Pression (3,2), Épée Céleste (2,4)|Guide de Bravoure, Vitalité|
-|Osamodas|Corbeau (1,4)|Craqueleur, Bouftou|
-|Pandawa|Souffle Alcoolisé (2,9), Flasque Explosive (1,5), Pandatak (1,4)|Coup de bambou, Picole|
-|Roublard|Larcin (3,4), Cigüe (2,6), Pulsar (2,5)|Évanescence, Feinte|
-|Sacrieur|Pied du sacrieur (5,2), Furie (3,6), Assaut (2,2)|Transfert de Vie, Sacrifice|
-|Sadida|Ronce (1,9), Tremblement (1,8)|Poison, Arbre|
-|Sram|Vol de vie (3,8), Coup Sournois (2,4), Attaque Mortelle (2,1)|Double, Brume|
-|Xélor|Horloge (3,3), Poussière Temporelle (2,8), Aiguille (2,0)|Contre, Ralentissement|
-|Écaflip|Esprit Félin (1,9), Loterie (1,8), Pile ou Face (1,3)|Guigne, Tout ou Rien|
+|Crâ|Flèche Magique (2,9), Flèche Glacée (1,9), Flèche Enflammée (1,5)|Tourmente Visuelle, Œil de Lynx|
+|Féca|Bulle (1,1), Attaque Nuageuse (1,0)|Faiblesse, Rebond|
+|Iop|Couper (3,6), Pression (3,3), Épée du destin (2,0)|Guide de Bravoure, Vitalité|
+|Osamodas|Corbeau (1,1)|Craqueleur, Bouftou|
+|Pandawa|Souffle Alcoolisé (2,7), Flasque Explosive (1,5), Pandatak (1,1)|Coup de bambou, Picole|
+|Roublard|Larcin (3,0), Pulsar (2,5), Cigüe (2,5)|Évanescence, Feinte|
+|Sacrieur|Pied du sacrieur (5,2), Furie (3,6), Folie Sanguinaire (1,9)|Transfert de Vie, Sacrifice|
+|Sadida|Ronce (1,9), Tremblement (1,9)|Poison, Arbre|
+|Sram|Vol de vie (3,8), Coup Sournois (2,4), Attaque Mortelle (2,2)|Double, Brume|
+|Xélor|Poussière Temporelle (2,8), Horloge (2,5), Aiguille (1,7)|Contre, Ralentissement|
+|Écaflip|Esprit Félin (1,9), Loterie (1,8), Pile ou Face (1,2)|Guigne, Tout ou Rien|
 |Éniripsa|aucun|Mot Revitalisant, Mot d'Effacement|
-|Énutrof|Fossilisation (3,0), Lancer de Pièces (2,0), Pelle Massacrante (1,9)|Force de l'Âge, Accélération|
+|Énutrof|Fossilisation (2,4), Lancer de Pièces (1,9), Pelle Massacrante (1,7)|Force de l'Âge, Accélération|
 
 Les effets (soins, retraits, invocations, protections, déplacements) sont convertis en PV avec des hypothèses, écrites dans la colonne `base` du CSV. Cet ordre est donc une estimation, surtout pour les déplacements et l'invisibilité.
 
@@ -104,37 +104,37 @@ Recherche du meilleur score sous les règles Élite (6000 K, deux par classe, re
 
 ### Cinq combattants
 
-[Ouvrir dans le builder](https://snoog43.github.io/kametrie/#e=Cinq%20combattants;Osa:143:163.113.118:;Iop:4.164:163.113:;Iop:4.164:163.113:;Sacri:26:113:;Sacri:26:99.113:)
+[Ouvrir dans le builder](https://snoog43.github.io/kametrie/#e=Cinq%20combattants;Sacri:26::;Osa:110:163.113:;Iop:4:118:;Osa:143:163.113.118:;Iop:4.164:163.105.113:)
 
 |Classe|Prix|Sorts|Objets|
 |---|---|---|---|
+|Sacrieur|800|Assaut|aucun|
+|Osamodas|1200|Bouftou|Kwoko, Champo|
+|Iop|1100|Pression|Dofus Émeraude|
 |Osamodas|1550|Craqueleur|Kwoko, Champo, Dofus Émeraude|
-|Iop|1300|Pression, Couper|Kwoko, Champo|
-|Iop|1300|Pression, Couper|Kwoko, Champo|
-|Sacrieur|900|Assaut|Champo|
-|Sacrieur|950|Assaut|Cape du Tofu Fou, Champo|
+|Iop|1350|Pression, Couper|Kwoko, Abracapa, Champo|
 
 ### Quatre blindés
 
-[Ouvrir dans le builder](https://snoog43.github.io/kametrie/#e=Quatre%20blind%C3%A9s;Iop:4.164:163.113:;Iop:4.7.164:163.105.113.118:;Osa:61.143:163.130.113.118:;Sacri:26:91.113:)
+[Ouvrir dans le builder](https://snoog43.github.io/kametrie/#e=Quatre%20blind%C3%A9s;Osa:61.143:163.130.113.118:;Iop:4:163.105.113:;Iop:4.7:163.105.113.118:;Osa:110:163.113:)
 
 |Classe|Prix|Sorts|Objets|
 |---|---|---|---|
-|Iop|1300|Pression, Couper|Kwoko, Champo|
-|Iop|1900|Pression, Vitalité, Couper|Kwoko, Abracapa, Champo, Dofus Émeraude|
 |Osamodas|1850|Corbeau, Craqueleur|Kwoko, Craquelocape, Champo, Dofus Émeraude|
-|Sacrieur|950|Assaut|Bwak de Terre, Champo|
+|Iop|1200|Pression|Kwoko, Abracapa, Champo|
+|Iop|1750|Pression, Vitalité|Kwoko, Abracapa, Champo, Dofus Émeraude|
+|Osamodas|1200|Bouftou|Kwoko, Champo|
 
 ### Cinq classes différentes
 
-[Ouvrir dans le builder](https://snoog43.github.io/kametrie/#e=Cinq%20classes%20diff%C3%A9rentes;Osa:61.143:163.113.118:;Iop:4.164:163.113:;Enu:148:163:;Sacri:26::;Feca:137:163:)
+[Ouvrir dans le builder](https://snoog43.github.io/kametrie/#e=Cinq%20classes%20diff%C3%A9rentes;Roub:443.452:163.113:;Sacri:26::;Sram:69:113:;Osa:61.143:163.130.113.118:;Iop:4:163.113:)
 
 |Classe|Prix|Sorts|Objets|
 |---|---|---|---|
-|Osamodas|1650|Corbeau, Craqueleur|Kwoko, Champo, Dofus Émeraude|
-|Iop|1300|Pression, Couper|Kwoko, Champo|
-|Énutrof|1050|Fossilisation|Kwoko|
+|Roublard|1300|Pulsar, Feinte|Kwoko, Champo|
 |Sacrieur|800|Assaut|aucun|
-|Féca|1200|Bulle|Kwoko|
+|Sram|900|Double|Champo|
+|Osamodas|1850|Corbeau, Craqueleur|Kwoko, Craquelocape, Champo, Dofus Émeraude|
+|Iop|1150|Pression|Kwoko, Champo|
 
 **À prendre comme des pistes.** Sur les combats réels, ce score désigne le camp qui finit avec la plus grande part de survivants dans 16 cas sur 28 seulement, à peine mieux que le hasard. Il ignore le placement, l'initiative, les synergies et le niveau des joueurs. Ces équipes n'ont pas été testées en jeu.
