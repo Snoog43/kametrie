@@ -1,36 +1,36 @@
 // Équipes proposées. Le code est le même que celui des liens de partage.
 window.EQUIPES=[
  {
-  "nom": "La muraille à épines",
-  "score": 99,
-  "idee": "Deux Iops très solides qui renvoient 55 % des dégâts, deux Crâs au loin.",
-  "code": "La%20muraille%20%C3%A0%20%C3%A9pines;Iop:6.164.4:163.131.132.118:;Iop:6.164.4:163.131.132.118:;Cra:3:116:;Cra:3:116:",
+  "nom": "L'horloge",
+  "idee": "Un Xélor très équipé frappe de loin avec Horloge. Les autres le protègent et affaiblissent sa cible.",
+  "code": "L%27horloge;Xel:44:102.115.123:;Panda:408.129.179:106:;Osa:143.61:40.89:;Sacri:26.27.28::;Cra:16.171::",
   "notes": [
-   "Où va l'argent : 1 900 K dans les objets des Iops, presque rien sur les Crâs, qui n'ont besoin que d'un sort.",
-   "Comment jouer : Couper sur une cible pleine de vie, Pression pour finir, les Crâs à 5-8 cases sur la même cible.",
-   "À craindre : Couper adverse, retrait de PM, équipes qui fuient."
+   "Dégâts calculés : 37 par Horloge, 43 si le Pandawa a joué Coup de bambou sur la cible. En vrai, un Xélor équipé presque pareil a fait 33 à 46 par coup, sauf un coup de grâce.",
+   "Comment jouer : le Pandawa agit avant le Xélor (100 d'initiative contre 80). Il baisse la résistance de la cible, puis le Xélor tire. Horloge se lance en ligne, de 2 à 7 cases.",
+   "À craindre : le Xélor n'a que 60 PV et prend toute ton attaque. Garde le Craqueleur et le Sacrieur devant lui.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
   ]
  },
  {
-  "nom": "Les griffes et les bulles",
-  "score": 93,
-  "idee": "Deux Écaflips qui frappent très fort au contact, protégés par deux Fécas.",
-  "code": "Les%20griffes%20et%20les%20bulles;Feca:36.137:104.113:;Eca:11.10.15:102.114.163:;Eca:11.10.12:102.114.163:;Feca:137:113:",
+  "nom": "La flasque",
+  "idee": "Un Pandawa très équipé brûle les groupes avec Flasque Explosive, puis finit au contact avec Souffle Alcoolisé.",
+  "code": "La%20flasque;Panda:128.407.131:88.106.125.120:;Sacri:26.27.28::;Xel:46.42::;Enu:39.38::;Cra:16.20.171::",
   "notes": [
-   "Où va l'argent : Esprit Félin fait 13 dégâts pour 3 PA et 200 K, et la Dofusteuse est la cape la plus rentable du jeu.",
-   "Comment jouer : Bouclier Féca au premier tour, Bulle à 5 cases exactement, puis Esprit Félin deux fois par tour au contact.",
-   "À craindre : Esprit Félin blesse aussi son lanceur. Surveille sa vie, et passe à Pile ou Face quand il est bas."
+   "Dégâts calculés au contact : 30 par tour, 44 avec Dévouement. Les deux Pandawas de ce type vus dans les combats étaient du côté gagnant et ont fait 34 et 37 dégâts par tour, zones comprises.",
+   "Comment jouer : Picole au premier tour. Le Chienchien baisse l'initiative du Pandawa à 70, il joue donc après le Xélor (80) et profite de ses 2 PA.",
+   "À craindre : les équipes qui restent éparpillées ou qui fuient. L'Énutrof donne le PM pour les rattraper.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
   ]
  },
  {
-  "nom": "Le cinq bon marché",
-  "score": 94,
-  "idee": "Cinq classes, cinq rôles, et des coiffes à 100 K pour tout le monde.",
-  "code": "Le%20cinq%20bon%20march%C3%A9;Iop:4.164.6.7:114:;Cra:3:114:;Osa:143.61:114:;Feca:137.36:113:;Eca:11.15:114.163:",
+  "nom": "Le socle du top",
+  "idee": "Cinq rôles simples, sans combattant vedette : la base du n° 2 avec un Iop à la place du Roublard.",
+  "code": "Le%20socle%20du%20top;Panda:408.129.179:165.106:;Iop:6.164.4:92.113:;Sacri:26.27.28:94.114:;Osa:143.61:40.89:;Cra:16.20.171:166:",
   "notes": [
-   "Où va l'argent : Clint et Champo donnent 10 % de résistance partout et 15 % de plus sur deux éléments pour 100 K, la meilleure défense au prix.",
-   "Comment jouer : Craqueleur devant dès le premier tour, Vitalité sur l'Iop, puis tout le monde tape la même cible.",
-   "À craindre : dégâts de zone, car cinq persos se gênent vite. Écarte-les."
+   "Quatre combattants viennent des équipes des n° 1 et n° 2, ou presque. L'Iop est celui qui a fait 11 dégâts par tour en deux combats, pour 1 250 K.",
+   "Comment jouer : le Sacrieur amène une cible, l'Iop ouvre avec Couper tant qu'elle a beaucoup de vie, puis Pression. C'est la plus facile à prendre en main.",
+   "À craindre : elle frappe moins fort que les deux autres. Elle gagne en contrôlant, pas en deux tours.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
   ]
  }
 ];
