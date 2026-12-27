@@ -44,5 +44,47 @@ window.EQUIPES=[
    "À craindre : elle frappe moins fort que les deux autres. Elle gagne en contrôlant, pas en deux tours.",
    "Équipe jamais jouée telle quelle : à tester en jeu."
   ]
+ },
+ {
+  "nom": "Le goutte-à-goutte",
+  "idee": "Le Sadida empoisonne une cible différente à chaque lancer pendant que cinq combattants bon marché tirent de loin.",
+  "code": "Le%20goutte-%C3%A0-goutte;Iop:6.164.4:163.114:;Sadi:173.75:112:;Roub:444.443::;Cra:3.171::;Cra:3::;Roub:443::",
+  "notes": [
+   "Poison coûte 2 PA et retire 3 PV au début des 3 tours suivants de la cible, soit 9 PV, sans tenir compte des résistances. Une fois par cible et par tour, mais les poisons s'additionnent d'un tour à l'autre.",
+   "Comment jouer : trois cibles à portée, un Poison sur chacune. Une seule cible, Poison puis Ronce. Pulsar compte les PA et PM restants : lance-le en premier et sans bouger, il fait alors 18 dégâts, puis vide tes PA et PM. Garde les Crâs à 5 cases ou plus, Flèche Chercheuse ne tire pas de plus près.",
+   "À craindre : le poison s'arrête si le Sadida meurt, garde-le derrière. Les combats courts lui laissent peu de temps. Personne ne soigne.",
+   "Simulation, 10 000 combats : 86 % de victoires contre les quatre premières propositions du site. La seule équipe poison vue dans un vrai combat a perdu, avec un autre équipement.",
+   "Équipe jamais jouée telle quelle : à tester en jeu.",
+   "Ne t'attends pas à ce taux en vrai. Rejoué sur 24 vrais combats, le simulateur n'a trouvé le bon gagnant que 12 fois."
+  ],
+  "neuf": 1
+ },
+ {
+  "nom": "Le tir groupé",
+  "idee": "Six combattants, presque pas d'objets : beaucoup de tirs chaque tour, et un Iop un peu équipé pour tenir la ligne.",
+  "code": "Le%20tir%20group%C3%A9;Iop:6.164.4:163.114.130:;Feca:137::;Cra:3.171::;Cra:16.171::;Roub:443:91:;Roub:443::",
+  "notes": [
+   "Chaque attaque coûte 3 PA : un seul PA retiré ne bloque aucun tireur.",
+   "Comment jouer : tout le monde tire sur la même cible. Pulsar d'abord et sans bouger, 18 dégâts à 1-5 cases. Bulle ne touche qu'à exactement 5 cases : place le Féca avant de tirer. Les deux Tourmentes baissent la portée ennemie, joue-les à deux tours différents.",
+   "À craindre : les sorts de zone si tes combattants restent collés, et les équipes qui arrivent vite au contact, car cinq d'entre eux n'ont que 65 à 70 PV.",
+   "Simulation, 10 000 combats : 87 % de victoires contre les quatre premières propositions du site.",
+   "Équipe jamais jouée telle quelle : à tester en jeu.",
+   "Ne t'attends pas à ce taux en vrai. Rejoué sur 24 vrais combats, le simulateur n'a trouvé le bon gagnant que 12 fois."
+  ],
+  "neuf": 1
+ },
+ {
+  "nom": "Bulles et flèches",
+  "idee": "Sans Iop : un Pandawa qui joue tôt, deux Fécas, deux Crâs et un Roublard qui tirent à distance.",
+  "code": "Bulles%20et%20fl%C3%A8ches;Feca:137:114.97:;Panda:129:111:;Feca:137.138::;Roub:443:130:;Cra:3.171::;Cra:3.171::",
+  "notes": [
+   "Aucun combattant vedette : en perdre un ne fait pas perdre le combat.",
+   "Comment jouer : reste à 5 cases de la cible. Les Fécas lancent deux Bulles chacun, les Crâs deux Chercheuses. Pandatak se lance en ligne, de 2 à 5 cases. Joue Rebond quand l'ennemi va répondre avec un gros sort.",
+   "À craindre : c'est la plus difficile des trois. Bulle ne touche qu'à exactement 5 cases, et les Crâs ne tirent pas à moins de 5 cases. Un ennemi collé à toi arrête presque tout.",
+   "Simulation, 10 000 combats : 80 % de victoires contre les quatre premières propositions du site.",
+   "Équipe jamais jouée telle quelle : à tester en jeu.",
+   "Ne t'attends pas à ce taux en vrai. Rejoué sur 24 vrais combats, le simulateur n'a trouvé le bon gagnant que 12 fois."
+  ],
+  "neuf": 1
  }
 ];

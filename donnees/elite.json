@@ -13772,7 +13772,12 @@
        "declencheurs": [
         14
        ],
-       "duree": "combat"
+       "duree": "combat",
+       "masque_cible": 2,
+       "zone": {
+        "forme": 32767,
+        "parametres": []
+       }
       }
      ],
      "verification": {
