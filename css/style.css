@@ -72,3 +72,13 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-grad
 @media(max-width:900px){.atelier{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.scene{grid-template-columns:repeat(3,minmax(0,1fr));background:radial-gradient(70% 60% at 50% 50%,#8d5bff3d,transparent),#ffffff08}.place .corps{height:165px}.heros .corps{width:104px;height:220px}}
 .place .corps::after{--h:265}.jauge i{background:hsl(262 85% 72%)}.jauge i:nth-child(even){background:hsl(262 60% 50%)}.ico.grand{--h:265!important}
+
+/* plaques au pied des personnages */
+.scene{align-items:start}.place{align-content:start}
+.plaque{display:grid;justify-items:center;gap:5px;width:100%;min-width:0;padding:0 4px}.plaque strong{font-size:17px}.prix{color:#c9a7ff;font-weight:600;font-variant-numeric:tabular-nums}
+.mesures{display:flex;flex-wrap:wrap;justify-content:center;gap:0 10px;font-size:13.5px;color:var(--doux);font-variant-numeric:tabular-nums}.mesures b{color:var(--encre);font-size:15px}
+.ordre{font-size:12.5px;color:var(--doux)}
+.sac{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:3px}.sac em{font-style:normal;font-size:12.5px;color:var(--doux)}.sac .ico{width:28px;height:28px;border-radius:9px}
+.sac.stuff{padding-top:7px;border-top:1px solid var(--trait)}
+.place.libre{align-content:start;padding-top:230px}
+@media(max-width:640px){.scene{gap:18px 4px}.place.libre{padding-top:126px}.sac .ico{width:24px;height:24px}}
