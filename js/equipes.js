@@ -1,12 +1,24 @@
 // Équipes proposées. Le code est le même que celui des liens de partage.
 window.EQUIPES=[
  {
+  "nom": "Les deux Iops",
+  "idee": "Deux Iops à 130 PV foncent sur la même cible pendant que deux Crâs tirent de loin.",
+  "code": "Les%20deux%20Iops;Iop:6.164.4:163.131.132.118:;Iop:6.164.4:163.131.132.118:;Cra:3:116:;Cra:3:116:",
+  "notes": [
+   "Vraie équipe, copiée d'un replay : elle a gagné ce combat. Les deux Iops y ont fait 57 et 64 dégâts en 5 tours.",
+   "Comment jouer : Bond pour arriver au contact, Couper en premier tant que la cible a beaucoup de vie, puis Pression. Les deux Iops frappent la même cible.",
+   "À craindre : l'Iop joue presque en dernier (10 d'initiative). Les équipes qui repoussent, immobilisent ou retirent des PA l'empêchent d'arriver.",
+   "Variante pour arriver plus vite : remplace un Crâ par un Énutrof avec Accélération et Lancer de Pièces, au même prix.",
+   "Un seul combat gagné ne prouve pas tout : à tester en jeu."
+  ]
+ },
+ {
   "nom": "L'horloge",
   "idee": "Un Xélor très équipé frappe de loin avec Horloge. Les autres le protègent et affaiblissent sa cible.",
-  "code": "L%27horloge;Xel:44:102.115.123:;Panda:408.129.179:106:;Osa:143.61:40.89:;Sacri:26.27.28::;Cra:16.171::",
+  "code": "L%27horloge;Xel:44.47:102.115.123:;Panda:408.129:106:;Osa:143.61:40:;Sacri:26.27.28::;Cra:16.171::",
   "notes": [
    "Dégâts calculés : 37 par Horloge, 43 si le Pandawa a joué Coup de bambou sur la cible. En vrai, un Xélor équipé presque pareil a fait 33 à 46 par coup, sauf un coup de grâce.",
-   "Comment jouer : le Pandawa agit avant le Xélor (100 d'initiative contre 80). Il baisse la résistance de la cible, puis le Xélor tire. Horloge se lance en ligne, de 2 à 7 cases.",
+   "Comment jouer : Momification au premier tour, avant d'être à portée. Horloge coûte 6 PA : sans elle, un seul PA retiré empêche le Xélor de tirer. Le Pandawa agit avant le Xélor (100 d'initiative contre 80). Il baisse la résistance de la cible, puis le Xélor tire. Horloge se lance en ligne, de 2 à 7 cases.",
    "À craindre : le Xélor n'a que 60 PV et prend toute ton attaque. Garde le Craqueleur et le Sacrieur devant lui.",
    "Équipe jamais jouée telle quelle : à tester en jeu."
   ]
