@@ -5,6 +5,7 @@ Extraites du client Arena Returns 2.84 (décembre 2026).
 - `elite.json` : règles, 13 classes, 75 objets, 130 sorts, 11 invocations, avec tous les effets.
 - `objets.csv`, `sorts.csv` : les mêmes valeurs à plat, pour un tableur (séparateur `;`).
 - [`CLASSEMENT.md`](CLASSEMENT.md) : objets et sorts classés par valeur / prix, équipes proposées. Tables dans `classement_objets.csv`, `classement_sorts.csv` et `classement.json`.
+- [`BUGS.md`](BUGS.md) : bugs probables, vieux textes et anomalies de prix.
 
 ## Lire les effets
 
@@ -13,6 +14,9 @@ Extraites du client Arena Returns 2.84 (décembre 2026).
 - `cibles` : `tous` (pas de restriction sur la cible visée), `tous les combattants` (tout le terrain), `lanceur`, `alliés`, `ennemis`, `combattants` (hors invocations), `invocations`.
 - `duree` : en tours, 0 = immédiat, `combat` = tout le combat.
 - `declencheurs` : l'effet part plus tard (début du tour, par PA utilisé…). Vide = tout de suite.
+- `relance_equipe`, `max_par_tour`, `max_par_cible`, `max_actif_par_cible` : limites de lancer lues dans le code, 0 = aucune.
+- `portee_fixe` : les bonus de PO n'agissent pas. `bonus_orientation` : faux = pas de bonus de côté ni de dos.
+- `texte_affiche_en_jeu` : faux = `texte_jeu` est un vieux texte, le client écrit la description depuis les données.
 - `texte_jeu` : description officielle, vide quand le jeu n'en donne pas. Les valeurs des pièges, des bombes et de Feinte sont dans `effets_indirects`.
 - `verification` : nombre d'utilisations vues en combat réel, critiques à part.
 - Code d'effet sans nom : Guigne, déclencheur 222.

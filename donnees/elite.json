@@ -21,7 +21,10 @@
   "attaque_mains_nues": {
    "degats": 5,
    "critique": 7
-  }
+  },
+  "arrondi": "au hasard : la partie décimale est la chance d'arrondir au-dessus (8,4 = 40 % de chances de faire 9)",
+  "echec_critique": "le sort ne part pas, mais il ne compte ni dans les lancers par tour ni dans la relance",
+  "relance_equipe": "nombre de tours pendant lesquels aucun combattant de l'équipe ne peut relancer ce sort"
  },
  "sources": {
   "objets": "client (table 250)",
@@ -922,7 +925,7 @@
      2,
      5
     ],
-    "degats_moyens": 0,
+    "degats_moyens": 8.0,
     "degats_critique": 0,
     "degats_au_lanceur": 0,
     "effets": [
@@ -2454,7 +2457,15 @@
     "vu_en_combat": true,
     "utilisations": 241,
     "critiques": 11
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 4,
@@ -2520,7 +2531,15 @@
     "vu_en_combat": true,
     "utilisations": 112,
     "critiques": 1
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 5,
@@ -2626,7 +2645,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 6,
@@ -2670,7 +2697,15 @@
     "vu_en_combat": true,
     "utilisations": 90,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 1,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 7,
@@ -2776,7 +2811,15 @@
     "vu_en_combat": true,
     "utilisations": 6,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 8,
@@ -2846,7 +2889,15 @@
     "vu_en_combat": true,
     "utilisations": 6,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": false,
+   "max_par_tour": 1,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 1,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 9,
@@ -2912,7 +2963,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 3,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": false,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 10,
@@ -3004,7 +3063,15 @@
     "vu_en_combat": true,
     "utilisations": 50,
     "critiques": 17
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 11,
@@ -3118,7 +3185,15 @@
     "vu_en_combat": true,
     "utilisations": 17,
     "critiques": 1
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 12,
@@ -3162,7 +3237,15 @@
     "vu_en_combat": true,
     "utilisations": 27,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 13,
@@ -3230,7 +3313,15 @@
     "vu_en_combat": true,
     "utilisations": 1,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 3,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 14,
@@ -3336,7 +3427,15 @@
     "vu_en_combat": true,
     "utilisations": 2,
     "critiques": 1
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 15,
@@ -3405,7 +3504,15 @@
     "vu_en_combat": true,
     "utilisations": 90,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 1,
+   "max_par_cible": 1,
+   "max_actif_par_cible": 1,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 16,
@@ -3471,7 +3578,15 @@
     "vu_en_combat": true,
     "utilisations": 37,
     "critiques": 2
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 17,
@@ -3617,7 +3732,15 @@
     "vu_en_combat": true,
     "utilisations": 12,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": false,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 18,
@@ -3689,7 +3812,15 @@
     "vu_en_combat": true,
     "utilisations": 3,
     "critiques": 2
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 1,
+   "portee_fixe": false,
+   "bonus_orientation": false,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 19,
@@ -3755,7 +3886,15 @@
     "vu_en_combat": true,
     "utilisations": 14,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 1,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 20,
@@ -3803,7 +3942,15 @@
     "vu_en_combat": true,
     "utilisations": 16,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 1,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 21,
@@ -3869,7 +4016,15 @@
     "vu_en_combat": true,
     "utilisations": 2,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": false,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 22,
@@ -3935,7 +4090,15 @@
     "vu_en_combat": true,
     "utilisations": 13,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 23,
@@ -4003,7 +4166,15 @@
     "vu_en_combat": true,
     "utilisations": 7,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 24,
@@ -4109,7 +4280,15 @@
     "vu_en_combat": true,
     "utilisations": 5,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": false,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 25,
@@ -4179,7 +4358,15 @@
     "vu_en_combat": true,
     "utilisations": 2,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 26,
@@ -4281,7 +4468,15 @@
     "vu_en_combat": true,
     "utilisations": 121,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 27,
@@ -4327,7 +4522,15 @@
     "vu_en_combat": true,
     "utilisations": 40,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 28,
@@ -4371,7 +4574,15 @@
     "vu_en_combat": true,
     "utilisations": 98,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 29,
@@ -4477,7 +4688,15 @@
     "vu_en_combat": true,
     "utilisations": 7,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 30,
@@ -4583,7 +4802,15 @@
     "vu_en_combat": true,
     "utilisations": 21,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 31,
@@ -4689,7 +4916,15 @@
     "vu_en_combat": true,
     "utilisations": 28,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": false,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 32,
@@ -4795,7 +5030,15 @@
     "vu_en_combat": true,
     "utilisations": 9,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 33,
@@ -4901,7 +5144,15 @@
     "vu_en_combat": true,
     "utilisations": 8,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 34,
@@ -4963,7 +5214,15 @@
     "vu_en_combat": true,
     "utilisations": 2,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 35,
@@ -5109,7 +5368,15 @@
     "vu_en_combat": true,
     "utilisations": 88,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 1,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 36,
@@ -5217,7 +5484,15 @@
     "vu_en_combat": true,
     "utilisations": 20,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 37,
@@ -5323,7 +5598,15 @@
     "vu_en_combat": true,
     "utilisations": 29,
     "critiques": 1
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 1,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 38,
@@ -5389,7 +5672,15 @@
     "vu_en_combat": true,
     "utilisations": 94,
     "critiques": 4
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 39,
@@ -5495,7 +5786,15 @@
     "vu_en_combat": true,
     "utilisations": 45,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 40,
@@ -5601,7 +5900,15 @@
     "vu_en_combat": true,
     "utilisations": 13,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 41,
@@ -5707,7 +6014,15 @@
     "vu_en_combat": true,
     "utilisations": 13,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": false,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 42,
@@ -5773,7 +6088,15 @@
     "vu_en_combat": true,
     "utilisations": 192,
     "critiques": 5
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 1,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 43,
@@ -5879,7 +6202,15 @@
     "vu_en_combat": true,
     "utilisations": 85,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 44,
@@ -5945,7 +6276,15 @@
     "vu_en_combat": true,
     "utilisations": 12,
     "critiques": 1
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 45,
@@ -6047,7 +6386,15 @@
     "vu_en_combat": true,
     "utilisations": 17,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": false,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 46,
@@ -6113,7 +6460,15 @@
     "vu_en_combat": true,
     "utilisations": 14,
     "critiques": 1
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 1,
+   "max_actif_par_cible": 1,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 47,
@@ -6241,7 +6596,15 @@
     "vu_en_combat": true,
     "utilisations": 5,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 48,
@@ -6307,7 +6670,15 @@
     "vu_en_combat": true,
     "utilisations": 2,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 49,
@@ -6393,7 +6764,15 @@
     "vu_en_combat": true,
     "utilisations": 42,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 50,
@@ -6499,7 +6878,15 @@
     "vu_en_combat": true,
     "utilisations": 1,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 1,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 51,
@@ -6545,7 +6932,15 @@
     "vu_en_combat": true,
     "utilisations": 33,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 55,
@@ -6613,7 +7008,15 @@
     "vu_en_combat": true,
     "utilisations": 2,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 57,
@@ -6679,7 +7082,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 61,
@@ -6745,7 +7156,15 @@
     "vu_en_combat": true,
     "utilisations": 189,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": false,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 63,
@@ -6851,7 +7270,15 @@
     "vu_en_combat": true,
     "utilisations": 34,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 65,
@@ -6898,7 +7325,15 @@
     "vu_en_combat": true,
     "utilisations": 16,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": false,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 67,
@@ -6944,7 +7379,15 @@
     "vu_en_combat": true,
     "utilisations": 34,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 69,
@@ -6988,7 +7431,15 @@
     "vu_en_combat": true,
     "utilisations": 14,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 5,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 71,
@@ -7094,7 +7545,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 73,
@@ -7200,7 +7659,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 75,
@@ -7266,7 +7733,15 @@
     "vu_en_combat": true,
     "utilisations": 71,
     "critiques": 2
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 79,
@@ -7334,7 +7809,15 @@
     "vu_en_combat": true,
     "utilisations": 3,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 83,
@@ -7382,7 +7865,15 @@
     "vu_en_combat": true,
     "utilisations": 40,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 1,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": false,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 85,
@@ -7450,7 +7941,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 109,
@@ -7496,7 +7995,15 @@
     "vu_en_combat": true,
     "utilisations": 20,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 110,
@@ -7542,7 +8049,15 @@
     "vu_en_combat": true,
     "utilisations": 12,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 111,
@@ -7588,7 +8103,15 @@
     "vu_en_combat": true,
     "utilisations": 3,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 112,
@@ -7634,7 +8157,15 @@
     "vu_en_combat": true,
     "utilisations": 19,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 126,
@@ -7678,7 +8209,15 @@
     "vu_en_combat": true,
     "utilisations": 25,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 127,
@@ -7742,7 +8281,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": false,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 128,
@@ -7812,7 +8359,15 @@
     "vu_en_combat": true,
     "utilisations": 16,
     "critiques": 1
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": false,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 129,
@@ -7882,7 +8437,15 @@
     "vu_en_combat": true,
     "utilisations": 16,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": false,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 130,
@@ -7946,7 +8509,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 131,
@@ -8018,7 +8589,15 @@
     "vu_en_combat": true,
     "utilisations": 14,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": false,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 132,
@@ -8062,7 +8641,15 @@
     "vu_en_combat": true,
     "utilisations": 14,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 133,
@@ -8132,7 +8719,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 134,
@@ -8202,7 +8797,15 @@
     "vu_en_combat": true,
     "utilisations": 3,
     "critiques": 1
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 3,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 135,
@@ -8246,7 +8849,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 136,
@@ -8386,7 +8997,15 @@
     "vu_en_combat": true,
     "utilisations": 3,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 137,
@@ -8452,7 +9071,15 @@
     "vu_en_combat": true,
     "utilisations": 42,
     "critiques": 2
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 138,
@@ -8518,7 +9145,15 @@
     "vu_en_combat": true,
     "utilisations": 6,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 139,
@@ -8580,7 +9215,15 @@
     "vu_en_combat": true,
     "utilisations": 6,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 6,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 140,
@@ -8624,7 +9267,15 @@
     "vu_en_combat": true,
     "utilisations": 15,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": false,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 6,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 141,
@@ -8671,7 +9322,15 @@
     "vu_en_combat": true,
     "utilisations": 32,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 1,
+   "max_actif_par_cible": 1,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 142,
@@ -8737,7 +9396,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 1,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 143,
@@ -8783,7 +9450,15 @@
     "vu_en_combat": true,
     "utilisations": 26,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 4,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 144,
@@ -8833,7 +9508,15 @@
     "vu_en_combat": true,
     "utilisations": 7,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": false,
+   "max_par_tour": 1,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 145,
@@ -8877,7 +9560,15 @@
     "vu_en_combat": true,
     "utilisations": 1,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 147,
@@ -9003,7 +9694,15 @@
     "vu_en_combat": true,
     "utilisations": 2,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 148,
@@ -9109,7 +9808,15 @@
     "vu_en_combat": true,
     "utilisations": 28,
     "critiques": 1
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 149,
@@ -9175,7 +9882,15 @@
     "vu_en_combat": true,
     "utilisations": 4,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 6,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 150,
@@ -9301,7 +10016,15 @@
     "vu_en_combat": true,
     "utilisations": 5,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 151,
@@ -9345,7 +10068,15 @@
     "vu_en_combat": true,
     "utilisations": 1,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 4,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 152,
@@ -9389,7 +10120,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 7,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 153,
@@ -9459,7 +10198,15 @@
     "vu_en_combat": true,
     "utilisations": 6,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 8,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 154,
@@ -9511,7 +10258,15 @@
     "vu_en_combat": true,
     "utilisations": 1,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 3,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 155,
@@ -9581,7 +10336,15 @@
     "vu_en_combat": true,
     "utilisations": 18,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": false,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 156,
@@ -9687,7 +10450,15 @@
     "vu_en_combat": true,
     "utilisations": 43,
     "critiques": 1
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 157,
@@ -9733,7 +10504,15 @@
     "vu_en_combat": true,
     "utilisations": 2,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 5,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 158,
@@ -9799,7 +10578,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 159,
@@ -9869,7 +10656,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 160,
@@ -9919,7 +10714,15 @@
     "vu_en_combat": true,
     "utilisations": 3,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 161,
@@ -10005,7 +10808,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 162,
@@ -10051,7 +10862,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 163,
@@ -10157,7 +10976,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": false,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 164,
@@ -10223,7 +11050,15 @@
     "vu_en_combat": true,
     "utilisations": 67,
     "critiques": 1
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 165,
@@ -10341,7 +11176,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": false,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 166,
@@ -10411,7 +11254,15 @@
     "vu_en_combat": true,
     "utilisations": 5,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": false,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 167,
@@ -10477,7 +11328,15 @@
     "vu_en_combat": true,
     "utilisations": 9,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 2,
+   "max_actif_par_cible": 2,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 168,
@@ -10583,7 +11442,15 @@
     "vu_en_combat": true,
     "utilisations": 22,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 169,
@@ -10653,7 +11520,15 @@
     "vu_en_combat": true,
     "utilisations": 7,
     "critiques": 3
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 1,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 170,
@@ -10759,7 +11634,15 @@
     "vu_en_combat": true,
     "utilisations": 6,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 171,
@@ -10825,7 +11708,15 @@
     "vu_en_combat": true,
     "utilisations": 10,
     "critiques": 1
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 4,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 173,
@@ -10895,7 +11786,15 @@
     "vu_en_combat": true,
     "utilisations": 8,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 1,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 174,
@@ -10941,7 +11840,15 @@
     "vu_en_combat": true,
     "utilisations": 3,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 1,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 175,
@@ -10987,7 +11894,15 @@
     "vu_en_combat": true,
     "utilisations": 1,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 2,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 176,
@@ -11055,7 +11970,15 @@
     "vu_en_combat": true,
     "utilisations": 8,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": false,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 179,
@@ -11119,7 +12042,15 @@
     "vu_en_combat": true,
     "utilisations": 3,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 4,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 204,
@@ -11225,7 +12156,15 @@
     "vu_en_combat": true,
     "utilisations": 1,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 407,
@@ -11311,7 +12250,15 @@
     "vu_en_combat": true,
     "utilisations": 4,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 408,
@@ -11377,7 +12324,15 @@
     "vu_en_combat": true,
     "utilisations": 17,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 1,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 1,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 409,
@@ -11443,7 +12398,15 @@
     "vu_en_combat": true,
     "utilisations": 1,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 1,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 442,
@@ -11509,7 +12472,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 443,
@@ -11735,7 +12706,15 @@
     "vu_en_combat": true,
     "utilisations": 70,
     "critiques": 2
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 444,
@@ -11845,7 +12824,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 445,
@@ -11951,7 +12938,15 @@
     "vu_en_combat": false,
     "utilisations": 0,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": true,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 449,
@@ -12015,7 +13010,15 @@
     "vu_en_combat": true,
     "utilisations": 5,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": false,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 450,
@@ -12083,7 +13086,15 @@
     "vu_en_combat": true,
     "utilisations": 1,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 451,
@@ -12167,7 +13178,15 @@
     "vu_en_combat": true,
     "utilisations": 1,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": false
   },
   {
    "id": 452,
@@ -12218,7 +13237,15 @@
     "vu_en_combat": true,
     "utilisations": 23,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 456,
@@ -12272,7 +13299,15 @@
     "vu_en_combat": true,
     "utilisations": 2,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   },
   {
    "id": 457,
@@ -12328,7 +13363,15 @@
     "vu_en_combat": true,
     "utilisations": 1,
     "critiques": 0
-   }
+   },
+   "ligne_de_vue": true,
+   "max_par_tour": 0,
+   "max_par_cible": 0,
+   "max_actif_par_cible": 0,
+   "relance_equipe": 0,
+   "portee_fixe": true,
+   "bonus_orientation": null,
+   "texte_affiche_en_jeu": true
   }
  ],
  "invocations": [
