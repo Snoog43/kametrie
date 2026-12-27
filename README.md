@@ -24,7 +24,7 @@ Une régression sur les 52 objets portés donne le prix moyen de chaque stat (en
 
 Sans image, le site garde son icône. N'ajoute que des images que tu as le droit de publier.
 
-`images/sprites` contient les personnages en pied, nommés `classe-sexe-tenue-orientation.png` (ex. `iop-m-tenue1-1.png`). Le builder les affiche en grand sur la scène.
+`images/sprites` contient les personnages en pied, nommés `classe-sexe-tenue-orientation.png` (ex. `iop-m-tenue1-1.png`). `images/grands` contient les vues de face agrandies quatre fois, affichées par le builder.
 
 `donnees/` contient toutes les valeurs du mode Élite (objets, sorts, classes, invocations) en JSON et CSV.
 
