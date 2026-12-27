@@ -4,6 +4,7 @@ Extraites du client Arena Returns 2.84 (décembre 2026).
 
 - `elite.json` : règles, 13 classes, 75 objets, 130 sorts, 11 invocations, avec tous les effets.
 - `objets.csv`, `sorts.csv` : les mêmes valeurs à plat, pour un tableur (séparateur `;`).
+- [`CLASSEMENT.md`](CLASSEMENT.md) : objets et sorts classés par valeur / prix, équipes proposées. Tables dans `classement_objets.csv`, `classement_sorts.csv` et `classement.json`.
 
 ## Lire les effets
 
@@ -38,7 +39,7 @@ Le nombre maximum de sorts par combattant n'a pas été trouvé.
 
 ### Contrôle en combat réel
 
-Les valeurs ont été comparées aux journaux du jeu du 23 au 26 décembre 2026, soit 106 combats enregistrés.
+Les valeurs ont été comparées aux journaux du jeu du 23 au 26 décembre 2026, soit 63 combats enregistrés (un premier comptage, faux, en annonçait 106).
 
 - 109 sorts sur 130, 9 armes sur 23 et les 6 sorts d'invocation y apparaissent, sans valeur contraire aux données.
 - 865 coups ont été recalculés avec l'équipement, les bonus, les résistances et l'orientation : 812 tombent juste. Les autres viennent surtout d'effets que le journal n'indique pas (Furie, Feinte, Flèche Absorbante).

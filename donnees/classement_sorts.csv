@@ -1,0 +1,154 @@
+﻿nom;classe;type;prix;pa;po;impact_par_lancer;impact_par_pa;impact_par_tour;gain;valeur;joue_par;classe_vue;base
+Pied du sacrieur;Sacrieur;dégâts;100;3;1-1;8,8;1,53;9,15;5,25;5,25;1;35;7 dégâts et -15 % à la cible
+Faiblesse;Féca;effet;100;1;1-1;6,2;3,22;6,45;5,15;5,15;14;20;-25 % dégâts et -15 % résistance
+Poison;Sadida;effet;150;2;1-4;8,5;2,51;10,03;7,43;4,95;1;19;3 x 3 tours
+Craqueleur;Osamodas;effet;300;6;1-1;51,7;7,75;15,5;14,2;4,73;18;30;40 PV, 16 dégâts et -2 PM par tour
+Couper;Iop;dégâts;150;3;1-2;16,5;2,86;8,58;6,63;4,42;23;27;16,5 dégâts réels en moyenne sur 68 coups
+Mot Revitalisant;Éniripsa;effet;200;5;0-0;12,8;2,3;11,52;8,27;4,14;1;8;soin 10 en zone, 1,6 allié
+Vol de vie;Sram;dégâts;200;3;1-1;11,0;1,91;11,44;7,54;3,77;0;12;vole 6
+Furie;Sacrieur;dégâts;150;2;1-1;6,0;1,56;9,36;5,46;3,64;1;35;5 dégâts, se renforce (réel : 7)
+Coup de bambou;Pandawa;effet;100;2;1-6;4,7;1,54;6,18;3,58;3,58;6;13;-30 % de résistance
+Mot d'Effacement;Éniripsa;effet;100;1;0-0;24,3;21,87;3,65;3,54;3,54;0;8;soin 18 et invisible 2 tours
+Mot de Régénération;Éniripsa;effet;250;3;0-3;7,0;2,1;12,6;8,7;3,48;0;8;soin 3 x 3 tours
+Larcin;Roublard;dégâts;200;3;1-3;9,0;1,77;10,62;6,72;3,36;0;19;vole 5
+Bouftou;Osamodas;effet;250;4;1-1;21,5;4,84;9,68;8,38;3,35;5;30;20 PV, 8 dégâts par tour
+Horloge;Xélor;dégâts;300;6;2-7;21,0;2,31;13,86;9,96;3,32;3;31;dégâts du sort
+Pression;Iop;dégâts;200;3;1-1;10,0;1,73;10,4;6,5;3,25;19;27;dégâts du sort
+Fossilisation;Énutrof;dégâts;200;5;1-2;18,0;1,87;9,36;6,11;3,05;10;23;16 dégâts, vole 1 PM
+Souffle Alcoolisé;Pandawa;dégâts;150;3;1-1;10,8;1,87;11,23;7,33;2,93;3;13;touche 1,2 cible en moyenne
+Flèche Magique;Crâ;dégâts;150;3;2-5;7,0;1,38;8,26;4,36;2,91;5;37;dégâts du sort
+Poussière Temporelle;Xélor;dégâts;300;6;1-4;20,9;2,06;12,33;8,43;2,81;3;31;touche 1,9 cible en moyenne
+Cigüe;Roublard;dégâts;150;4;1-4;11,0;1,62;6,49;3,89;2,59;0;19;6 dégâts et 3 par PM utilisé
+Rebond;Féca;effet;100;2;0-0;10,0;4,48;2,99;2,55;2,55;3;20;renvoie les sorts 1 tour
+Pulsar;Roublard;dégâts;200;3;1-5;15,0;1,47;8,85;4,95;2,47;18;19;vide les PA et PM : compté 6 PA, 15 dégâts (réel : 15)
+Coup Sournois;Sram;dégâts;150;4;1-1;12,0;1,56;6,24;3,64;2,43;8;12;9 dégâts et poussée de 3 (réel : 14)
+Épée Céleste;Iop;dégâts;200;4;1-3;12,5;1,84;7,38;4,78;2,39;0;27;touche 1,2 cible en moyenne
+Double;Sram;effet;200;6;1-1;20,0;3,0;6,0;4,7;2,35;11;12;leurre de 70 PV
+Bashers;arme;dégâts;100;3;1-1;6,0;1,04;6,24;2,34;2,34;6;301;dégâts de l'arme
+Fourbeuses;arme;dégâts;100;3;1-1;6,0;1,04;6,24;2,34;2,34;8;301;dégâts de l'arme
+Rafeuses;arme;dégâts;100;3;1-1;6,0;1,04;6,24;2,34;2,34;4;301;dégâts de l'arme
+Hishantes;arme;dégâts;100;3;1-1;6,0;1,04;6,24;2,34;2,34;2;301;dégâts de l'arme
+Flèche Enflammée;Crâ;dégâts;350;6;2-5;20,0;1,97;11,8;7,9;2,26;3;37;touche 1,2 cible en moyenne
+Épée du destin;Iop;dégâts;250;5;1-3;15,0;1,77;8,85;5,6;2,24;0;27;dégâts du sort
+Assaut;Sacrieur;dégâts;200;3;1-2;8,0;1,39;8,32;4,42;2,21;28;35;7 dégâts et échange de place
+Razielle;arme;dégâts;200;3;1-1;8,0;1,39;8,32;4,42;2,21;13;301;dégâts de l'arme
+Kwaklame;arme;dégâts;200;3;1-1;8,0;1,39;8,32;4,42;2,21;0;301;dégâts de l'arme
+Lyoda Da;arme;dégâts;200;3;1-1;8,0;1,39;8,32;4,42;2,21;0;301;dégâts de l'arme
+Comète;arme;dégâts;200;3;1-1;8,0;1,39;8,32;4,42;2,21;0;301;dégâts de l'arme
+Flèche Glacée;Crâ;dégâts;200;3;1-3;7,0;1,38;8,26;4,36;2,18;2;37;4 dégâts, -1 PA, -1 PM
+Attaque Mortelle;Sram;dégâts;350;6;1-1;22,0;1,91;11,44;7,54;2,15;0;12;dégâts du sort
+Mot Curatif;Éniripsa;effet;100;3;0-0;4,5;1,35;4,05;2,1;2,1;1;8;soin sur soi, une partie se perd
+Aiguille;Xélor;dégâts;200;3;2-6;6,0;1,32;7,92;4,02;2,01;12;31;dégâts du sort
+Lancer de Pièces;Énutrof;dégâts;250;2;1-4;5,0;1,47;8,85;4,95;1,98;8;23;dégâts du sort
+Flèche de Recul;Crâ;dégâts;250;3;2-5;7,5;1,47;8,85;4,95;1,98;3;37;5 dégâts, poussée de 2 (réel : 9,5 avec obstacles)
+Arbre;Sadida;effet;100;2;1-2;8,0;3,6;2,4;1,97;1,97;1;19;obstacle de 40 PV
+Prespic;Osamodas;effet;200;5;1-1;12,3;2,21;5,54;3,91;1,96;1;30;15 PV, 3 dégâts par tour
+Esprit Félin;Écaflip;dégâts;200;3;1-1;7,5;1,3;7,8;3,9;1,95;4;22;13 dégâts, coûte 8 (5,5 relevés en plus)
+Folie Sanguinaire;Sacrieur;dégâts;200;2;1-1;5,0;1,3;7,8;3,9;1,95;1;35;vole 3
+Ronce;Sadida;dégâts;200;4;1-4;11,0;1,62;6,49;3,89;1,94;15;19;dégâts du sort
+Bulle;Féca;dégâts;350;3;5-5;9,0;1,77;10,62;6,72;1,92;6;20;dégâts du sort
+Force de l'Âge;Énutrof;effet;100;2;0-0;5,6;2,52;2,52;1,87;1,87;0;23;+30 % et 2 PM pour ce tour
+Pelle Massacrante;Énutrof;dégâts;300;6;1-3;16,0;1,57;9,44;5,54;1,85;2;23;dégâts du sort
+La Folle;Sadida;effet;200;4;1-1;11,1;2,5;5,0;3,7;1,85;8;19;12 PV, retire des PA
+Tremblement;Sadida;dégâts;150;2;1-36;6,8;2,01;4,01;2,71;1,81;14;19;"8 en zone, touche aussi ton équipe ; demande une invocation"
+Contre;Xélor;effet;100;2;0-2;7,5;3,36;2,24;1,81;1,81;1;31;50 % de renvoi 2 tours
+Évanescence;Roublard;effet;100;2;0-0;7,5;3,36;2,24;1,81;1,81;0;19;60 % de résistance 2 tours, faible aux zones
+Guide de Bravoure;Iop;effet;100;1;0-0;2,7;2,43;2,43;1,78;1,78;2;27;+15 % à 1,5 combattant
+Guigne;Écaflip;effet;150;3;1-7;7,0;1,54;4,62;2,67;1,78;19;22;annule un sort adverse
+Feinte;Roublard;effet;150;0;0-0;8,9;;2,68;2,68;1,78;16;19;+60 % dégâts ou résistance, 0 PA
+Loterie;Écaflip;dégâts;200;5;2-5;11,5;1,36;6,78;3,53;1,77;0;22;dégâts du sort
+Vitalité;Iop;effet;250;1;0-0;30,0;26,98;4,5;4,39;1,76;6;27;+25 PV et 10 % de résistance tout le combat
+Cri de l'Ours;Osamodas;effet;150;3;0-0;8,0;2,4;3,6;2,62;1,75;0;30;critique garanti des invocations
+Tourmente Visuelle;Crâ;effet;100;2;0-0;7,2;3,24;2,16;1,73;1,73;7;37;-1 PO à toute l'équipe adverse, 2 tours
+Punition;Sacrieur;dégâts;300;6;1-1;17,0;1,47;8,84;4,94;1,65;0;35;25 dégâts, coûte 8
+Évasion;Roublard;dégâts;100;2;1-1;4,0;1,04;4,16;1,56;1,56;0;19;4 dégâts et recul
+Armure Avalanche;Féca;effet;100;1;0-0;5,7;5,14;1,71;1,5;1,5;3;20;25 % eau et terre 5 tours
+Flasque Explosive;Pandawa;dégâts;350;4;1-4;13,3;1,96;7,85;5,25;1,5;2;13;touche 1,9 cible en moyenne
+Pelle Fantomatique;Énutrof;dégâts;250;5;1-4;11,5;1,36;6,78;3,53;1,41;7;23;10 dégâts et désenvoûte
+Corbeau;Osamodas;dégâts;100;2;1-3;3,0;0,89;5,31;1,41;1,41;20;30;dégâts du sort
+Vol du Temps;Xélor;dégâts;200;4;1-3;9,2;1,36;5,43;2,83;1,41;9;31;6 dégâts, vole 1 PA
+Pandatak;Pandawa;dégâts;300;5;2-5;12,6;1,49;7,43;4,18;1,39;4;13;touche 1,1 cible en moyenne
+Bouclier Féca;Féca;effet;150;4;0-1;9,8;2,21;2,94;2,07;1,38;12;20;20 % de résistance 5 tours à un allié
+Flèche Chercheuse;Crâ;dégâts;200;3;5-8;5,0;1,1;6,6;2,7;1,35;30;37;dégâts du sort
+Immunité;Féca;effet;150;2;0-1;14,9;6,72;2,24;2,02;1,35;1;20;un allié intouchable 1 tour
+La Sacrifiée;Sadida;effet;300;4;1-1;16,3;3,67;4,89;4,02;1,34;2;19;26 dégâts si elle arrive au contact
+Démence;Sacrieur;effet;200;4;1-1;36,0;4,68;3,12;2,69;1,34;0;35;seulement sous 25 % de PV : compté une fois
+La Bloqueuse;Sadida;effet;250;4;1-1;14,0;3,15;4,2;3,33;1,33;9;19;mur de 40 PV
+Attaque Nuageuse;Féca;dégâts;250;4;1-4;10,0;1,47;5,9;3,3;1,32;4;20;dégâts du sort
+Tofu;Osamodas;effet;200;3;1-1;8,0;2,41;3,62;2,64;1,32;7;30;4 PV, 4 dégâts par tour
+La Corde;arme;dégâts;200;5;2-5;10,0;1,18;5,9;2,65;1,32;2;301;dégâts de l'arme
+Cerberus;arme;dégâts;100;6;1-1;10,0;0,87;5,2;1,3;1,3;1;301;dégâts de l'arme
+Falistos;arme;dégâts;100;6;1-1;10,0;0,87;5,2;1,3;1,3;0;301;dégâts de l'arme
+Kassgoul;arme;dégâts;100;6;1-1;10,0;0,87;5,2;1,3;1,3;1;301;dégâts de l'arme
+Nitruhant;arme;dégâts;100;6;1-1;10,0;0,87;5,2;1,3;1,3;1;301;dégâts de l'arme
+Pelle Melle;arme;dégâts;200;4;1-1;10,0;1,3;5,2;2,6;1,3;0;301;dégâts de l'arme
+Fossoyeuse Infidèle;arme;dégâts;200;4;1-1;10,0;1,3;5,2;2,6;1,3;0;301;dégâts de l'arme
+Lune Rouge;arme;dégâts;200;4;1-1;10,0;1,3;5,2;2,6;1,3;0;301;dégâts de l'arme
+Solote;arme;dégâts;200;4;1-1;10,0;1,3;5,2;2,6;1,3;0;301;dégâts de l'arme
+Pile ou Face;Écaflip;dégâts;200;3;2-5;5,5;1,08;6,49;2,59;1,29;11;22;7,5 dégâts mais soigne la cible de 2,5
+Puissance Sylvestre;Sadida;effet;100;2;0-0;9,5;4,28;1,43;1,21;1,21;3;19;soin 10 et immunité, mais tour passé
+Armure Orageuse;Féca;effet;100;1;0-0;4,7;4,2;1,4;1,18;1,18;4;20;25 % feu et air 5 tours
+Mot Soignant;Éniripsa;effet;200;3;1-2;6,0;1,04;6,24;2,34;1,17;1;8;soin 7
+Accélération;Énutrof;effet;100;2;0-3;4,0;1,8;1,8;1,15;1,15;19;23;+1 PM 3 tours
+Brume;Sram;effet;100;2;0-2;9,0;4,05;1,35;1,13;1,13;6;12;cache une zone 3 tours
+Ralentissement;Xélor;effet;200;1;1-6;2,1;1,39;4,16;2,21;1,1;27;31;-1 PA pour 1 PA
+Mot de Jouvence;Éniripsa;effet;150;3;0-3;4,0;1,2;3,6;1,65;1,1;0;8;désenvoûte
+Tout ou Rien;Écaflip;effet;100;2;0-0;5,0;2,25;1,5;1,07;1,07;0;22;touche tout le monde
+Arc Hidsad;arme;dégâts;200;5;2-5;9,0;1,06;5,31;2,06;1,03;1;301;dégâts de l'arme
+Invisibilité;Sram;effet;250;2;0-0;18,3;8,22;2,74;2,52;1,01;1;12;invisible 3 tours
+Flèche Absorbante;Crâ;effet;150;4;1-6;6,0;0,99;3,96;1,36;0,91;3;37;vole 25 % de dégâts
+Tanière des Roches;Énutrof;effet;200;2;0-0;13,3;5,98;1,99;1,78;0,89;0;23;invisible 2 tours
+Diversion;Sram;effet;100;2;0-7;2,4;1,08;2,16;0,86;0,86;4;12;dos offert : +20 à 40 %
+Fascination;Écaflip;effet;150;6;0-0;7,2;1,08;3,24;1,29;0,86;2;22;fait passer 1,6 tour adverse contre le sien
+Piqûre Motivante;Osamodas;effet;200;3;1-2;7,0;1,21;3,64;1,69;0,84;7;30;+6 PA à l'invocation
+Arc Ange;arme;dégâts;250;5;2-5;9,0;1,06;5,31;2,06;0,82;2;301;dégâts de l'arme
+Œil de Lynx;Crâ;effet;100;1;0-1;1,6;1,44;1,44;0,79;0,79;0;37;+1 PO en zone
+Mot Stimulant;Éniripsa;effet;150;3;0-2;10,0;3,0;1,5;1,18;0,78;7;8;+1 PA à un allié tout le combat
+Transfert de Vie;Sacrieur;effet;150;6;0-0;6,9;1,03;3,1;1,15;0,77;6;35;soin 22 à 1,7 allié, coûte 22
+Mot de Torture;Éniripsa;effet;250;4;0-0;15,0;3,38;2,25;1,82;0,73;0;8;+10 PV à 5 alliés, coûte 35
+Arc Scie Clone;arme;dégâts;200;5;2-5;8,0;0,94;4,72;1,47;0,73;0;301;dégâts de l'arme
+Bombe incendiaire;Roublard;effet;150;4;1-1;9,0;1,17;2,34;1,04;0,69;1;19;15 en zone quand la bombe meurt
+Bombe à eau;Roublard;effet;100;3;1-1;6,4;1,11;1,66;0,69;0,69;1;19;4 dégâts, -2 PA, -1 PM en zone
+Picole;Pandawa;effet;100;2;0-0;6,0;2,7;0,9;0,68;0,68;3;13;+20 % feu, permet Souffle Alcoolisé
+Mauvais oeil;Roublard;effet;100;1;1-7;2,0;1,32;1,32;0,67;0,67;4;19;maudit une case
+Amplification;Iop;effet;100;2;0-1;1,8;0,81;3,24;0,64;0,64;3;27;+15 % à un allié
+Invisibilité d'Autrui;Sram;effet;150;2;1-1;13,3;3,45;1,15;0,93;0,62;0;12;allié invisible 2 tours
+Trèfle;Écaflip;effet;150;4;0-2;9,0;2,02;1,35;0,92;0,61;2;22;+15 % critique à deux
+Cadran de Xélor;Xélor;effet;150;4;1-1;10,0;1,3;1,73;0,87;0,58;2;31;obstacle qui renvoie les sorts
+Maladresse;Énutrof;effet;150;1;1-5;1,6;0,91;2,74;0,79;0,53;6;23;-1 PM
+Stabilisation;Pandawa;effet;100;1;0-1;2,5;2,25;0,75;0,53;0,53;0;13;stabilise
+Stabilisation de groupe;Pandawa;effet;100;2;0-0;5,0;2,25;0,75;0,53;0,53;3;13;stabilise l'équipe
+Peur;Sram;effet;150;1;1-1;2,0;1,04;2,08;0,78;0,52;4;12;pousse de 1 (réel : 2,7 dégâts de choc)
+Tir Tranquilisant;Crâ;dégâts;150;4;2-6;7,5;1,24;1,65;0,78;0,52;4;37;4 dégâts et immobilise
+Momification;Xélor;effet;150;4;0-0;8,0;1,8;1,2;0,77;0,51;4;31;insensible aux retraits
+Fuite du temps;Xélor;effet;100;4;1-5;9,0;1,33;0,88;0,45;0,45;15;31;téléportation, rend 2 PA
+Roulette;Écaflip;effet;100;1;0-0;2,0;1,8;0,6;0,38;0,38;1;22;touche tout le monde, 2 par PA
+Arsenal;Roublard;effet;100;2;0-0;4,0;1,8;0,6;0,38;0,38;1;19;une bombe de plus
+Carapace;Osamodas;effet;150;2;1-4;5,0;1,47;0,98;0,55;0,37;0;30;protège l'invocation
+Bond;Iop;effet;150;2;1-2;3,5;0,91;1,82;0,52;0,35;25;27;mobilité
+Trêve;Féca;effet;100;3;0-0;4,0;1,2;0,6;0,27;0,27;6;20;tempo
+Chamrak;Pandawa;effet;200;2;1-4;3,0;0,89;1,77;0,47;0,24;6;13;lance un allié
+Bénédiction Animale;Osamodas;effet;250;3;0-0;6,0;1,8;0,9;0,57;0,23;2;30;une invocation de plus
+Savoir Poupesque;Sadida;effet;200;4;0-0;6,0;1,35;0,9;0,47;0,23;3;19;une invocation de plus
+Karzam;Pandawa;effet;150;4;1-4;4,8;0,71;2,83;0,23;0,15;0;13;demande de porter un adversaire
+Perception;Écaflip;effet;100;1;1-4;1,3;0,77;0,77;0,12;0,12;0;22;PO, révèle
+Téléportation;Féca;effet;150;4;1-5;6,0;0,89;0,59;0,16;0,1;11;20;mobilité
+Sacrifice;Sacrieur;effet;150;3;1-3;4,0;0,79;0,79;0,14;0,09;0;35;protège un allié, sans gain de PV total
+Transposition;Sacrieur;effet;200;3;1-4;3,5;0,69;2,06;0,11;0,06;28;35;échange de place
+Maladresse de Masse;Énutrof;effet;150;2;0-0;2,0;0,9;0,3;0,08;0,06;3;23;touche aussi ton équipe
+Célestine;arme;effet;100;4;1-3;4,5;0,66;2,65;0,05;0,05;33;301;dégâts de l'arme
+Piège Mortel;Sram;effet;400;7;1-1;16,0;1,19;0,0;0,0;0,0;1;12;80 dégâts si on marche dessus, estimé 1 fois sur 5
+Colère de Iop;Iop;dégâts;300;8;0-0;33,0;3,71;0,0;0,0;0,0;0;27;touche 1,5 cible en moyenne
+Dévouement;Xélor;effet;150;4;1-3;4,1;0,6;2,42;-0,18;-0,12;3;31;+2 PA à un allié
+Œil de Taupe;Crâ;effet;100;1;1-7;0,8;0,53;1,06;-0,24;-0,24;0;37;-1 PO
+Sacrifice Poupesque;Sadida;effet;150;3;1-1;3,0;0,52;1,56;-0,39;-0,26;0;19;seulement sur les invocations
+Karcham;Pandawa;effet;200;4;1-1;4,0;0,52;2,08;-0,52;-0,26;7;13;porte
+Attirance;Sacrieur;effet;100;4;1-7;3,5;0,58;2,31;-0,29;-0,29;20;35;attire de 3
+Bond du Félin;Écaflip;effet;100;2;1-1;1,8;0,47;0,94;-0,36;-0,36;5;22;mobilité
+Corruption;Énutrof;effet;150;5;1-5;3,0;0,35;1,77;-1,48;-0,99;2;23;immobilise mais soigne de 30
+Fouet;Osamodas;effet;50;3;1-3;2,0;0,39;1,18;-0,77;-1,54;0;30;seulement contre les invocations
+Mutilation;Iop;effet;150;1;0-0;-2,0;-1,8;-1,8;-2,45;-1,63;0;27;+25 % pour 5 PV perdus
+Altruisme;Éniripsa;effet;100;4;0-0;1,0;0,23;0,9;-1,7;-1,7;1;8;soigne aussi les adversaires
+Meneuse;arme;effet;100;4;1-3;1,5;0,22;0,89;-1,71;-1,71;0;301;dégâts de l'arme
+Pataflone;arme;effet;100;4;3-4;1,0;0,15;0,59;-2,01;-2,01;0;301;dégâts de l'arme
+Mot de Sacrifice;Éniripsa;effet;100;3;1-2;1,5;0,26;1,56;-2,34;-2,34;4;8;soin 10, le lanceur perd 9

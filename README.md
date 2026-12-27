@@ -26,7 +26,7 @@ Sans image, le site garde son icône. N'ajoute que des images que tu as le droit
 
 `images/sprites` contient les personnages en pied, nommés `classe-sexe-tenue-orientation.png` (ex. `iop-m-tenue1-1.png`). `images/grands` contient les vues de face agrandies quatre fois, affichées par le builder.
 
-`donnees/` contient toutes les valeurs du mode Élite (objets, sorts, classes, invocations) en JSON et CSV.
+`donnees/` contient toutes les valeurs du mode Élite (objets, sorts, classes, invocations) en JSON et CSV. [`donnees/CLASSEMENT.md`](donnees/CLASSEMENT.md) classe les objets et les sorts par valeur / prix et propose des équipes.
 
 ## Mentions
 
