@@ -82,3 +82,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-grad
 .sac.stuff{padding-top:7px;border-top:1px solid var(--trait)}
 .place.libre{align-content:start;padding-top:230px}
 @media(max-width:640px){.scene{gap:18px 4px}.place.libre{padding-top:126px}.sac .ico{width:24px;height:24px}}
+
+/* classement */
+.medaille{display:flex;align-items:center;gap:10px}.medaille b{min-width:26px;text-align:right;color:var(--doux);font-variant-numeric:tabular-nums}.onglets{flex-wrap:wrap}
+@media(max-width:520px){.medaille{flex-direction:column;gap:3px}.medaille b{min-width:0}.rang .k{min-width:66px}}

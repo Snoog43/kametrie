@@ -5,6 +5,7 @@ Builder d'équipes en français pour Arena Returns, mode Élite. Site statique, 
 - **Builder** : 6 combattants, 6 000 K, deux par classe au maximum, stats en direct, conseils d'achat.
 - **Objets** : tri par PA, PM, PO, PV, résistance, dégâts, critique, renvoi, esquive, blocage, initiative, soin, prix ou rentabilité.
 - **Sorts** : tri par dégâts par PA, dégâts par kama, soin, retrait de PA ou PM, portée.
+- **Classement** : objets et sorts par valeur / prix, et trois équipes à tester. Données dans `js/classement.js`, générées depuis `donnees/classement.json`.
 - **Partage** : l'équipe entière tient dans le lien.
 - **Export** : chaque équipe s'exporte en `.atd`, en lien ou en texte. Le builder importe aussi les fichiers `.atd` du dossier `saves/Teams`.
 
