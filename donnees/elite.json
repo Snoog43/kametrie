@@ -13736,6 +13736,54 @@
    "sorts": []
   },
   {
+   "id": 7,
+   "nom": "Cadran",
+   "pv": 20,
+   "pa": 4,
+   "pm": 0,
+   "sorts": [
+    {
+     "id": 203,
+     "nom": "Mirwar",
+     "prix": 1,
+     "pa": 2,
+     "po": [
+      0,
+      0
+     ],
+     "relance": 63,
+     "en_ligne": false,
+     "degats_moyens": 0,
+     "degats_critique": 0,
+     "degats_au_lanceur": 0,
+     "effets": [
+      {
+       "effet": 296,
+       "action": 88,
+       "texte": "Renvoie 100 % des dégâts de sort au lanceur",
+       "valeurs": [
+        100.0
+       ],
+       "moyenne": 100.0,
+       "critique": false,
+       "cibles": [
+        "lanceur"
+       ],
+       "declencheurs": [
+        14
+       ],
+       "duree": "combat"
+      }
+     ],
+     "verification": {
+      "vu_en_combat": true,
+      "utilisations": 2,
+      "critiques": 0
+     }
+    }
+   ]
+  },
+  {
    "id": 8,
    "nom": "Sacrifiée",
    "pv": 10,

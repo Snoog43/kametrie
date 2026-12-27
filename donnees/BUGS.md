@@ -24,6 +24,29 @@ Le serveur n'est pas lisible : un bug qui n'existe que là-bas ne peut apparaît
 
 Pendant ce délai, un deuxième combattant de la même classe ne peut pas lancer le sort. Le jeu l'annonce seulement pour Flèche Enflammée, Flèche Absorbante, Double, Craqueleur, Trêve, Cadran de Xélor et Invisibilité d'Autrui.
 
+## Cadran de Xélor
+
+20 PV, 4 PA, 0 PM. Il se protège tout seul dès son arrivée et renvoie au lanceur 100 % des dégâts de sort. Deux Cadrans invoqués ont été suivis dans les journaux, avec 6 renvois.
+
+| Constat | Certitude |
+|---|---|
+| **Tous les sorts ne sont pas renvoyés.** Le renvoi ne réagit qu'aux dégâts marqués « perte de vie par sort ». Couper, Tout ou Rien, Poison, Roulette, Karzam et une partie de Cigüe n'ont pas cette marque : ils devraient blesser le Cadran, alors que le jeu annonce qu'il renvoie les dommages des sorts. Même chose pour Rebond du Féca. | Code, à tester |
+| **Seuls les dégâts sont renvoyés.** Les retraits de PA et les malus restent sur le Cadran (« Cadran perd 1 PA »). | Vu en combat |
+| **Tes résistances ne comptent pas.** Les dégâts sont calculés contre le Cadran, puis te reviennent en neutre. S'il est frappé de dos, le bonus de dos te revient aussi. | Code ; renvois en neutre vus en combat |
+| **Les sorts de zone reviennent aussi**, même quand le Cadran n'était pas visé : Tremblement 10 dégâts et La Patte d'Ecaflip 9 et 11 sur leur propre lanceur. | Vu en combat |
+| **Il nourrit la Flèche Absorbante de son équipe** : voir plus bas. | Vu en combat |
+
+Pas vérifié : la ligne de vue du Xélor à travers son Cadran, et la fragilité contre les armes (aucune arme ne l'a touché dans les journaux).
+
+## Flèche Absorbante : le bonus se cumule par cible
+
+Elle vole 25 % de dégâts à chaque personnage de la zone, alliés et invocations compris. Le bonus du Crâ est la somme de tous ces vols, sans plafond vu.
+
+- 4 personnages touchés : +100 %. Flèche Magique fait 14 au lieu de 7, et 22 au lieu de 11 en critique.
+- 5 personnages touchés, dont un Cadran : +125 %. Flèche Enflammée fait 36 au lieu de 16, et 50 au lieu de 22 en critique.
+
+Ces quatre valeurs vues en combat tombent juste ; sur d'autres cibles les dégâts étaient un peu plus bas (33 au lieu de 36), sans doute à cause de leurs résistances. En échange, les alliés touchés perdent 25 % de dégâts pendant 1 tour.
+
 ## Vieux textes, sans effet en jeu
 
 Ces textes sont dans les fichiers mais le client ne les affiche pas : il écrit la description à partir des vraies données.
@@ -70,4 +93,5 @@ Ces textes sont dans les fichiers mais le client ne les affiche pas : il écrit 
 
 1. Mot d'Effacement : compter les tours d'invisibilité.
 2. Flèche Glacée dans le dos, sans objet : 4 dégâts si le bonus manque vraiment, 5 ou 6 sinon.
-3. Deux Pandawas avec Coup de bambou le même tour : le second doit être refusé.
+3. Couper, puis Poison, sur un Cadran : le Cadran doit perdre des PV si le renvoi ne marche pas.
+4. Deux Pandawas avec Coup de bambou le même tour : le second doit être refusé.

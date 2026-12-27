@@ -2,7 +2,7 @@
 
 Extraites du client Arena Returns 2.84 (décembre 2026).
 
-- `elite.json` : règles, 13 classes, 75 objets, 130 sorts, 11 invocations, avec tous les effets.
+- `elite.json` : règles, 13 classes, 75 objets, 130 sorts, 12 invocations, avec tous les effets.
 - `objets.csv`, `sorts.csv` : les mêmes valeurs à plat, pour un tableur (séparateur `;`).
 - [`CLASSEMENT.md`](CLASSEMENT.md) : objets et sorts classés par valeur / prix, équipes proposées. Tables dans `classement_objets.csv`, `classement_sorts.csv` et `classement.json`.
 - [`BUGS.md`](BUGS.md) : bugs probables, vieux textes et anomalies de prix.
