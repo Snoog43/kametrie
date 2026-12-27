@@ -1,4 +1,4 @@
-# Kamétrie
+# Buildarena
 
 Builder d'équipes en français pour Arena Returns, mode Élite. Site statique, sans compte ni serveur.
 

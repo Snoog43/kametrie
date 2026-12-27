@@ -1,4 +1,4 @@
-// Chiffres relevés dans le client Arena Returns 2.84. Descriptions rédigées pour Kamétrie.
+// Chiffres relevés dans le client Arena Returns 2.84. Descriptions rédigées pour Buildarena.
 window.DONNEES={"classes":{"Cra":{"n":"Crâ","pv":65,"ini":75,"bl":0},"Eca":{"n":"Écaflip","pv":70,"ini":70,"bl":0},"Eni":{"n":"Éniripsa","pv":60,"ini":0,"bl":0},"Enu":{"n":"Énutrof","pv":65,"ini":60,"bl":0},"Feca":{"n":"Féca","pv":70,"ini":20,"bl":60},"Iop":{"n":"Iop","pv":75,"ini":10,"bl":40},"Osa":{"n":"Osamodas","pv":65,"ini":40,"bl":0},"Panda":{"n":"Pandawa","pv":75,"ini":100,"bl":40},"Roub":{"n":"Roublard","pv":65,"ini":15,"bl":0},"Sacri":{"n":"Sacrieur","pv":80,"ini":90,"bl":20},"Sadi":{"n":"Sadida","pv":65,"ini":30,"bl":0},"Sram":{"n":"Sram","pv":70,"ini":50,"bl":20},"Xel":{"n":"Xélor","pv":60,"ini":80,"bl":0}},"objets":[{"id":128,"n":"Moskitogalurette","s":4,"k":300,"b":{"po":1,"pv":10},"juste":269,"v":0.9},
 {"id":129,"n":"Sac du petit Moskito","s":3,"k":300,"b":{"po":1,"pv":10},"juste":269,"v":0.9},
 {"id":1,"n":"Razielle","s":1,"k":200,"b":{},"pa":3,"po":[1,1],"a":"8 dégâts eau (crit 10)","d":8.0},
