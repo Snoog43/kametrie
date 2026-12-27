@@ -6,39 +6,39 @@ Tables complètes : `classement_objets.csv`, `classement_sorts.csv`, `classement
 
 ## Objets
 
-**Valeur** = % de force gagnée (résister plus longtemps + frapper plus fort) pour 100 K, sur un combattant type de 68 PV et 6 PA. Un bonus de dégâts sur un élément suppose que le combattant ne frappe que dans cet élément. **Solidité** = % des 400 essais où l'objet reste dans les 10 premiers quand chaque hypothèse varie de moitié.
+**Valeur** = % de force gagnée (résister plus longtemps + frapper plus fort) pour 100 K. Chaque objet est essayé sur les meilleurs kits de sorts de chaque classe, seul puis avec d'autres objets ; on garde les 3 kits où il sert le mieux, et la note est la moyenne des 13 classes (détail par classe dans `classement.json`). Les résistances sont pondérées par la part réelle de chaque élément dans les dégâts relevés : air 30 %, feu 24 %, terre 21 %, eau 17 %, neutre 8 %. **Solidité** = % des 400 essais où l'objet reste dans les 10 premiers quand chaque hypothèse varie de moitié.
 
 |#|Objet|Type|Prix|Valeur|Solidité|Porté par|
 |---|---|---|---|---|---|---|
-|1|Champo|coiffe|100|19,2|94 %|15|
-|2|Clint|coiffe|100|19,2|95 %|30|
-|3|Kwoko|familier|250|16,9|95 %|19|
-|4|Dragocoiffe|coiffe|150|16,2|92 %|26|
-|5|Dofus Émeraude|dofus|300|15,4|75 %|15|
-|6|Craquelocape|cape|200|13,6|65 %|8|
-|7|Coiffe du Ploukosse|coiffe|150|12,2|25 %|2|
-|8|Dantgoule|coiffe|150|12,2|27 %|10|
-|9|Caracoiffe|coiffe|150|12,2|31 %|5|
-|10|Corbacoiffe|coiffe|150|12,2|31 %|20|
-|11|Coiffe du Prespic|coiffe|150|12,2|62 %|6|
-|12|Cape du Prespic|cape|250|12,0|68 %|6|
-|13|Dofus Pourpre|dofus|250|10,5|11 %|5|
-|14|Dofus des Glaces|dofus|250|10,5|14 %|3|
-|15|Bwak de Terre|familier|50|10,3|22 %|0|
-|16|Bwak de Feu|familier|50|10,3|26 %|10|
-|17|Bwak d'Air|familier|50|10,3|37 %|2|
-|18|Bwak d'Eau|familier|50|10,3|38 %|2|
-|19|Cape Tainflam|cape|50|9,8|1 %|0|
-|20|Cape du Coq Hû|cape|50|9,8|1 %|2|
+|1|Clint|coiffe|100|21,4|94 %|30|
+|2|Champo|coiffe|100|18,1|87 %|15|
+|3|Kwoko|familier|250|15,5|94 %|19|
+|4|Dragocoiffe|coiffe|150|14,4|90 %|26|
+|5|Dofus Émeraude|dofus|300|14,3|79 %|15|
+|6|Bwak d'Air|familier|50|13,5|59 %|2|
+|7|Craquelocape|cape|200|10,9|68 %|8|
+|8|Bwak de Feu|familier|50|10,7|32 %|10|
+|9|Cape du Prespic|cape|250|9,8|72 %|6|
+|10|Coiffe du Prespic|coiffe|150|9,8|66 %|6|
+|11|Bwak de Terre|familier|50|9,2|11 %|0|
+|12|Fotome|familier|50|7,8|9 %|12|
+|13|Atouin|familier|50|7,8|12 %|4|
+|14|Bwak d'Eau|familier|50|7,6|2 %|2|
+|15|Le Casqueleur|coiffe|200|6,8|11 %|0|
+|16|Corbaka|familier|50|5,9|0 %|9|
+|17|Abra|familier|50|5,9|0 %|5|
+|18|Champcoiffe|coiffe|150|5,8|3 %|0|
+|19|Cape du Wa Wabbit|cape|300|5,5|14 %|18|
+|20|Cheveuleuse|coiffe|300|5,5|20 %|16|
 
 Meilleurs par emplacement (prix, valeur) :
 
 |Emplacement|Objets|
 |---|---|
-|Coiffe|Champo (100 K, 19,2), Clint (100 K, 19,2), Dragocoiffe (150 K, 16,2), Coiffe du Ploukosse (150 K, 12,2)|
-|Familier|Kwoko (250 K, 16,9), Bwak de Terre (50 K, 10,3), Bwak de Feu (50 K, 10,3), Bwak d'Air (50 K, 10,3)|
-|Dofus|Dofus Émeraude (300 K, 15,4), Dofus Pourpre (250 K, 10,5), Dofus des Glaces (250 K, 10,5), Dofus Turquoise (250 K, 5,1)|
-|Cape|Craquelocape (200 K, 13,6), Cape du Prespic (250 K, 12,0), Cape Tainflam (50 K, 9,8), Cape du Coq Hû (50 K, 9,8)|
+|Coiffe|Clint (100 K, 21,4), Champo (100 K, 18,1), Dragocoiffe (150 K, 14,4), Coiffe du Prespic (150 K, 9,8)|
+|Familier|Kwoko (250 K, 15,5), Bwak d'Air (50 K, 13,5), Bwak de Feu (50 K, 10,7), Bwak de Terre (50 K, 9,2)|
+|Dofus|Dofus Émeraude (300 K, 14,3), Dofus des Glaces (250 K, 5,1), Dofus Pourpre (250 K, 4,6), Dofus Turquoise (250 K, 3,7)|
+|Cape|Craquelocape (200 K, 10,9), Cape du Prespic (250 K, 9,8), Cape du Wa Wabbit (300 K, 5,5), Dofusteuse (300 K, 5,2)|
 
 Les bonus de PA, PM et PO sont les plus difficiles à chiffrer. Les joueurs portent surtout la Cape Bouffante (41 fois), que ce calcul place loin : elle peut valoir plus que sa note si le PA gagné permet un lancer de plus.
 
@@ -46,7 +46,7 @@ La page Objets du site utilise une autre mesure : le prix payé comparé au prix
 
 ## Sorts et armes de dégâts
 
-**Impact par tour** = dégâts en 6 PA, plus les effets annexes convertis en PV, corrigés du nombre moyen de cibles touchées (zones) et de la part des tours où la cible est à portée : 52 % au contact, jusqu'à 67 % à 8 cases, moins si le sort se lance en ligne, a une portée minimale ou vise une distance exacte (ces trois gênes sont estimées). **Valeur** = gain par tour sur les mains nues, pour 100 K.
+**Impact par tour** = dégâts en 6 PA, plus les effets annexes convertis en PV, corrigés du nombre moyen de cibles touchées (zones) et de la part des tours où la cible est à portée : 52 % au contact, jusqu'à 67 % à 8 cases, moins si le sort se lance en ligne, a une portée minimale ou vise une distance exacte (ces trois gênes sont estimées). **Valeur** = gain par tour sur les mains nues, pour 100 K. La colonne `en_kit` du CSV mesure ce que le sort ajoute quand il partage les PA avec un autre sort, et `duo` donne son meilleur partenaire.
 
 |#|Sort|Classe|Prix|PA|Impact/tour|Valeur|Joué par|
 |---|---|---|---|---|---|---|---|
@@ -100,41 +100,48 @@ Les effets (soins, retraits, invocations, protections, déplacements) sont conve
 
 ## Équipes
 
-Recherche du meilleur score sous les règles Élite (6000 K, deux par classe, relances communes, une invocation à la fois), avec des sorts joués par au moins cinq combattants.
+Recherche du meilleur score sous les règles Élite (6000 K, deux par classe, relances communes, une invocation à la fois), classées par chance de gagner estimée, avec des sorts joués par au moins cinq combattants.
 
-### Cinq combattants
+### La meute et les lames : 66 % (entre 28 et 94 %)
 
-[Ouvrir dans le builder](https://snoog43.github.io/kametrie/#e=Cinq%20combattants;Sacri:26::;Osa:110:163.113:;Iop:4:118:;Osa:143:163.113.118:;Iop:4.164:163.105.113:)
+Deux Osamodas remplissent le terrain d'invocations pendant que deux Iops tapent au contact. Le Crâ finit les blessés de loin.
 
-|Classe|Prix|Sorts|Objets|
-|---|---|---|---|
-|Sacrieur|800|Assaut|aucun|
-|Osamodas|1200|Bouftou|Kwoko, Champo|
-|Iop|1100|Pression|Dofus Émeraude|
-|Osamodas|1550|Craqueleur|Kwoko, Champo, Dofus Émeraude|
-|Iop|1350|Pression, Couper|Kwoko, Abracapa, Champo|
-
-### Quatre blindés
-
-[Ouvrir dans le builder](https://snoog43.github.io/kametrie/#e=Quatre%20blind%C3%A9s;Osa:61.143:163.130.113.118:;Iop:4:163.105.113:;Iop:4.7:163.105.113.118:;Osa:110:163.113:)
+[Ouvrir dans le builder](https://snoog43.github.io/kametrie/#e=La%20meute%20et%20les%20lames;Osa:61.143:163.114.118:;Iop:4.164:163.105.114:;Osa:110:163.114:;Iop:4:93.114:;Cra:16:114:)
 
 |Classe|Prix|Sorts|Objets|
 |---|---|---|---|
-|Osamodas|1850|Corbeau, Craqueleur|Kwoko, Craquelocape, Champo, Dofus Émeraude|
-|Iop|1200|Pression|Kwoko, Abracapa, Champo|
-|Iop|1750|Pression, Vitalité|Kwoko, Abracapa, Champo, Dofus Émeraude|
-|Osamodas|1200|Bouftou|Kwoko, Champo|
+|Osamodas|1650|Corbeau, Craqueleur|Kwoko, Clint, Dofus Émeraude|
+|Iop|1350|Pression, Couper|Kwoko, Abracapa, Clint|
+|Iop|950|Pression|Bwak d'Air, Clint|
+|Osamodas|1200|Bouftou|Kwoko, Clint|
+|Crâ|850|Flèche Magique|Clint|
 
-### Cinq classes différentes
+### La vague à six : 66 % (entre 28 et 93 %)
 
-[Ouvrir dans le builder](https://snoog43.github.io/kametrie/#e=Cinq%20classes%20diff%C3%A9rentes;Roub:443.452:163.113:;Sacri:26::;Sram:69:113:;Osa:61.143:163.130.113.118:;Iop:4:163.113:)
+Six combattants bon marché autour d'un gros Osamodas : plus de tours de jeu que l'adversaire et plus de cibles à abattre.
+
+[Ouvrir dans le builder](https://snoog43.github.io/kametrie/#e=La%20vague%20%C3%A0%20six;Osa:143:163.114.118:;Iop:4:93.114:;Iop:4:114:;Roub:443:114:;Cra:16:114:;Cra:16:114:)
 
 |Classe|Prix|Sorts|Objets|
 |---|---|---|---|
-|Roublard|1300|Pulsar, Feinte|Kwoko, Champo|
-|Sacrieur|800|Assaut|aucun|
-|Sram|900|Double|Champo|
-|Osamodas|1850|Corbeau, Craqueleur|Kwoko, Craquelocape, Champo, Dofus Émeraude|
-|Iop|1150|Pression|Kwoko, Champo|
+|Iop|900|Pression|Clint|
+|Crâ|850|Flèche Magique|Clint|
+|Roublard|900|Pulsar|Clint|
+|Crâ|850|Flèche Magique|Clint|
+|Osamodas|1550|Craqueleur|Kwoko, Clint, Dofus Émeraude|
+|Iop|950|Pression|Bwak d'Air, Clint|
 
-**À prendre comme des pistes.** Sur les combats réels, ce score désigne le camp qui finit avec la plus grande part de survivants dans 16 cas sur 28 seulement, à peine mieux que le hasard. Il ignore le placement, l'initiative, les synergies et le niveau des joueurs. Ces équipes n'ont pas été testées en jeu.
+### Les quatre piliers : 65 % (entre 29 et 93 %)
+
+Quatre classes différentes, très solides. Deux encaissent, le Roublard et le Crâ frappent à distance.
+
+[Ouvrir dans le builder](https://snoog43.github.io/kametrie/#e=Les%20quatre%20piliers;Iop:4.7.164:163.114.118:;Osa:61.143:163.130.114.118:;Roub:443.452:163.114:;Cra:16:163:)
+
+|Classe|Prix|Sorts|Objets|
+|---|---|---|---|
+|Iop|1850|Pression, Vitalité, Couper|Kwoko, Clint, Dofus Émeraude|
+|Roublard|1300|Pulsar, Feinte|Kwoko, Clint|
+|Osamodas|1850|Corbeau, Craqueleur|Kwoko, Craquelocape, Clint, Dofus Émeraude|
+|Crâ|1000|Flèche Magique|Kwoko|
+
+**À prendre comme des pistes.** Sur les combats réels, ce score désigne le camp qui finit avec la plus grande part de survivants dans 16 cas sur 28 seulement, à peine mieux que le hasard. La chance de gagner est ajustée sur ces mêmes combats ; ils sont trop peu nombreux pour la préciser, et l'écart entre ces équipes n'est pas significatif. Il ignore le placement, l'initiative, les synergies et le niveau des joueurs. Ces équipes n'ont pas été testées en jeu.

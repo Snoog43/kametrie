@@ -3,147 +3,228 @@
  "combattants": 301,
  "objets": [
   {
-   "id": 113,
-   "nom": "Champo",
-   "emplacement": "coiffe",
-   "prix": 100,
-   "defense": 19.2,
-   "attaque": 0.0,
-   "gain": 19.2,
-   "valeur": 19.2,
-   "valeur_multi": 19.2,
-   "porte_par": 15,
-   "solidite": 94
-  },
-  {
    "id": 114,
    "nom": "Clint",
    "emplacement": "coiffe",
    "prix": 100,
-   "defense": 19.2,
+   "defense": 21.4,
    "attaque": 0.0,
-   "gain": 19.2,
-   "valeur": 19.2,
-   "valeur_multi": 19.2,
+   "gain": 21.4,
+   "valeur": 21.4,
+   "valeur_multi": 19.0,
    "porte_par": 30,
-   "solidite": 95
+   "solidite": 94,
+   "par_classe": {
+    "Cra": 21.4,
+    "Eca": 21.4,
+    "Eni": 21.4,
+    "Enu": 21.4,
+    "Feca": 21.4,
+    "Iop": 21.4,
+    "Osa": 21.4,
+    "Panda": 21.4,
+    "Roub": 21.4,
+    "Sacri": 21.4,
+    "Sadi": 21.4,
+    "Sram": 21.4,
+    "Xel": 21.4
+   }
+  },
+  {
+   "id": 113,
+   "nom": "Champo",
+   "emplacement": "coiffe",
+   "prix": 100,
+   "defense": 18.1,
+   "attaque": 0.0,
+   "gain": 18.1,
+   "valeur": 18.1,
+   "valeur_multi": 16.1,
+   "porte_par": 15,
+   "solidite": 87,
+   "par_classe": {
+    "Cra": 18.1,
+    "Eca": 18.1,
+    "Eni": 18.1,
+    "Enu": 18.1,
+    "Feca": 18.1,
+    "Iop": 18.1,
+    "Osa": 18.1,
+    "Panda": 18.1,
+    "Roub": 18.1,
+    "Sacri": 18.1,
+    "Sadi": 18.1,
+    "Sram": 18.1,
+    "Xel": 18.1
+   }
   },
   {
    "id": 163,
    "nom": "Kwoko",
    "emplacement": "familier",
    "prix": 250,
-   "defense": 42.2,
+   "defense": 38.8,
    "attaque": 0.0,
-   "gain": 42.2,
-   "valeur": 16.9,
-   "valeur_multi": 16.9,
+   "gain": 38.8,
+   "valeur": 15.5,
+   "valeur_multi": 16.1,
    "porte_par": 19,
-   "solidite": 95
+   "solidite": 94,
+   "par_classe": {
+    "Cra": 15.7,
+    "Eca": 15.4,
+    "Eni": 16.2,
+    "Enu": 15.7,
+    "Feca": 15.4,
+    "Iop": 15.0,
+    "Osa": 15.7,
+    "Panda": 15.0,
+    "Roub": 15.7,
+    "Sacri": 14.7,
+    "Sadi": 15.7,
+    "Sram": 15.4,
+    "Xel": 16.2
+   }
   },
   {
    "id": 112,
    "nom": "Dragocoiffe",
    "emplacement": "coiffe",
    "prix": 150,
-   "defense": 24.3,
+   "defense": 21.6,
    "attaque": 0.0,
-   "gain": 24.3,
-   "valeur": 16.2,
-   "valeur_multi": 16.2,
+   "gain": 21.6,
+   "valeur": 14.4,
+   "valeur_multi": 15.6,
    "porte_par": 26,
-   "solidite": 92
+   "solidite": 90,
+   "par_classe": {
+    "Cra": 14.6,
+    "Eca": 14.2,
+    "Eni": 15.1,
+    "Enu": 14.6,
+    "Feca": 14.2,
+    "Iop": 13.8,
+    "Osa": 14.6,
+    "Panda": 13.8,
+    "Roub": 14.6,
+    "Sacri": 13.5,
+    "Sadi": 14.6,
+    "Sram": 14.2,
+    "Xel": 15.1
+   }
   },
   {
    "id": 118,
    "nom": "Dofus Émeraude",
    "emplacement": "dofus",
    "prix": 300,
-   "defense": 46.3,
+   "defense": 42.9,
    "attaque": 0.0,
-   "gain": 46.3,
-   "valeur": 15.4,
+   "gain": 42.9,
+   "valeur": 14.3,
    "valeur_multi": 15.4,
    "porte_par": 15,
-   "solidite": 75
+   "solidite": 79,
+   "par_classe": {
+    "Cra": 14.8,
+    "Eca": 14.0,
+    "Eni": 15.6,
+    "Enu": 14.8,
+    "Feca": 14.0,
+    "Iop": 13.3,
+    "Osa": 14.8,
+    "Panda": 13.3,
+    "Roub": 14.8,
+    "Sacri": 12.6,
+    "Sadi": 14.8,
+    "Sram": 14.0,
+    "Xel": 15.6
+   }
+  },
+  {
+   "id": 93,
+   "nom": "Bwak d'Air",
+   "emplacement": "familier",
+   "prix": 50,
+   "defense": 6.8,
+   "attaque": 0.0,
+   "gain": 6.8,
+   "valeur": 13.5,
+   "valeur_multi": 12.4,
+   "porte_par": 2,
+   "solidite": 59,
+   "par_classe": {
+    "Cra": 13.5,
+    "Eca": 13.5,
+    "Eni": 13.5,
+    "Enu": 13.5,
+    "Feca": 13.5,
+    "Iop": 13.5,
+    "Osa": 13.5,
+    "Panda": 13.5,
+    "Roub": 13.5,
+    "Sacri": 13.5,
+    "Sadi": 13.5,
+    "Sram": 13.5,
+    "Xel": 13.5
+   }
   },
   {
    "id": 130,
    "nom": "Craquelocape",
    "emplacement": "cape",
    "prix": 200,
-   "defense": 27.2,
+   "defense": 21.9,
    "attaque": 0.0,
-   "gain": 27.2,
-   "valeur": 13.6,
+   "gain": 21.9,
+   "valeur": 10.9,
    "valeur_multi": 13.6,
    "porte_par": 8,
-   "solidite": 65
+   "solidite": 68,
+   "par_classe": {
+    "Cra": 11.3,
+    "Eca": 10.7,
+    "Eni": 11.9,
+    "Enu": 11.3,
+    "Feca": 10.7,
+    "Iop": 10.2,
+    "Osa": 11.3,
+    "Panda": 10.2,
+    "Roub": 11.3,
+    "Sacri": 9.7,
+    "Sadi": 11.3,
+    "Sram": 10.7,
+    "Xel": 11.9
+   }
   },
   {
-   "id": 108,
-   "nom": "Coiffe du Ploukosse",
-   "emplacement": "coiffe",
-   "prix": 150,
-   "defense": 0.0,
-   "attaque": 18.2,
-   "gain": 18.2,
-   "valeur": 12.2,
-   "valeur_multi": 3.3,
-   "porte_par": 2,
-   "solidite": 25
-  },
-  {
-   "id": 111,
-   "nom": "Dantgoule",
-   "emplacement": "coiffe",
-   "prix": 150,
-   "defense": 0.0,
-   "attaque": 18.2,
-   "gain": 18.2,
-   "valeur": 12.2,
-   "valeur_multi": 3.3,
+   "id": 92,
+   "nom": "Bwak de Feu",
+   "emplacement": "familier",
+   "prix": 50,
+   "defense": 5.4,
+   "attaque": 0.0,
+   "gain": 5.4,
+   "valeur": 10.7,
+   "valeur_multi": 9.8,
    "porte_par": 10,
-   "solidite": 27
-  },
-  {
-   "id": 115,
-   "nom": "Caracoiffe",
-   "emplacement": "coiffe",
-   "prix": 150,
-   "defense": 0.0,
-   "attaque": 18.2,
-   "gain": 18.2,
-   "valeur": 12.2,
-   "valeur_multi": 3.3,
-   "porte_par": 5,
-   "solidite": 31
-  },
-  {
-   "id": 116,
-   "nom": "Corbacoiffe",
-   "emplacement": "coiffe",
-   "prix": 150,
-   "defense": 0.0,
-   "attaque": 18.2,
-   "gain": 18.2,
-   "valeur": 12.2,
-   "valeur_multi": 3.3,
-   "porte_par": 20,
-   "solidite": 31
-  },
-  {
-   "id": 132,
-   "nom": "Coiffe du Prespic",
-   "emplacement": "coiffe",
-   "prix": 150,
-   "defense": 0.0,
-   "attaque": 18.2,
-   "gain": 18.2,
-   "valeur": 12.2,
-   "valeur_multi": 12.2,
-   "porte_par": 6,
-   "solidite": 62
+   "solidite": 32,
+   "par_classe": {
+    "Cra": 10.7,
+    "Eca": 10.7,
+    "Eni": 10.7,
+    "Enu": 10.7,
+    "Feca": 10.7,
+    "Iop": 10.7,
+    "Osa": 10.7,
+    "Panda": 10.7,
+    "Roub": 10.7,
+    "Sacri": 10.7,
+    "Sadi": 10.7,
+    "Sram": 10.7,
+    "Xel": 10.7
+   }
   },
   {
    "id": 131,
@@ -151,181 +232,83 @@
    "emplacement": "cape",
    "prix": 250,
    "defense": 0.0,
-   "attaque": 30.0,
-   "gain": 30.0,
-   "valeur": 12.0,
+   "attaque": 24.5,
+   "gain": 24.5,
+   "valeur": 9.8,
    "valeur_multi": 12.0,
    "porte_par": 6,
-   "solidite": 68
+   "solidite": 72,
+   "par_classe": {
+    "Cra": 12.3,
+    "Eca": 13.4,
+    "Eni": 7.4,
+    "Enu": 11.7,
+    "Feca": 10.0,
+    "Iop": 8.6,
+    "Osa": 6.1,
+    "Panda": 9.7,
+    "Roub": 9.7,
+    "Sacri": 11.0,
+    "Sadi": 9.3,
+    "Sram": 9.1,
+    "Xel": 9.1
+   }
   },
   {
-   "id": 120,
-   "nom": "Dofus Pourpre",
-   "emplacement": "dofus",
-   "prix": 250,
+   "id": 132,
+   "nom": "Coiffe du Prespic",
+   "emplacement": "coiffe",
+   "prix": 150,
    "defense": 0.0,
-   "attaque": 26.2,
-   "gain": 26.2,
-   "valeur": 10.5,
-   "valeur_multi": 5.6,
-   "porte_par": 5,
-   "solidite": 11
-  },
-  {
-   "id": 123,
-   "nom": "Dofus des Glaces",
-   "emplacement": "dofus",
-   "prix": 250,
-   "defense": 0.0,
-   "attaque": 26.2,
-   "gain": 26.2,
-   "valeur": 10.5,
-   "valeur_multi": 5.6,
-   "porte_par": 3,
-   "solidite": 14
+   "attaque": 14.8,
+   "gain": 14.8,
+   "valeur": 9.8,
+   "valeur_multi": 12.2,
+   "porte_par": 6,
+   "solidite": 66,
+   "par_classe": {
+    "Cra": 12.5,
+    "Eca": 13.6,
+    "Eni": 7.4,
+    "Enu": 11.9,
+    "Feca": 10.0,
+    "Iop": 8.6,
+    "Osa": 6.0,
+    "Panda": 9.7,
+    "Roub": 9.7,
+    "Sacri": 11.1,
+    "Sadi": 9.3,
+    "Sram": 9.0,
+    "Xel": 9.1
+   }
   },
   {
    "id": 91,
    "nom": "Bwak de Terre",
    "emplacement": "familier",
    "prix": 50,
-   "defense": 5.1,
+   "defense": 4.6,
    "attaque": 0.0,
-   "gain": 5.1,
-   "valeur": 10.3,
-   "valeur_multi": 10.3,
+   "gain": 4.6,
+   "valeur": 9.2,
+   "valeur_multi": 8.4,
    "porte_par": 0,
-   "solidite": 22
-  },
-  {
-   "id": 92,
-   "nom": "Bwak de Feu",
-   "emplacement": "familier",
-   "prix": 50,
-   "defense": 5.1,
-   "attaque": 0.0,
-   "gain": 5.1,
-   "valeur": 10.3,
-   "valeur_multi": 10.3,
-   "porte_par": 10,
-   "solidite": 26
-  },
-  {
-   "id": 93,
-   "nom": "Bwak d'Air",
-   "emplacement": "familier",
-   "prix": 50,
-   "defense": 5.1,
-   "attaque": 0.0,
-   "gain": 5.1,
-   "valeur": 10.3,
-   "valeur_multi": 10.3,
-   "porte_par": 2,
-   "solidite": 37
-  },
-  {
-   "id": 94,
-   "nom": "Bwak d'Eau",
-   "emplacement": "familier",
-   "prix": 50,
-   "defense": 5.1,
-   "attaque": 0.0,
-   "gain": 5.1,
-   "valeur": 10.3,
-   "valeur_multi": 10.3,
-   "porte_par": 2,
-   "solidite": 38
-  },
-  {
-   "id": 96,
-   "nom": "Cape Tainflam",
-   "emplacement": "cape",
-   "prix": 50,
-   "defense": 0.0,
-   "attaque": 4.9,
-   "gain": 4.9,
-   "valeur": 9.8,
-   "valeur_multi": 2.5,
-   "porte_par": 0,
-   "solidite": 1
-  },
-  {
-   "id": 97,
-   "nom": "Cape du Coq Hû",
-   "emplacement": "cape",
-   "prix": 50,
-   "defense": 0.0,
-   "attaque": 4.9,
-   "gain": 4.9,
-   "valeur": 9.8,
-   "valeur_multi": 2.5,
-   "porte_par": 2,
-   "solidite": 1
-  },
-  {
-   "id": 99,
-   "nom": "Cape du Tofu Fou",
-   "emplacement": "cape",
-   "prix": 50,
-   "defense": 0.0,
-   "attaque": 4.9,
-   "gain": 4.9,
-   "valeur": 9.8,
-   "valeur_multi": 2.5,
-   "porte_par": 4,
-   "solidite": 1
-  },
-  {
-   "id": 105,
-   "nom": "Abracapa",
-   "emplacement": "cape",
-   "prix": 50,
-   "defense": 0.0,
-   "attaque": 4.9,
-   "gain": 4.9,
-   "valeur": 9.8,
-   "valeur_multi": 2.5,
-   "porte_par": 7,
-   "solidite": 2
-  },
-  {
-   "id": 103,
-   "nom": "Cape du Wa Wabbit",
-   "emplacement": "cape",
-   "prix": 300,
-   "defense": 13.7,
-   "attaque": 13.5,
-   "gain": 27.3,
-   "valeur": 9.1,
-   "valeur_multi": 9.1,
-   "porte_par": 18,
-   "solidite": 15
-  },
-  {
-   "id": 117,
-   "nom": "Cheveuleuse",
-   "emplacement": "coiffe",
-   "prix": 300,
-   "defense": 13.7,
-   "attaque": 13.5,
-   "gain": 27.3,
-   "valeur": 9.1,
-   "valeur_multi": 9.1,
-   "porte_par": 16,
-   "solidite": 19
-  },
-  {
-   "id": 133,
-   "nom": "Le Casqueleur",
-   "emplacement": "coiffe",
-   "prix": 200,
-   "defense": 16.5,
-   "attaque": 0.0,
-   "gain": 16.5,
-   "valeur": 8.3,
-   "valeur_multi": 8.3,
-   "porte_par": 0,
-   "solidite": 9
+   "solidite": 11,
+   "par_classe": {
+    "Cra": 9.2,
+    "Eca": 9.2,
+    "Eni": 9.2,
+    "Enu": 9.2,
+    "Feca": 9.2,
+    "Iop": 9.2,
+    "Osa": 9.2,
+    "Panda": 9.2,
+    "Roub": 9.2,
+    "Sacri": 9.2,
+    "Sadi": 9.2,
+    "Sram": 9.2,
+    "Xel": 9.2
+   }
   },
   {
    "id": 162,
@@ -338,7 +321,22 @@
    "valeur": 7.8,
    "valeur_multi": 7.8,
    "porte_par": 12,
-   "solidite": 8
+   "solidite": 9,
+   "par_classe": {
+    "Cra": 7.8,
+    "Eca": 7.8,
+    "Eni": 7.8,
+    "Enu": 7.8,
+    "Feca": 7.8,
+    "Iop": 7.8,
+    "Osa": 7.8,
+    "Panda": 7.8,
+    "Roub": 7.8,
+    "Sacri": 7.8,
+    "Sadi": 7.8,
+    "Sram": 7.8,
+    "Xel": 7.8
+   }
   },
   {
    "id": 165,
@@ -351,98 +349,78 @@
    "valeur": 7.8,
    "valeur_multi": 7.8,
    "porte_par": 4,
-   "solidite": 8
+   "solidite": 12,
+   "par_classe": {
+    "Cra": 7.8,
+    "Eca": 7.8,
+    "Eni": 7.8,
+    "Enu": 7.8,
+    "Feca": 7.8,
+    "Iop": 7.8,
+    "Osa": 7.8,
+    "Panda": 7.8,
+    "Roub": 7.8,
+    "Sacri": 7.8,
+    "Sadi": 7.8,
+    "Sram": 7.8,
+    "Xel": 7.8
+   }
   },
   {
-   "id": 126,
-   "nom": "Champcoiffe",
-   "emplacement": "coiffe",
-   "prix": 150,
-   "defense": 7.1,
-   "attaque": 4.4,
-   "gain": 11.5,
-   "valeur": 7.7,
-   "valeur_multi": 7.7,
-   "porte_par": 0,
-   "solidite": 4
-  },
-  {
-   "id": 102,
-   "nom": "Dofusteuse",
-   "emplacement": "cape",
-   "prix": 300,
-   "defense": 0.0,
-   "attaque": 22.3,
-   "gain": 22.3,
-   "valeur": 7.4,
-   "valeur_multi": 7.4,
-   "porte_par": 2,
-   "solidite": 10
-  },
-  {
-   "id": 125,
-   "nom": "Coiffe du Bouftou",
-   "emplacement": "coiffe",
-   "prix": 350,
-   "defense": 0.0,
-   "attaque": 25.9,
-   "gain": 25.9,
-   "valeur": 7.4,
-   "valeur_multi": 7.4,
-   "porte_par": 5,
-   "solidite": 6
-  },
-  {
-   "id": 98,
-   "nom": "Cape Orale",
-   "emplacement": "cape",
-   "prix": 200,
-   "defense": 0.0,
-   "attaque": 14.0,
-   "gain": 14.0,
-   "valeur": 7.0,
+   "id": 94,
+   "nom": "Bwak d'Eau",
+   "emplacement": "familier",
+   "prix": 50,
+   "defense": 3.8,
+   "attaque": 0.0,
+   "gain": 3.8,
+   "valeur": 7.6,
    "valeur_multi": 7.0,
-   "porte_par": 0,
-   "solidite": 4
+   "porte_par": 2,
+   "solidite": 2,
+   "par_classe": {
+    "Cra": 7.6,
+    "Eca": 7.6,
+    "Eni": 7.6,
+    "Enu": 7.6,
+    "Feca": 7.6,
+    "Iop": 7.6,
+    "Osa": 7.6,
+    "Panda": 7.6,
+    "Roub": 7.6,
+    "Sacri": 7.6,
+    "Sadi": 7.6,
+    "Sram": 7.6,
+    "Xel": 7.6
+   }
   },
   {
-   "id": 106,
-   "nom": "Cape Bouffante",
-   "emplacement": "cape",
+   "id": 133,
+   "nom": "Le Casqueleur",
+   "emplacement": "coiffe",
    "prix": 200,
-   "defense": 0.0,
-   "attaque": 13.5,
+   "defense": 13.5,
+   "attaque": 0.0,
    "gain": 13.5,
    "valeur": 6.8,
-   "valeur_multi": 6.8,
-   "porte_par": 41,
-   "solidite": 3
-  },
-  {
-   "id": 128,
-   "nom": "Moskitogalurette",
-   "emplacement": "coiffe",
-   "prix": 300,
-   "defense": 13.7,
-   "attaque": 4.4,
-   "gain": 18.1,
-   "valeur": 6.0,
-   "valeur_multi": 6.0,
-   "porte_par": 1,
-   "solidite": 0
-  },
-  {
-   "id": 129,
-   "nom": "Sac du petit Moskito",
-   "emplacement": "cape",
-   "prix": 300,
-   "defense": 13.7,
-   "attaque": 4.4,
-   "gain": 18.1,
-   "valeur": 6.0,
-   "valeur_multi": 6.0,
-   "porte_par": 1,
-   "solidite": 0
+   "valeur_multi": 8.3,
+   "porte_par": 0,
+   "solidite": 11,
+   "par_classe": {
+    "Cra": 7.0,
+    "Eca": 6.6,
+    "Eni": 7.3,
+    "Enu": 7.0,
+    "Feca": 6.6,
+    "Iop": 6.3,
+    "Osa": 7.0,
+    "Panda": 6.3,
+    "Roub": 7.0,
+    "Sacri": 6.1,
+    "Sadi": 7.0,
+    "Sram": 6.6,
+    "Xel": 7.3
+   }
   },
   {
    "id": 164,
@@ -455,7 +433,22 @@
    "valeur": 5.9,
    "valeur_multi": 5.9,
    "porte_par": 9,
-   "solidite": 0
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 5.9,
+    "Eca": 5.9,
+    "Eni": 5.9,
+    "Enu": 5.9,
+    "Feca": 5.9,
+    "Iop": 5.9,
+    "Osa": 5.9,
+    "Panda": 5.9,
+    "Roub": 5.9,
+    "Sacri": 5.9,
+    "Sadi": 5.9,
+    "Sram": 5.9,
+    "Xel": 5.9
+   }
   },
   {
    "id": 166,
@@ -468,7 +461,274 @@
    "valeur": 5.9,
    "valeur_multi": 5.9,
    "porte_par": 5,
-   "solidite": 0
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 5.9,
+    "Eca": 5.9,
+    "Eni": 5.9,
+    "Enu": 5.9,
+    "Feca": 5.9,
+    "Iop": 5.9,
+    "Osa": 5.9,
+    "Panda": 5.9,
+    "Roub": 5.9,
+    "Sacri": 5.9,
+    "Sadi": 5.9,
+    "Sram": 5.9,
+    "Xel": 5.9
+   }
+  },
+  {
+   "id": 126,
+   "nom": "Champcoiffe",
+   "emplacement": "coiffe",
+   "prix": 150,
+   "defense": 5.6,
+   "attaque": 3.2,
+   "gain": 8.7,
+   "valeur": 5.8,
+   "valeur_multi": 7.7,
+   "porte_par": 0,
+   "solidite": 3,
+   "par_classe": {
+    "Cra": 6.8,
+    "Eca": 8.6,
+    "Eni": 4.1,
+    "Enu": 6.7,
+    "Feca": 4.2,
+    "Iop": 6.1,
+    "Osa": 4.3,
+    "Panda": 6.1,
+    "Roub": 5.6,
+    "Sacri": 6.2,
+    "Sadi": 4.5,
+    "Sram": 5.7,
+    "Xel": 7.0
+   }
+  },
+  {
+   "id": 103,
+   "nom": "Cape du Wa Wabbit",
+   "emplacement": "cape",
+   "prix": 300,
+   "defense": 10.8,
+   "attaque": 5.8,
+   "gain": 16.6,
+   "valeur": 5.5,
+   "valeur_multi": 9.1,
+   "porte_par": 18,
+   "solidite": 14,
+   "par_classe": {
+    "Cra": 7.3,
+    "Eca": 5.4,
+    "Eni": 6.2,
+    "Enu": 4.8,
+    "Feca": 4.8,
+    "Iop": 6.8,
+    "Osa": 5.6,
+    "Panda": 5.6,
+    "Roub": 6.0,
+    "Sacri": 6.9,
+    "Sadi": 3.7,
+    "Sram": 4.0,
+    "Xel": 5.1
+   }
+  },
+  {
+   "id": 117,
+   "nom": "Cheveuleuse",
+   "emplacement": "coiffe",
+   "prix": 300,
+   "defense": 10.8,
+   "attaque": 5.8,
+   "gain": 16.6,
+   "valeur": 5.5,
+   "valeur_multi": 9.1,
+   "porte_par": 16,
+   "solidite": 20,
+   "par_classe": {
+    "Cra": 7.3,
+    "Eca": 5.4,
+    "Eni": 6.2,
+    "Enu": 4.8,
+    "Feca": 4.8,
+    "Iop": 6.8,
+    "Osa": 5.6,
+    "Panda": 5.6,
+    "Roub": 6.0,
+    "Sacri": 6.9,
+    "Sadi": 3.7,
+    "Sram": 4.0,
+    "Xel": 5.1
+   }
+  },
+  {
+   "id": 102,
+   "nom": "Dofusteuse",
+   "emplacement": "cape",
+   "prix": 300,
+   "defense": 0.0,
+   "attaque": 15.6,
+   "gain": 15.6,
+   "valeur": 5.2,
+   "valeur_multi": 7.4,
+   "porte_par": 2,
+   "solidite": 13,
+   "par_classe": {
+    "Cra": 7.4,
+    "Eca": 12.0,
+    "Eni": 0.0,
+    "Enu": 7.2,
+    "Feca": 0.0,
+    "Iop": 5.9,
+    "Osa": 1.4,
+    "Panda": 6.9,
+    "Roub": 4.6,
+    "Sacri": 7.4,
+    "Sadi": 1.8,
+    "Sram": 5.3,
+    "Xel": 7.4
+   }
+  },
+  {
+   "id": 123,
+   "nom": "Dofus des Glaces",
+   "emplacement": "dofus",
+   "prix": 250,
+   "defense": 0.0,
+   "attaque": 12.6,
+   "gain": 12.6,
+   "valeur": 5.1,
+   "valeur_multi": 5.6,
+   "porte_par": 3,
+   "solidite": 15,
+   "par_classe": {
+    "Cra": 3.7,
+    "Eca": 16.7,
+    "Eni": 0.0,
+    "Enu": 9.9,
+    "Feca": 0.0,
+    "Iop": 1.4,
+    "Osa": 0.0,
+    "Panda": 0.0,
+    "Roub": 5.4,
+    "Sacri": 10.5,
+    "Sadi": 0.0,
+    "Sram": 7.5,
+    "Xel": 10.5
+   }
+  },
+  {
+   "id": 98,
+   "nom": "Cape Orale",
+   "emplacement": "cape",
+   "prix": 200,
+   "defense": 0.0,
+   "attaque": 9.7,
+   "gain": 9.7,
+   "valeur": 4.9,
+   "valeur_multi": 7.0,
+   "porte_par": 0,
+   "solidite": 4,
+   "par_classe": {
+    "Cra": 7.0,
+    "Eca": 11.6,
+    "Eni": 0.0,
+    "Enu": 6.7,
+    "Feca": 0.0,
+    "Iop": 5.5,
+    "Osa": 1.2,
+    "Panda": 6.4,
+    "Roub": 4.2,
+    "Sacri": 7.0,
+    "Sadi": 1.7,
+    "Sram": 5.0,
+    "Xel": 7.0
+   }
+  },
+  {
+   "id": 128,
+   "nom": "Moskitogalurette",
+   "emplacement": "coiffe",
+   "prix": 300,
+   "defense": 10.8,
+   "attaque": 3.9,
+   "gain": 14.7,
+   "valeur": 4.9,
+   "valeur_multi": 6.0,
+   "porte_par": 1,
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 5.6,
+    "Eca": 4.9,
+    "Eni": 4.5,
+    "Enu": 6.0,
+    "Feca": 4.0,
+    "Iop": 4.9,
+    "Osa": 4.5,
+    "Panda": 5.0,
+    "Roub": 5.7,
+    "Sacri": 3.7,
+    "Sadi": 5.2,
+    "Sram": 4.0,
+    "Xel": 5.6
+   }
+  },
+  {
+   "id": 129,
+   "nom": "Sac du petit Moskito",
+   "emplacement": "cape",
+   "prix": 300,
+   "defense": 10.8,
+   "attaque": 3.9,
+   "gain": 14.7,
+   "valeur": 4.9,
+   "valeur_multi": 6.0,
+   "porte_par": 1,
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 5.6,
+    "Eca": 4.9,
+    "Eni": 4.5,
+    "Enu": 6.0,
+    "Feca": 4.0,
+    "Iop": 4.9,
+    "Osa": 4.5,
+    "Panda": 5.0,
+    "Roub": 5.7,
+    "Sacri": 3.7,
+    "Sadi": 5.2,
+    "Sram": 4.0,
+    "Xel": 5.6
+   }
+  },
+  {
+   "id": 120,
+   "nom": "Dofus Pourpre",
+   "emplacement": "dofus",
+   "prix": 250,
+   "defense": 0.0,
+   "attaque": 11.4,
+   "gain": 11.4,
+   "valeur": 4.6,
+   "valeur_multi": 5.6,
+   "porte_par": 5,
+   "solidite": 12,
+   "par_classe": {
+    "Cra": 10.5,
+    "Eca": 0.0,
+    "Eni": 0.0,
+    "Enu": 6.0,
+    "Feca": 0.0,
+    "Iop": 8.4,
+    "Osa": 1.9,
+    "Panda": 9.7,
+    "Roub": 1.2,
+    "Sacri": 8.6,
+    "Sadi": 2.6,
+    "Sram": 0.0,
+    "Xel": 10.5
+   }
   },
   {
    "id": 107,
@@ -476,12 +736,27 @@
    "emplacement": "cape",
    "prix": 300,
    "defense": 0.0,
-   "attaque": 17.4,
-   "gain": 17.4,
-   "valeur": 5.8,
+   "attaque": 12.8,
+   "gain": 12.8,
+   "valeur": 4.3,
    "valeur_multi": 5.8,
    "porte_par": 2,
-   "solidite": 0
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 6.0,
+    "Eca": 9.9,
+    "Eni": 0.0,
+    "Enu": 5.8,
+    "Feca": 0.6,
+    "Iop": 4.8,
+    "Osa": 1.1,
+    "Panda": 5.6,
+    "Roub": 3.7,
+    "Sacri": 6.0,
+    "Sadi": 1.5,
+    "Sram": 4.3,
+    "Xel": 6.0
+   }
   },
   {
    "id": 127,
@@ -489,51 +764,55 @@
    "emplacement": "cape",
    "prix": 150,
    "defense": 0.0,
-   "attaque": 8.6,
-   "gain": 8.6,
-   "valeur": 5.7,
+   "attaque": 6.2,
+   "gain": 6.2,
+   "valeur": 4.2,
    "valeur_multi": 5.7,
    "porte_par": 2,
-   "solidite": 1
+   "solidite": 1,
+   "par_classe": {
+    "Cra": 5.7,
+    "Eca": 9.7,
+    "Eni": 0.0,
+    "Enu": 5.5,
+    "Feca": 1.3,
+    "Iop": 5.2,
+    "Osa": 1.0,
+    "Panda": 5.3,
+    "Roub": 3.4,
+    "Sacri": 5.7,
+    "Sadi": 1.4,
+    "Sram": 4.0,
+    "Xel": 5.7
+   }
   },
   {
-   "id": 119,
-   "nom": "Dofus Turquoise",
-   "emplacement": "dofus",
-   "prix": 250,
-   "defense": 0.0,
-   "attaque": 12.7,
-   "gain": 12.7,
-   "valeur": 5.1,
-   "valeur_multi": 5.1,
-   "porte_par": 5,
-   "solidite": 0
-  },
-  {
-   "id": 121,
-   "nom": "Dofus Cawotte",
-   "emplacement": "dofus",
+   "id": 125,
+   "nom": "Coiffe du Bouftou",
+   "emplacement": "coiffe",
    "prix": 350,
    "defense": 0.0,
-   "attaque": 17.8,
-   "gain": 17.8,
-   "valeur": 5.1,
-   "valeur_multi": 5.1,
-   "porte_par": 3,
-   "solidite": 0
-  },
-  {
-   "id": 109,
-   "nom": "Kritter",
-   "emplacement": "coiffe",
-   "prix": 50,
-   "defense": 0.0,
-   "attaque": 2.2,
-   "gain": 2.2,
-   "valeur": 4.5,
-   "valeur_multi": 4.5,
-   "porte_par": 2,
-   "solidite": 0
+   "attaque": 14.5,
+   "gain": 14.5,
+   "valeur": 4.1,
+   "valeur_multi": 7.4,
+   "porte_par": 5,
+   "solidite": 6,
+   "par_classe": {
+    "Cra": 6.3,
+    "Eca": 7.9,
+    "Eni": 1.9,
+    "Enu": 4.6,
+    "Feca": 1.1,
+    "Iop": 5.2,
+    "Osa": 1.8,
+    "Panda": 4.8,
+    "Roub": 4.2,
+    "Sacri": 6.8,
+    "Sadi": 1.0,
+    "Sram": 3.4,
+    "Xel": 4.8
+   }
   },
   {
    "id": 104,
@@ -546,20 +825,134 @@
    "valeur": 3.8,
    "valeur_multi": 3.8,
    "porte_par": 5,
-   "solidite": 0
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 3.8,
+    "Eca": 4.3,
+    "Eni": 3.4,
+    "Enu": 3.8,
+    "Feca": 3.8,
+    "Iop": 4.3,
+    "Osa": 3.4,
+    "Panda": 3.4,
+    "Roub": 3.4,
+    "Sacri": 4.8,
+    "Sadi": 3.4,
+    "Sram": 4.8,
+    "Xel": 3.4
+   }
+  },
+  {
+   "id": 119,
+   "nom": "Dofus Turquoise",
+   "emplacement": "dofus",
+   "prix": 250,
+   "defense": 0.0,
+   "attaque": 9.2,
+   "gain": 9.2,
+   "valeur": 3.7,
+   "valeur_multi": 5.1,
+   "porte_par": 5,
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 5.1,
+    "Eca": 8.4,
+    "Eni": 0.0,
+    "Enu": 4.9,
+    "Feca": 1.1,
+    "Iop": 4.6,
+    "Osa": 0.9,
+    "Panda": 4.7,
+    "Roub": 3.0,
+    "Sacri": 5.1,
+    "Sadi": 1.2,
+    "Sram": 3.6,
+    "Xel": 5.1
+   }
+  },
+  {
+   "id": 121,
+   "nom": "Dofus Cawotte",
+   "emplacement": "dofus",
+   "prix": 350,
+   "defense": 0.0,
+   "attaque": 12.8,
+   "gain": 12.8,
+   "valeur": 3.7,
+   "valeur_multi": 5.1,
+   "porte_par": 3,
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 5.4,
+    "Eca": 7.0,
+    "Eni": 0.4,
+    "Enu": 5.6,
+    "Feca": 0.4,
+    "Iop": 3.8,
+    "Osa": 1.4,
+    "Panda": 4.4,
+    "Roub": 4.0,
+    "Sacri": 4.4,
+    "Sadi": 2.0,
+    "Sram": 3.3,
+    "Xel": 5.4
+   }
   },
   {
    "id": 158,
    "nom": "Tiduc",
    "emplacement": "familier",
    "prix": 300,
-   "defense": 3.2,
+   "defense": 3.1,
    "attaque": 7.7,
-   "gain": 10.9,
+   "gain": 10.8,
    "valeur": 3.6,
    "valeur_multi": 3.6,
    "porte_par": 8,
-   "solidite": 0
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 3.6,
+    "Eca": 3.9,
+    "Eni": 3.3,
+    "Enu": 3.6,
+    "Feca": 3.6,
+    "Iop": 3.9,
+    "Osa": 3.3,
+    "Panda": 3.3,
+    "Roub": 3.3,
+    "Sacri": 4.2,
+    "Sadi": 3.3,
+    "Sram": 4.2,
+    "Xel": 3.3
+   }
+  },
+  {
+   "id": 109,
+   "nom": "Kritter",
+   "emplacement": "coiffe",
+   "prix": 50,
+   "defense": 0.0,
+   "attaque": 1.6,
+   "gain": 1.6,
+   "valeur": 3.2,
+   "valeur_multi": 4.5,
+   "porte_par": 2,
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 4.5,
+    "Eca": 7.7,
+    "Eni": 0.0,
+    "Enu": 4.3,
+    "Feca": 1.0,
+    "Iop": 4.0,
+    "Osa": 0.7,
+    "Panda": 4.1,
+    "Roub": 2.6,
+    "Sacri": 4.5,
+    "Sadi": 1.0,
+    "Sram": 3.1,
+    "Xel": 4.5
+   }
   },
   {
    "id": 110,
@@ -569,23 +962,81 @@
    "defense": 1.6,
    "attaque": 0.0,
    "gain": 1.6,
-   "valeur": 3.2,
+   "valeur": 3.1,
    "valeur_multi": 3.2,
    "porte_par": 7,
-   "solidite": 0
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 3.2,
+    "Eca": 3.2,
+    "Eni": 3.2,
+    "Enu": 3.2,
+    "Feca": 3.0,
+    "Iop": 3.1,
+    "Osa": 3.2,
+    "Panda": 3.1,
+    "Roub": 3.2,
+    "Sacri": 3.1,
+    "Sadi": 3.2,
+    "Sram": 3.1,
+    "Xel": 3.2
+   }
   },
   {
-   "id": 156,
-   "nom": "Cape Plumelaches",
-   "emplacement": "cape",
-   "prix": 300,
-   "defense": 4.8,
-   "attaque": 4.4,
-   "gain": 9.2,
+   "id": 115,
+   "nom": "Caracoiffe",
+   "emplacement": "coiffe",
+   "prix": 150,
+   "defense": 0.0,
+   "attaque": 4.6,
+   "gain": 4.6,
    "valeur": 3.1,
-   "valeur_multi": 3.1,
-   "porte_par": 1,
-   "solidite": 0
+   "valeur_multi": 3.3,
+   "porte_par": 5,
+   "solidite": 30,
+   "par_classe": {
+    "Cra": 4.2,
+    "Eca": 0.0,
+    "Eni": 0.0,
+    "Enu": 10.7,
+    "Feca": 0.0,
+    "Iop": 0.0,
+    "Osa": 0.0,
+    "Panda": 0.0,
+    "Roub": 6.1,
+    "Sacri": 0.0,
+    "Sadi": 0.0,
+    "Sram": 6.9,
+    "Xel": 12.2
+   }
+  },
+  {
+   "id": 116,
+   "nom": "Corbacoiffe",
+   "emplacement": "coiffe",
+   "prix": 150,
+   "defense": 0.0,
+   "attaque": 4.6,
+   "gain": 4.6,
+   "valeur": 3.1,
+   "valeur_multi": 3.3,
+   "porte_par": 20,
+   "solidite": 33,
+   "par_classe": {
+    "Cra": 0.0,
+    "Eca": 19.8,
+    "Eni": 0.0,
+    "Enu": 2.1,
+    "Feca": 0.0,
+    "Iop": 1.6,
+    "Osa": 0.0,
+    "Panda": 0.0,
+    "Roub": 2.0,
+    "Sacri": 12.2,
+    "Sadi": 0.0,
+    "Sram": 2.1,
+    "Xel": -0.0
+   }
   },
   {
    "id": 88,
@@ -598,7 +1049,22 @@
    "valeur": 3.0,
    "valeur_multi": 3.0,
    "porte_par": 3,
-   "solidite": 0
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 3.0,
+    "Eca": 3.0,
+    "Eni": 3.0,
+    "Enu": 3.0,
+    "Feca": 3.0,
+    "Iop": 3.0,
+    "Osa": 3.0,
+    "Panda": 3.0,
+    "Roub": 3.0,
+    "Sacri": 3.0,
+    "Sadi": 3.0,
+    "Sram": 3.0,
+    "Xel": 3.0
+   }
   },
   {
    "id": 89,
@@ -611,7 +1077,50 @@
    "valeur": 3.0,
    "valeur_multi": 3.0,
    "porte_par": 18,
-   "solidite": 0
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 3.0,
+    "Eca": 3.0,
+    "Eni": 3.0,
+    "Enu": 3.0,
+    "Feca": 3.0,
+    "Iop": 3.0,
+    "Osa": 3.0,
+    "Panda": 3.0,
+    "Roub": 3.0,
+    "Sacri": 3.0,
+    "Sadi": 3.0,
+    "Sram": 3.0,
+    "Xel": 3.0
+   }
+  },
+  {
+   "id": 108,
+   "nom": "Coiffe du Ploukosse",
+   "emplacement": "coiffe",
+   "prix": 150,
+   "defense": 0.0,
+   "attaque": 4.5,
+   "gain": 4.5,
+   "valeur": 3.0,
+   "valeur_multi": 3.3,
+   "porte_par": 2,
+   "solidite": 24,
+   "par_classe": {
+    "Cra": 12.2,
+    "Eca": 0.0,
+    "Eni": 0.0,
+    "Enu": 0.0,
+    "Feca": 0.0,
+    "Iop": 0.0,
+    "Osa": 2.2,
+    "Panda": 11.2,
+    "Roub": 1.3,
+    "Sacri": 0.0,
+    "Sadi": 0.0,
+    "Sram": 0.0,
+    "Xel": 12.2
+   }
   },
   {
    "id": 122,
@@ -624,7 +1133,78 @@
    "valeur": 3.0,
    "valeur_multi": 3.0,
    "porte_par": 2,
-   "solidite": 0
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 3.0,
+    "Eca": 3.3,
+    "Eni": 2.6,
+    "Enu": 3.0,
+    "Feca": 3.0,
+    "Iop": 3.3,
+    "Osa": 2.6,
+    "Panda": 2.6,
+    "Roub": 2.6,
+    "Sacri": 3.6,
+    "Sadi": 2.6,
+    "Sram": 3.6,
+    "Xel": 2.6
+   }
+  },
+  {
+   "id": 106,
+   "nom": "Cape Bouffante",
+   "emplacement": "cape",
+   "prix": 200,
+   "defense": 0.0,
+   "attaque": 5.8,
+   "gain": 5.8,
+   "valeur": 2.9,
+   "valeur_multi": 6.8,
+   "porte_par": 41,
+   "solidite": 5,
+   "par_classe": {
+    "Cra": 5.3,
+    "Eca": 2.8,
+    "Eni": 3.3,
+    "Enu": 1.7,
+    "Feca": 1.9,
+    "Iop": 5.2,
+    "Osa": 2.9,
+    "Panda": 3.5,
+    "Roub": 3.4,
+    "Sacri": 5.5,
+    "Sadi": 0.0,
+    "Sram": 0.7,
+    "Xel": 1.7
+   }
+  },
+  {
+   "id": 156,
+   "nom": "Cape Plumelaches",
+   "emplacement": "cape",
+   "prix": 300,
+   "defense": 4.6,
+   "attaque": 3.9,
+   "gain": 8.5,
+   "valeur": 2.8,
+   "valeur_multi": 3.1,
+   "porte_par": 1,
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 3.5,
+    "Eca": 3.0,
+    "Eni": 2.1,
+    "Enu": 3.9,
+    "Feca": 2.0,
+    "Iop": 3.1,
+    "Osa": 2.4,
+    "Panda": 3.2,
+    "Roub": 3.6,
+    "Sacri": 2.0,
+    "Sadi": 3.1,
+    "Sram": 2.0,
+    "Xel": 3.2
+   }
   },
   {
    "id": 157,
@@ -637,20 +1217,50 @@
    "valeur": 2.8,
    "valeur_multi": 2.8,
    "porte_par": 2,
-   "solidite": 0
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 2.8,
+    "Eca": 2.8,
+    "Eni": 2.8,
+    "Enu": 2.8,
+    "Feca": 2.7,
+    "Iop": 2.7,
+    "Osa": 2.8,
+    "Panda": 2.7,
+    "Roub": 2.8,
+    "Sacri": 2.7,
+    "Sadi": 2.8,
+    "Sram": 2.7,
+    "Xel": 2.8
+   }
   },
   {
    "id": 159,
    "nom": "Réhokul",
    "emplacement": "familier",
    "prix": 100,
-   "defense": 2.8,
+   "defense": 2.7,
    "attaque": 0.0,
-   "gain": 2.8,
-   "valeur": 2.8,
+   "gain": 2.7,
+   "valeur": 2.7,
    "valeur_multi": 2.8,
    "porte_par": 0,
-   "solidite": 0
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 2.8,
+    "Eca": 2.8,
+    "Eni": 2.8,
+    "Enu": 2.8,
+    "Feca": 2.7,
+    "Iop": 2.7,
+    "Osa": 2.8,
+    "Panda": 2.7,
+    "Roub": 2.8,
+    "Sacri": 2.7,
+    "Sadi": 2.8,
+    "Sram": 2.7,
+    "Xel": 2.8
+   }
   },
   {
    "id": 95,
@@ -658,12 +1268,139 @@
    "emplacement": "familier",
    "prix": 450,
    "defense": 0.0,
-   "attaque": 11.8,
-   "gain": 11.8,
-   "valeur": 2.6,
+   "attaque": 11.3,
+   "gain": 11.3,
+   "valeur": 2.5,
    "valeur_multi": 2.6,
    "porte_par": 1,
-   "solidite": 0
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 2.9,
+    "Eca": 2.5,
+    "Eni": 1.8,
+    "Enu": 3.2,
+    "Feca": 2.0,
+    "Iop": 2.7,
+    "Osa": 2.0,
+    "Panda": 2.6,
+    "Roub": 2.8,
+    "Sacri": 2.4,
+    "Sadi": 2.5,
+    "Sram": 2.4,
+    "Xel": 2.6
+   }
+  },
+  {
+   "id": 99,
+   "nom": "Cape du Tofu Fou",
+   "emplacement": "cape",
+   "prix": 50,
+   "defense": 0.0,
+   "attaque": 1.2,
+   "gain": 1.2,
+   "valeur": 2.5,
+   "valeur_multi": 2.5,
+   "porte_par": 4,
+   "solidite": 2,
+   "par_classe": {
+    "Cra": 0.0,
+    "Eca": 16.6,
+    "Eni": 0.0,
+    "Enu": 1.6,
+    "Feca": 0.0,
+    "Iop": 1.2,
+    "Osa": 0.0,
+    "Panda": 0.0,
+    "Roub": 1.5,
+    "Sacri": 9.8,
+    "Sadi": 0.0,
+    "Sram": 1.6,
+    "Xel": -0.0
+   }
+  },
+  {
+   "id": 96,
+   "nom": "Cape Tainflam",
+   "emplacement": "cape",
+   "prix": 50,
+   "defense": 0.0,
+   "attaque": 1.2,
+   "gain": 1.2,
+   "valeur": 2.4,
+   "valeur_multi": 2.5,
+   "porte_par": 0,
+   "solidite": 1,
+   "par_classe": {
+    "Cra": 9.8,
+    "Eca": 0.0,
+    "Eni": 0.0,
+    "Enu": 0.0,
+    "Feca": 0.0,
+    "Iop": 0.0,
+    "Osa": 1.6,
+    "Panda": 8.9,
+    "Roub": 1.0,
+    "Sacri": 0.0,
+    "Sadi": 0.0,
+    "Sram": 0.0,
+    "Xel": 9.8
+   }
+  },
+  {
+   "id": 97,
+   "nom": "Cape du Coq Hû",
+   "emplacement": "cape",
+   "prix": 50,
+   "defense": 0.0,
+   "attaque": 1.2,
+   "gain": 1.2,
+   "valeur": 2.4,
+   "valeur_multi": 2.5,
+   "porte_par": 2,
+   "solidite": 1,
+   "par_classe": {
+    "Cra": 3.3,
+    "Eca": 0.0,
+    "Eni": 0.0,
+    "Enu": 8.5,
+    "Feca": 0.0,
+    "Iop": 0.0,
+    "Osa": 0.0,
+    "Panda": 0.0,
+    "Roub": 4.7,
+    "Sacri": 0.0,
+    "Sadi": 0.0,
+    "Sram": 5.4,
+    "Xel": 9.8
+   }
+  },
+  {
+   "id": 111,
+   "nom": "Dantgoule",
+   "emplacement": "coiffe",
+   "prix": 150,
+   "defense": 0.0,
+   "attaque": 3.4,
+   "gain": 3.4,
+   "valeur": 2.3,
+   "valeur_multi": 3.3,
+   "porte_par": 10,
+   "solidite": 28,
+   "par_classe": {
+    "Cra": 0.0,
+    "Eca": 0.0,
+    "Eni": 0.0,
+    "Enu": 6.9,
+    "Feca": 0.0,
+    "Iop": 9.7,
+    "Osa": 0.0,
+    "Panda": 0.0,
+    "Roub": 0.0,
+    "Sacri": 9.8,
+    "Sadi": 3.0,
+    "Sram": 0.0,
+    "Xel": -0.0
+   }
   },
   {
    "id": 90,
@@ -671,12 +1408,55 @@
    "emplacement": "familier",
    "prix": 200,
    "defense": 0.0,
-   "attaque": 4.4,
-   "gain": 4.4,
-   "valeur": 2.2,
+   "attaque": 3.9,
+   "gain": 3.9,
+   "valeur": 1.9,
    "valeur_multi": 2.2,
    "porte_par": 7,
-   "solidite": 0
+   "solidite": 0,
+   "par_classe": {
+    "Cra": 2.8,
+    "Eca": 2.1,
+    "Eni": 0.7,
+    "Enu": 3.5,
+    "Feca": 0.7,
+    "Iop": 2.3,
+    "Osa": 1.2,
+    "Panda": 2.6,
+    "Roub": 3.0,
+    "Sacri": 0.7,
+    "Sadi": 2.3,
+    "Sram": 0.7,
+    "Xel": 2.4
+   }
+  },
+  {
+   "id": 105,
+   "nom": "Abracapa",
+   "emplacement": "cape",
+   "prix": 50,
+   "defense": 0.0,
+   "attaque": 0.9,
+   "gain": 0.9,
+   "valeur": 1.8,
+   "valeur_multi": 2.5,
+   "porte_par": 7,
+   "solidite": 2,
+   "par_classe": {
+    "Cra": 0.0,
+    "Eca": 0.0,
+    "Eni": 0.0,
+    "Enu": 5.5,
+    "Feca": 0.0,
+    "Iop": 7.7,
+    "Osa": 0.0,
+    "Panda": 0.0,
+    "Roub": 0.0,
+    "Sacri": 7.8,
+    "Sadi": 2.3,
+    "Sram": 0.0,
+    "Xel": -0.0
+   }
   }
  ],
  "sorts": [
@@ -700,6 +1480,8 @@
    "joue_par": 1,
    "classe_vue": 35,
    "base": "7 dégâts et -15 % à la cible",
+   "en_kit": 4.0,
+   "duo": "Démence",
    "type": "dégâts"
   },
   {
@@ -722,6 +1504,8 @@
    "joue_par": 14,
    "classe_vue": 20,
    "base": "-25 % dégâts et -15 % résistance",
+   "en_kit": 6.01,
+   "duo": "Rebond",
    "type": "effet"
   },
   {
@@ -744,6 +1528,8 @@
    "joue_par": 1,
    "classe_vue": 19,
    "base": "3 x 3 tours",
+   "en_kit": 4.58,
+   "duo": "Arbre",
    "type": "effet"
   },
   {
@@ -766,6 +1552,8 @@
    "joue_par": 18,
    "classe_vue": 30,
    "base": "40 PV, 16 dégâts et -2 PM par tour",
+   "en_kit": 5.34,
+   "duo": "Corbeau",
    "type": "effet"
   },
   {
@@ -788,6 +1576,8 @@
    "joue_par": 1,
    "classe_vue": 8,
    "base": "soin 10 en zone, 1,6 allié",
+   "en_kit": 4.22,
+   "duo": "Mot d'Effacement",
    "type": "effet"
   },
   {
@@ -810,6 +1600,8 @@
    "joue_par": 0,
    "classe_vue": 12,
    "base": "vole 6",
+   "en_kit": 3.41,
+   "duo": "Double",
    "type": "dégâts"
   },
   {
@@ -832,6 +1624,8 @@
    "joue_par": 1,
    "classe_vue": 35,
    "base": "5 dégâts, se renforce (réel : 7)",
+   "en_kit": 2.92,
+   "duo": "Démence",
    "type": "dégâts"
   },
   {
@@ -854,6 +1648,8 @@
    "joue_par": 23,
    "classe_vue": 27,
    "base": "16,5 dégâts réels en moyenne sur 68 coups",
+   "en_kit": 2.54,
+   "duo": "Pression",
    "type": "dégâts"
   },
   {
@@ -876,6 +1672,8 @@
    "joue_par": 0,
    "classe_vue": 8,
    "base": "soin 18 et invisible 2 tours",
+   "en_kit": 3.12,
+   "duo": "Mot Revitalisant",
    "type": "effet"
   },
   {
@@ -898,6 +1696,8 @@
    "joue_par": 0,
    "classe_vue": 8,
    "base": "soin 3 x 3 tours",
+   "en_kit": 3.67,
+   "duo": "Mot d'Effacement",
    "type": "effet"
   },
   {
@@ -920,6 +1720,8 @@
    "joue_par": 5,
    "classe_vue": 30,
    "base": "20 PV, 8 dégâts par tour",
+   "en_kit": 3.96,
+   "duo": "Corbeau",
    "type": "effet"
   },
   {
@@ -942,6 +1744,8 @@
    "joue_par": 19,
    "classe_vue": 27,
    "base": "dégâts du sort",
+   "en_kit": 2.96,
+   "duo": "Vitalité",
    "type": "dégâts"
   },
   {
@@ -964,6 +1768,8 @@
    "joue_par": 6,
    "classe_vue": 13,
    "base": "-30 % de résistance",
+   "en_kit": 3.1,
+   "duo": "Flasque Explosive",
    "type": "effet"
   },
   {
@@ -986,6 +1792,8 @@
    "joue_par": 0,
    "classe_vue": 19,
    "base": "vole 5",
+   "en_kit": 3.03,
+   "duo": "Feinte",
    "type": "dégâts"
   },
   {
@@ -1008,6 +1816,8 @@
    "joue_par": 5,
    "classe_vue": 37,
    "base": "dégâts du sort",
+   "en_kit": 2.91,
+   "duo": "Tourmente Visuelle",
    "type": "dégâts"
   },
   {
@@ -1030,6 +1840,8 @@
    "joue_par": 3,
    "classe_vue": 31,
    "base": "touche 1,9 cible en moyenne",
+   "en_kit": 2.93,
+   "duo": "Fuite du temps",
    "type": "dégâts"
   },
   {
@@ -1052,6 +1864,8 @@
    "joue_par": 3,
    "classe_vue": 13,
    "base": "touche 1,1 cible en moyenne",
+   "en_kit": 4.73,
+   "duo": "Picole",
    "type": "dégâts"
   },
   {
@@ -1074,6 +1888,8 @@
    "joue_par": 3,
    "classe_vue": 20,
    "base": "renvoie les sorts 1 tour",
+   "en_kit": 2.27,
+   "duo": "Faiblesse",
    "type": "effet"
   },
   {
@@ -1096,6 +1912,8 @@
    "joue_par": 18,
    "classe_vue": 19,
    "base": "vide les PA et PM : compté 6 PA, 15 dégâts (réel : 15)",
+   "en_kit": 2.5,
+   "duo": "Feinte",
    "type": "dégâts"
   },
   {
@@ -1118,6 +1936,8 @@
    "joue_par": 0,
    "classe_vue": 19,
    "base": "6 dégâts et 3 par PM utilisé",
+   "en_kit": 1.68,
+   "duo": "Larcin",
    "type": "dégâts"
   },
   {
@@ -1140,6 +1960,8 @@
    "joue_par": 3,
    "classe_vue": 31,
    "base": "dégâts du sort",
+   "en_kit": 2.6,
+   "duo": "Fuite du temps",
    "type": "dégâts"
   },
   {
@@ -1162,6 +1984,8 @@
    "joue_par": 8,
    "classe_vue": 12,
    "base": "9 dégâts et poussée de 3 (réel : 14)",
+   "en_kit": 0.54,
+   "duo": "Vol de vie",
    "type": "dégâts"
   },
   {
@@ -1184,6 +2008,8 @@
    "joue_par": 6,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -1206,6 +2032,8 @@
    "joue_par": 8,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -1228,6 +2056,8 @@
    "joue_par": 4,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -1250,6 +2080,8 @@
    "joue_par": 2,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -1272,6 +2104,8 @@
    "joue_par": 11,
    "classe_vue": 12,
    "base": "leurre de 70 PV",
+   "en_kit": 1.38,
+   "duo": "Vol de vie",
    "type": "effet"
   },
   {
@@ -1294,6 +2128,8 @@
    "joue_par": 10,
    "classe_vue": 23,
    "base": "16 dégâts, vole 1 PM",
+   "en_kit": 2.07,
+   "duo": "Maladresse",
    "type": "dégâts"
   },
   {
@@ -1316,6 +2152,8 @@
    "joue_par": 13,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -1338,6 +2176,8 @@
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -1360,6 +2200,8 @@
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -1382,6 +2224,8 @@
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -1404,6 +2248,8 @@
    "joue_par": 0,
    "classe_vue": 12,
    "base": "dégâts du sort",
+   "en_kit": 1.93,
+   "duo": "Double",
    "type": "dégâts"
   },
   {
@@ -1426,6 +2272,8 @@
    "joue_par": 1,
    "classe_vue": 8,
    "base": "soin sur soi, une partie se perd",
+   "en_kit": 0.48,
+   "duo": "Mot de Régénération",
    "type": "effet"
   },
   {
@@ -1448,6 +2296,8 @@
    "joue_par": 0,
    "classe_vue": 27,
    "base": "dégâts du sort",
+   "en_kit": 1.53,
+   "duo": "Vitalité",
    "type": "dégâts"
   },
   {
@@ -1470,6 +2320,8 @@
    "joue_par": 1,
    "classe_vue": 19,
    "base": "obstacle de 40 PV",
+   "en_kit": 4.34,
+   "duo": "Poison",
    "type": "effet"
   },
   {
@@ -1492,6 +2344,8 @@
    "joue_par": 1,
    "classe_vue": 30,
    "base": "15 PV, 3 dégâts par tour",
+   "en_kit": 3.33,
+   "duo": "Cri de l'Ours",
    "type": "effet"
   },
   {
@@ -1514,6 +2368,8 @@
    "joue_par": 4,
    "classe_vue": 22,
    "base": "13 dégâts, coûte 8 (5,5 relevés en plus)",
+   "en_kit": 2.01,
+   "duo": "Guigne",
    "type": "dégâts"
   },
   {
@@ -1536,6 +2392,8 @@
    "joue_par": 1,
    "classe_vue": 35,
    "base": "vole 3",
+   "en_kit": 0.79,
+   "duo": "Pied du sacrieur",
    "type": "dégâts"
   },
   {
@@ -1558,6 +2416,8 @@
    "joue_par": 8,
    "classe_vue": 23,
    "base": "dégâts du sort",
+   "en_kit": 2.01,
+   "duo": "Force de l'Âge",
    "type": "dégâts"
   },
   {
@@ -1580,6 +2440,8 @@
    "joue_par": 15,
    "classe_vue": 19,
    "base": "dégâts du sort",
+   "en_kit": 1.53,
+   "duo": "Poison",
    "type": "dégâts"
   },
   {
@@ -1602,6 +2464,8 @@
    "joue_par": 2,
    "classe_vue": 37,
    "base": "4 dégâts, -1 PA, -1 PM",
+   "en_kit": 1.31,
+   "duo": "Tourmente Visuelle",
    "type": "dégâts"
   },
   {
@@ -1624,6 +2488,8 @@
    "joue_par": 0,
    "classe_vue": 23,
    "base": "+30 % et 2 PM pour ce tour",
+   "en_kit": 0.35,
+   "duo": "Lancer de Pièces",
    "type": "effet"
   },
   {
@@ -1646,6 +2512,8 @@
    "joue_par": 14,
    "classe_vue": 19,
    "base": "8 en zone, touche aussi ton équipe ; demande une invocation",
+   "en_kit": 2.72,
+   "duo": "La Folle",
    "type": "dégâts"
   },
   {
@@ -1668,6 +2536,8 @@
    "joue_par": 8,
    "classe_vue": 19,
    "base": "12 PV, retire des PA",
+   "en_kit": 2.77,
+   "duo": "Poison",
    "type": "effet"
   },
   {
@@ -1690,6 +2560,8 @@
    "joue_par": 1,
    "classe_vue": 31,
    "base": "50 % de renvoi 2 tours",
+   "en_kit": 0.34,
+   "duo": "Poussière Temporelle",
    "type": "effet"
   },
   {
@@ -1712,6 +2584,8 @@
    "joue_par": 0,
    "classe_vue": 19,
    "base": "60 % de résistance 2 tours, faible aux zones",
+   "en_kit": 0.98,
+   "duo": "Larcin",
    "type": "effet"
   },
   {
@@ -1734,6 +2608,8 @@
    "joue_par": 2,
    "classe_vue": 27,
    "base": "+15 % à 1,5 combattant",
+   "en_kit": 1.62,
+   "duo": "Pression",
    "type": "effet"
   },
   {
@@ -1756,6 +2632,8 @@
    "joue_par": 16,
    "classe_vue": 19,
    "base": "+60 % dégâts ou résistance, 0 PA",
+   "en_kit": 1.78,
+   "duo": "Larcin",
    "type": "effet"
   },
   {
@@ -1778,6 +2656,8 @@
    "joue_par": 6,
    "classe_vue": 27,
    "base": "+25 PV et 10 % de résistance tout le combat",
+   "en_kit": 1.68,
+   "duo": "Pression",
    "type": "effet"
   },
   {
@@ -1800,6 +2680,8 @@
    "joue_par": 0,
    "classe_vue": 30,
    "base": "critique garanti des invocations",
+   "en_kit": 1.53,
+   "duo": "Craqueleur",
    "type": "effet"
   },
   {
@@ -1822,6 +2704,8 @@
    "joue_par": 0,
    "classe_vue": 22,
    "base": "dégâts du sort",
+   "en_kit": 1.38,
+   "duo": "Perception",
    "type": "dégâts"
   },
   {
@@ -1844,6 +2728,8 @@
    "joue_par": 19,
    "classe_vue": 22,
    "base": "annule un sort adverse",
+   "en_kit": 0.88,
+   "duo": "Esprit Félin",
    "type": "effet"
   },
   {
@@ -1866,6 +2752,8 @@
    "joue_par": 7,
    "classe_vue": 37,
    "base": "-1 PO à toute l'équipe adverse, 2 tours",
+   "en_kit": 0.55,
+   "duo": "Flèche Magique",
    "type": "effet"
   },
   {
@@ -1888,6 +2776,8 @@
    "joue_par": 12,
    "classe_vue": 31,
    "base": "dégâts du sort",
+   "en_kit": 0.58,
+   "duo": "Poussière Temporelle",
    "type": "dégâts"
   },
   {
@@ -1910,6 +2800,8 @@
    "joue_par": 2,
    "classe_vue": 23,
    "base": "dégâts du sort",
+   "en_kit": 1.49,
+   "duo": "Tanière des Roches",
    "type": "dégâts"
   },
   {
@@ -1932,6 +2824,8 @@
    "joue_par": 0,
    "classe_vue": 35,
    "base": "25 dégâts, coûte 8",
+   "en_kit": 0.58,
+   "duo": "Démence",
    "type": "dégâts"
   },
   {
@@ -1954,6 +2848,8 @@
    "joue_par": 28,
    "classe_vue": 35,
    "base": "7 dégâts et échange de place",
+   "en_kit": 0.62,
+   "duo": "Pied du sacrieur",
    "type": "dégâts"
   },
   {
@@ -1976,6 +2872,8 @@
    "joue_par": 0,
    "classe_vue": 27,
    "base": "touche 1,2 cible en moyenne",
+   "en_kit": 1.05,
+   "duo": "Pression",
    "type": "dégâts"
   },
   {
@@ -1998,6 +2896,8 @@
    "joue_par": 0,
    "classe_vue": 19,
    "base": "4 dégâts et recul",
+   "en_kit": 0.69,
+   "duo": "Larcin",
    "type": "dégâts"
   },
   {
@@ -2020,6 +2920,8 @@
    "joue_par": 2,
    "classe_vue": 13,
    "base": "touche 1,9 cible en moyenne",
+   "en_kit": 1.51,
+   "duo": "Coup de bambou",
    "type": "dégâts"
   },
   {
@@ -2042,6 +2944,8 @@
    "joue_par": 3,
    "classe_vue": 37,
    "base": "touche 1,2 cible en moyenne",
+   "en_kit": 1.46,
+   "duo": "Œil de Taupe",
    "type": "dégâts"
   },
   {
@@ -2064,6 +2968,8 @@
    "joue_par": 3,
    "classe_vue": 20,
    "base": "25 % eau et terre 5 tours",
+   "en_kit": 0.85,
+   "duo": "Faiblesse",
    "type": "effet"
   },
   {
@@ -2086,6 +2992,8 @@
    "joue_par": 3,
    "classe_vue": 37,
    "base": "5 dégâts, poussée de 2 (réel : 9,5 avec obstacles)",
+   "en_kit": 0.98,
+   "duo": "Tourmente Visuelle",
    "type": "dégâts"
   },
   {
@@ -2108,6 +3016,8 @@
    "joue_par": 12,
    "classe_vue": 20,
    "base": "20 % de résistance 5 tours à un allié",
+   "en_kit": 1.38,
+   "duo": "Faiblesse",
    "type": "effet"
   },
   {
@@ -2130,6 +3040,8 @@
    "joue_par": 7,
    "classe_vue": 23,
    "base": "10 dégâts et désenvoûte",
+   "en_kit": 0.45,
+   "duo": "Lancer de Pièces",
    "type": "dégâts"
   },
   {
@@ -2152,6 +3064,8 @@
    "joue_par": 1,
    "classe_vue": 20,
    "base": "un allié intouchable 1 tour",
+   "en_kit": 1.16,
+   "duo": "Faiblesse",
    "type": "effet"
   },
   {
@@ -2174,6 +3088,8 @@
    "joue_par": 2,
    "classe_vue": 19,
    "base": "26 dégâts si elle arrive au contact",
+   "en_kit": 1.86,
+   "duo": "Poison",
    "type": "effet"
   },
   {
@@ -2196,6 +3112,8 @@
    "joue_par": 0,
    "classe_vue": 35,
    "base": "seulement sous 25 % de PV : compté une fois",
+   "en_kit": 0.99,
+   "duo": "Furie",
    "type": "effet"
   },
   {
@@ -2218,6 +3136,8 @@
    "joue_par": 1,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -2240,6 +3160,8 @@
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -2262,6 +3184,8 @@
    "joue_par": 1,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -2284,6 +3208,8 @@
    "joue_par": 1,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -2306,6 +3232,8 @@
    "joue_par": 9,
    "classe_vue": 19,
    "base": "mur de 40 PV",
+   "en_kit": 1.95,
+   "duo": "Poison",
    "type": "effet"
   },
   {
@@ -2328,6 +3256,8 @@
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -2350,6 +3280,8 @@
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -2372,6 +3304,8 @@
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -2394,6 +3328,8 @@
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -2416,6 +3352,8 @@
    "joue_par": 7,
    "classe_vue": 30,
    "base": "4 PV, 4 dégâts par tour",
+   "en_kit": 2.96,
+   "duo": "Cri de l'Ours",
    "type": "effet"
   },
   {
@@ -2438,6 +3376,8 @@
    "joue_par": 2,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -2460,6 +3400,8 @@
    "joue_par": 11,
    "classe_vue": 22,
    "base": "7,5 dégâts mais soigne la cible de 2,5",
+   "en_kit": 0.99,
+   "duo": "Guigne",
    "type": "dégâts"
   },
   {
@@ -2482,6 +3424,8 @@
    "joue_par": 9,
    "classe_vue": 31,
    "base": "6 dégâts, vole 1 PA",
+   "en_kit": 0.41,
+   "duo": "Poussière Temporelle",
    "type": "dégâts"
   },
   {
@@ -2504,6 +3448,8 @@
    "joue_par": 3,
    "classe_vue": 19,
    "base": "soin 10 et immunité, mais tour passé",
+   "en_kit": 1.42,
+   "duo": "Poison",
    "type": "effet"
   },
   {
@@ -2526,6 +3472,8 @@
    "joue_par": 4,
    "classe_vue": 20,
    "base": "25 % feu et air 5 tours",
+   "en_kit": 0.54,
+   "duo": "Faiblesse",
    "type": "effet"
   },
   {
@@ -2548,6 +3496,8 @@
    "joue_par": 1,
    "classe_vue": 8,
    "base": "soin 7",
+   "en_kit": 0.52,
+   "duo": "Mot de Régénération",
    "type": "effet"
   },
   {
@@ -2570,6 +3520,8 @@
    "joue_par": 19,
    "classe_vue": 23,
    "base": "+1 PM 3 tours",
+   "en_kit": 0.11,
+   "duo": "Lancer de Pièces",
    "type": "effet"
   },
   {
@@ -2592,6 +3544,8 @@
    "joue_par": 6,
    "classe_vue": 12,
    "base": "cache une zone 3 tours",
+   "en_kit": 0.58,
+   "duo": "Vol de vie",
    "type": "effet"
   },
   {
@@ -2614,6 +3568,8 @@
    "joue_par": 4,
    "classe_vue": 13,
    "base": "touche 1,1 cible en moyenne",
+   "en_kit": 1.18,
+   "duo": "Stabilisation",
    "type": "dégâts"
   },
   {
@@ -2636,6 +3592,8 @@
    "joue_par": 0,
    "classe_vue": 8,
    "base": "désenvoûte",
+   "en_kit": 0.8,
+   "duo": "Mot de Régénération",
    "type": "effet"
   },
   {
@@ -2658,6 +3616,8 @@
    "joue_par": 20,
    "classe_vue": 30,
    "base": "dégâts du sort",
+   "en_kit": 1.6,
+   "duo": "Craqueleur",
    "type": "dégâts"
   },
   {
@@ -2680,6 +3640,8 @@
    "joue_par": 0,
    "classe_vue": 22,
    "base": "touche tout le monde",
+   "en_kit": 0.25,
+   "duo": "Esprit Félin",
    "type": "effet"
   },
   {
@@ -2702,6 +3664,8 @@
    "joue_par": 6,
    "classe_vue": 20,
    "base": "dégâts du sort",
+   "en_kit": 0.9,
+   "duo": "Faiblesse",
    "type": "dégâts"
   },
   {
@@ -2724,6 +3688,8 @@
    "joue_par": 30,
    "classe_vue": 37,
    "base": "dégâts du sort",
+   "en_kit": 0.39,
+   "duo": "Flèche Magique",
    "type": "dégâts"
   },
   {
@@ -2746,6 +3712,8 @@
    "joue_par": 1,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -2768,6 +3736,8 @@
    "joue_par": 1,
    "classe_vue": 12,
    "base": "invisible 3 tours",
+   "en_kit": 0.77,
+   "duo": "Vol de vie",
    "type": "effet"
   },
   {
@@ -2790,6 +3760,8 @@
    "joue_par": 27,
    "classe_vue": 31,
    "base": "-1 PA pour 1 PA",
+   "en_kit": 0.36,
+   "duo": "Poussière Temporelle",
    "type": "effet"
   },
   {
@@ -2812,6 +3784,8 @@
    "joue_par": 4,
    "classe_vue": 20,
    "base": "dégâts du sort",
+   "en_kit": 0.96,
+   "duo": "Faiblesse",
    "type": "dégâts"
   },
   {
@@ -2834,6 +3808,8 @@
    "joue_par": 0,
    "classe_vue": 23,
    "base": "invisible 2 tours",
+   "en_kit": 0.59,
+   "duo": "Lancer de Pièces",
    "type": "effet"
   },
   {
@@ -2856,6 +3832,8 @@
    "joue_par": 4,
    "classe_vue": 12,
    "base": "dos offert : +20 à 40 %",
+   "en_kit": 0.48,
+   "duo": "Vol de vie",
    "type": "effet"
   },
   {
@@ -2878,6 +3856,8 @@
    "joue_par": 2,
    "classe_vue": 22,
    "base": "fait passer 1,6 tour adverse contre le sien",
+   "en_kit": 0.01,
+   "duo": "Esprit Félin",
    "type": "effet"
   },
   {
@@ -2900,6 +3880,8 @@
    "joue_par": 7,
    "classe_vue": 30,
    "base": "+6 PA à l'invocation",
+   "en_kit": 0.29,
+   "duo": "Craqueleur",
    "type": "effet"
   },
   {
@@ -2922,6 +3904,8 @@
    "joue_par": 2,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -2944,6 +3928,8 @@
    "joue_par": 0,
    "classe_vue": 37,
    "base": "+1 PO en zone",
+   "en_kit": 0.0,
+   "duo": "Flèche Magique",
    "type": "effet"
   },
   {
@@ -2966,6 +3952,8 @@
    "joue_par": 7,
    "classe_vue": 8,
    "base": "+1 PA à un allié tout le combat",
+   "en_kit": 0.34,
+   "duo": "Mot de Régénération",
    "type": "effet"
   },
   {
@@ -2988,6 +3976,8 @@
    "joue_par": 6,
    "classe_vue": 35,
    "base": "soin 22 à 1,7 allié, coûte 22",
+   "en_kit": 0.0,
+   "duo": "Pied du sacrieur",
    "type": "effet"
   },
   {
@@ -3010,6 +4000,8 @@
    "joue_par": 3,
    "classe_vue": 37,
    "base": "vole 25 % de dégâts",
+   "en_kit": 0.0,
+   "duo": "Flèche Magique",
    "type": "effet"
   },
   {
@@ -3032,6 +4024,8 @@
    "joue_par": 0,
    "classe_vue": 8,
    "base": "+10 PV à 5 alliés, coûte 35",
+   "en_kit": 0.31,
+   "duo": "Mot de Régénération",
    "type": "effet"
   },
   {
@@ -3054,6 +4048,8 @@
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "dégâts"
   },
   {
@@ -3076,6 +4072,8 @@
    "joue_par": 1,
    "classe_vue": 19,
    "base": "15 en zone quand la bombe meurt",
+   "en_kit": 0.0,
+   "duo": "Larcin",
    "type": "effet"
   },
   {
@@ -3098,6 +4096,8 @@
    "joue_par": 1,
    "classe_vue": 19,
    "base": "4 dégâts, -2 PA, -1 PM en zone",
+   "en_kit": 0.0,
+   "duo": "Larcin",
    "type": "effet"
   },
   {
@@ -3120,6 +4120,8 @@
    "joue_par": 3,
    "classe_vue": 13,
    "base": "+20 % feu, permet Souffle Alcoolisé",
+   "en_kit": 4.13,
+   "duo": "Souffle Alcoolisé",
    "type": "effet"
   },
   {
@@ -3142,6 +4144,8 @@
    "joue_par": 4,
    "classe_vue": 19,
    "base": "maudit une case",
+   "en_kit": 0.43,
+   "duo": "Larcin",
    "type": "effet"
   },
   {
@@ -3164,6 +4168,8 @@
    "joue_par": 3,
    "classe_vue": 27,
    "base": "+15 % à un allié",
+   "en_kit": 1.03,
+   "duo": "Pression",
    "type": "effet"
   },
   {
@@ -3186,6 +4192,8 @@
    "joue_par": 0,
    "classe_vue": 12,
    "base": "allié invisible 2 tours",
+   "en_kit": 0.3,
+   "duo": "Vol de vie",
    "type": "effet"
   },
   {
@@ -3208,6 +4216,8 @@
    "joue_par": 2,
    "classe_vue": 22,
    "base": "+15 % critique à deux",
+   "en_kit": 0.12,
+   "duo": "Esprit Félin",
    "type": "effet"
   },
   {
@@ -3230,6 +4240,8 @@
    "joue_par": 2,
    "classe_vue": 31,
    "base": "obstacle qui renvoie les sorts",
+   "en_kit": 0.0,
+   "duo": "Poussière Temporelle",
    "type": "effet"
   },
   {
@@ -3252,6 +4264,8 @@
    "joue_par": 6,
    "classe_vue": 23,
    "base": "-1 PM",
+   "en_kit": 0.21,
+   "duo": "Fossilisation",
    "type": "effet"
   },
   {
@@ -3274,6 +4288,8 @@
    "joue_par": 0,
    "classe_vue": 13,
    "base": "stabilise",
+   "en_kit": 0.75,
+   "duo": "Flasque Explosive",
    "type": "effet"
   },
   {
@@ -3296,6 +4312,8 @@
    "joue_par": 3,
    "classe_vue": 13,
    "base": "stabilise l'équipe",
+   "en_kit": 0.53,
+   "duo": "Flasque Explosive",
    "type": "effet"
   },
   {
@@ -3318,6 +4336,8 @@
    "joue_par": 4,
    "classe_vue": 12,
    "base": "pousse de 1 (réel : 2,7 dégâts de choc)",
+   "en_kit": 0.31,
+   "duo": "Vol de vie",
    "type": "effet"
   },
   {
@@ -3340,6 +4360,8 @@
    "joue_par": 4,
    "classe_vue": 31,
    "base": "insensible aux retraits",
+   "en_kit": 0.0,
+   "duo": "Poussière Temporelle",
    "type": "effet"
   },
   {
@@ -3362,6 +4384,8 @@
    "joue_par": 15,
    "classe_vue": 31,
    "base": "téléportation, rend 2 PA",
+   "en_kit": 0.0,
+   "duo": "Poussière Temporelle",
    "type": "effet"
   },
   {
@@ -3384,6 +4408,8 @@
    "joue_par": 4,
    "classe_vue": 37,
    "base": "4 dégâts et immobilise",
+   "en_kit": 0.0,
+   "duo": "Flèche Magique",
    "type": "dégâts"
   },
   {
@@ -3406,6 +4432,8 @@
    "joue_par": 1,
    "classe_vue": 22,
    "base": "touche tout le monde, 2 par PA",
+   "en_kit": 0.2,
+   "duo": "Esprit Félin",
    "type": "effet"
   },
   {
@@ -3428,6 +4456,8 @@
    "joue_par": 1,
    "classe_vue": 19,
    "base": "une bombe de plus",
+   "en_kit": 0.2,
+   "duo": "Larcin",
    "type": "effet"
   },
   {
@@ -3450,6 +4480,8 @@
    "joue_par": 0,
    "classe_vue": 30,
    "base": "protège l'invocation",
+   "en_kit": 0.64,
+   "duo": "Craqueleur",
    "type": "effet"
   },
   {
@@ -3472,6 +4504,8 @@
    "joue_par": 25,
    "classe_vue": 27,
    "base": "mobilité",
+   "en_kit": 0.74,
+   "duo": "Pression",
    "type": "effet"
   },
   {
@@ -3494,6 +4528,8 @@
    "joue_par": 6,
    "classe_vue": 20,
    "base": "tempo",
+   "en_kit": 0.11,
+   "duo": "Faiblesse",
    "type": "effet"
   },
   {
@@ -3516,6 +4552,8 @@
    "joue_par": 2,
    "classe_vue": 30,
    "base": "une invocation de plus",
+   "en_kit": 0.19,
+   "duo": "Craqueleur",
    "type": "effet"
   },
   {
@@ -3538,6 +4576,8 @@
    "joue_par": 3,
    "classe_vue": 19,
    "base": "une invocation de plus",
+   "en_kit": 0.17,
+   "duo": "Poison",
    "type": "effet"
   },
   {
@@ -3560,6 +4600,8 @@
    "joue_par": 11,
    "classe_vue": 20,
    "base": "mobilité",
+   "en_kit": 0.07,
+   "duo": "Faiblesse",
    "type": "effet"
   },
   {
@@ -3582,6 +4624,8 @@
    "joue_par": 0,
    "classe_vue": 22,
    "base": "PO, révèle",
+   "en_kit": 0.25,
+   "duo": "Esprit Félin",
    "type": "effet"
   },
   {
@@ -3604,6 +4648,8 @@
    "joue_par": 6,
    "classe_vue": 13,
    "base": "lance un allié",
+   "en_kit": 0.74,
+   "duo": "Karcham",
    "type": "effet"
   },
   {
@@ -3626,6 +4672,8 @@
    "joue_par": 0,
    "classe_vue": 35,
    "base": "protège un allié, sans gain de PV total",
+   "en_kit": 0.0,
+   "duo": "Pied du sacrieur",
    "type": "effet"
   },
   {
@@ -3648,6 +4696,8 @@
    "joue_par": 3,
    "classe_vue": 23,
    "base": "touche aussi ton équipe",
+   "en_kit": 0.0,
+   "duo": "Lancer de Pièces",
    "type": "effet"
   },
   {
@@ -3670,6 +4720,8 @@
    "joue_par": 28,
    "classe_vue": 35,
    "base": "échange de place",
+   "en_kit": 0.0,
+   "duo": "Pied du sacrieur",
    "type": "effet"
   },
   {
@@ -3692,6 +4744,8 @@
    "joue_par": 1,
    "classe_vue": 12,
    "base": "80 dégâts si on marche dessus, estimé 1 fois sur 5",
+   "en_kit": 0.0,
+   "duo": "Vol de vie",
    "type": "effet"
   },
   {
@@ -3714,6 +4768,8 @@
    "joue_par": 0,
    "classe_vue": 27,
    "base": "touche 1,8 cible en moyenne",
+   "en_kit": 0.0,
+   "duo": "Pression",
    "type": "dégâts"
   },
   {
@@ -3736,6 +4792,8 @@
    "joue_par": 33,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "effet"
   },
   {
@@ -3758,6 +4816,8 @@
    "joue_par": 0,
    "classe_vue": 13,
    "base": "demande de porter un adversaire",
+   "en_kit": 0.0,
+   "duo": "Karcham",
    "type": "effet"
   },
   {
@@ -3780,6 +4840,8 @@
    "joue_par": 3,
    "classe_vue": 31,
    "base": "+2 PA à un allié",
+   "en_kit": 0.0,
+   "duo": "Poussière Temporelle",
    "type": "effet"
   },
   {
@@ -3802,6 +4864,8 @@
    "joue_par": 0,
    "classe_vue": 37,
    "base": "-1 PO",
+   "en_kit": 0.0,
+   "duo": "Flèche Magique",
    "type": "effet"
   },
   {
@@ -3824,6 +4888,8 @@
    "joue_par": 0,
    "classe_vue": 19,
    "base": "seulement sur les invocations",
+   "en_kit": 0.0,
+   "duo": "La Folle",
    "type": "effet"
   },
   {
@@ -3846,6 +4912,8 @@
    "joue_par": 7,
    "classe_vue": 13,
    "base": "porte",
+   "en_kit": 0.0,
+   "duo": "Flasque Explosive",
    "type": "effet"
   },
   {
@@ -3868,6 +4936,8 @@
    "joue_par": 0,
    "classe_vue": 30,
    "base": "15 dégâts, seulement sur une invocation : il y en a une en face 44 % des tours",
+   "en_kit": 0.0,
+   "duo": "Craqueleur",
    "type": "effet"
   },
   {
@@ -3890,6 +4960,8 @@
    "joue_par": 5,
    "classe_vue": 22,
    "base": "mobilité",
+   "en_kit": 0.0,
+   "duo": "Esprit Félin",
    "type": "effet"
   },
   {
@@ -3912,6 +4984,8 @@
    "joue_par": 20,
    "classe_vue": 35,
    "base": "attire de 3",
+   "en_kit": 0.0,
+   "duo": "Pied du sacrieur",
    "type": "effet"
   },
   {
@@ -3934,6 +5008,8 @@
    "joue_par": 2,
    "classe_vue": 23,
    "base": "immobilise mais soigne de 30",
+   "en_kit": 0.0,
+   "duo": "Lancer de Pièces",
    "type": "effet"
   },
   {
@@ -3956,6 +5032,8 @@
    "joue_par": 0,
    "classe_vue": 27,
    "base": "+25 % pour 5 PV perdus",
+   "en_kit": 0.0,
+   "duo": "Pression",
    "type": "effet"
   },
   {
@@ -3978,6 +5056,8 @@
    "joue_par": 1,
    "classe_vue": 8,
    "base": "soigne aussi les adversaires",
+   "en_kit": 0.0,
+   "duo": "Mot de Régénération",
    "type": "effet"
   },
   {
@@ -4000,6 +5080,8 @@
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "effet"
   },
   {
@@ -4022,6 +5104,8 @@
    "joue_par": 0,
    "classe_vue": 301,
    "base": "dégâts de l'arme",
+   "en_kit": null,
+   "duo": null,
    "type": "effet"
   },
   {
@@ -4044,53 +5128,33 @@
    "joue_par": 4,
    "classe_vue": 8,
    "base": "soin 10, le lanceur perd 9",
+   "en_kit": 0.0,
+   "duo": "Mot de Régénération",
    "type": "effet"
   }
  ],
  "equipes": [
   {
-   "nom": "Cinq combattants",
-   "score": 153.6,
-   "lien": "https://snoog43.github.io/kametrie/#e=Cinq%20combattants;Sacri:26::;Osa:110:163.113:;Iop:4:118:;Osa:143:163.113.118:;Iop:4.164:163.105.113:",
+   "nom": "La meute et les lames",
+   "idee": "Deux Osamodas remplissent le terrain d'invocations pendant que deux Iops tapent au contact. Le Crâ finit les blessés de loin.",
+   "score": 151.3,
+   "chance": 0.659,
+   "fourchette": [
+    0.28,
+    0.938
+   ],
+   "lien": "https://snoog43.github.io/kametrie/#e=La%20meute%20et%20les%20lames;Osa:61.143:163.114.118:;Iop:4.164:163.105.114:;Osa:110:163.114:;Iop:4:93.114:;Cra:16:114:",
    "combattants": [
     {
-     "classe": "Sacrieur",
-     "prix": 800,
-     "sorts": [
-      "Assaut"
-     ],
-     "objets": []
-    },
-    {
      "classe": "Osamodas",
-     "prix": 1200,
+     "prix": 1650,
      "sorts": [
-      "Bouftou"
-     ],
-     "objets": [
-      "Kwoko",
-      "Champo"
-     ]
-    },
-    {
-     "classe": "Iop",
-     "prix": 1100,
-     "sorts": [
-      "Pression"
-     ],
-     "objets": [
-      "Dofus Émeraude"
-     ]
-    },
-    {
-     "classe": "Osamodas",
-     "prix": 1550,
-     "sorts": [
+      "Corbeau",
       "Craqueleur"
      ],
      "objets": [
       "Kwoko",
-      "Champo",
+      "Clint",
       "Dofus Émeraude"
      ]
     },
@@ -4104,54 +5168,18 @@
      "objets": [
       "Kwoko",
       "Abracapa",
-      "Champo"
-     ]
-    }
-   ]
-  },
-  {
-   "nom": "Quatre blindés",
-   "score": 155.3,
-   "lien": "https://snoog43.github.io/kametrie/#e=Quatre%20blind%C3%A9s;Osa:61.143:163.130.113.118:;Iop:4:163.105.113:;Iop:4.7:163.105.113.118:;Osa:110:163.113:",
-   "combattants": [
-    {
-     "classe": "Osamodas",
-     "prix": 1850,
-     "sorts": [
-      "Corbeau",
-      "Craqueleur"
-     ],
-     "objets": [
-      "Kwoko",
-      "Craquelocape",
-      "Champo",
-      "Dofus Émeraude"
+      "Clint"
      ]
     },
     {
      "classe": "Iop",
-     "prix": 1200,
+     "prix": 950,
      "sorts": [
       "Pression"
      ],
      "objets": [
-      "Kwoko",
-      "Abracapa",
-      "Champo"
-     ]
-    },
-    {
-     "classe": "Iop",
-     "prix": 1750,
-     "sorts": [
-      "Pression",
-      "Vitalité"
-     ],
-     "objets": [
-      "Kwoko",
-      "Abracapa",
-      "Champo",
-      "Dofus Émeraude"
+      "Bwak d'Air",
+      "Clint"
      ]
     },
     {
@@ -4162,16 +5190,122 @@
      ],
      "objets": [
       "Kwoko",
-      "Champo"
+      "Clint"
+     ]
+    },
+    {
+     "classe": "Crâ",
+     "prix": 850,
+     "sorts": [
+      "Flèche Magique"
+     ],
+     "objets": [
+      "Clint"
      ]
     }
    ]
   },
   {
-   "nom": "Cinq classes différentes",
-   "score": 148.7,
-   "lien": "https://snoog43.github.io/kametrie/#e=Cinq%20classes%20diff%C3%A9rentes;Roub:443.452:163.113:;Sacri:26::;Sram:69:113:;Osa:61.143:163.130.113.118:;Iop:4:163.113:",
+   "nom": "La vague à six",
+   "idee": "Six combattants bon marché autour d'un gros Osamodas : plus de tours de jeu que l'adversaire et plus de cibles à abattre.",
+   "score": 149.8,
+   "chance": 0.656,
+   "fourchette": [
+    0.284,
+    0.934
+   ],
+   "lien": "https://snoog43.github.io/kametrie/#e=La%20vague%20%C3%A0%20six;Osa:143:163.114.118:;Iop:4:93.114:;Iop:4:114:;Roub:443:114:;Cra:16:114:;Cra:16:114:",
    "combattants": [
+    {
+     "classe": "Iop",
+     "prix": 900,
+     "sorts": [
+      "Pression"
+     ],
+     "objets": [
+      "Clint"
+     ]
+    },
+    {
+     "classe": "Crâ",
+     "prix": 850,
+     "sorts": [
+      "Flèche Magique"
+     ],
+     "objets": [
+      "Clint"
+     ]
+    },
+    {
+     "classe": "Roublard",
+     "prix": 900,
+     "sorts": [
+      "Pulsar"
+     ],
+     "objets": [
+      "Clint"
+     ]
+    },
+    {
+     "classe": "Crâ",
+     "prix": 850,
+     "sorts": [
+      "Flèche Magique"
+     ],
+     "objets": [
+      "Clint"
+     ]
+    },
+    {
+     "classe": "Osamodas",
+     "prix": 1550,
+     "sorts": [
+      "Craqueleur"
+     ],
+     "objets": [
+      "Kwoko",
+      "Clint",
+      "Dofus Émeraude"
+     ]
+    },
+    {
+     "classe": "Iop",
+     "prix": 950,
+     "sorts": [
+      "Pression"
+     ],
+     "objets": [
+      "Bwak d'Air",
+      "Clint"
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Les quatre piliers",
+   "idee": "Quatre classes différentes, très solides. Deux encaissent, le Roublard et le Crâ frappent à distance.",
+   "score": 148.7,
+   "chance": 0.654,
+   "fourchette": [
+    0.287,
+    0.931
+   ],
+   "lien": "https://snoog43.github.io/kametrie/#e=Les%20quatre%20piliers;Iop:4.7.164:163.114.118:;Osa:61.143:163.130.114.118:;Roub:443.452:163.114:;Cra:16:163:",
+   "combattants": [
+    {
+     "classe": "Iop",
+     "prix": 1850,
+     "sorts": [
+      "Pression",
+      "Vitalité",
+      "Couper"
+     ],
+     "objets": [
+      "Kwoko",
+      "Clint",
+      "Dofus Émeraude"
+     ]
+    },
     {
      "classe": "Roublard",
      "prix": 1300,
@@ -4181,25 +5315,7 @@
      ],
      "objets": [
       "Kwoko",
-      "Champo"
-     ]
-    },
-    {
-     "classe": "Sacrieur",
-     "prix": 800,
-     "sorts": [
-      "Assaut"
-     ],
-     "objets": []
-    },
-    {
-     "classe": "Sram",
-     "prix": 900,
-     "sorts": [
-      "Double"
-     ],
-     "objets": [
-      "Champo"
+      "Clint"
      ]
     },
     {
@@ -4212,19 +5328,18 @@
      "objets": [
       "Kwoko",
       "Craquelocape",
-      "Champo",
+      "Clint",
       "Dofus Émeraude"
      ]
     },
     {
-     "classe": "Iop",
-     "prix": 1150,
+     "classe": "Crâ",
+     "prix": 1000,
      "sorts": [
-      "Pression"
+      "Flèche Magique"
      ],
      "objets": [
-      "Kwoko",
-      "Champo"
+      "Kwoko"
      ]
     }
    ]
