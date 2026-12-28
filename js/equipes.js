@@ -1,53 +1,55 @@
 // Équipes proposées. Le code est le même que celui des liens de partage.
 window.EQUIPES=[
  {
-  "nom": "L'équipe du n° 2",
-  "idee": "Le Sacrieur place, le Pandawa affaiblit les résistances, le Roublard frappe et le Crâ réduit la portée adverse.",
-  "code": "L%27%C3%A9quipe%20du%20n%C2%B0%202;Sacri:28.26.27:166.106.114:;Panda:408.129.179:165.106:;Osa:143.61:40.88:;Roub:452.443:40:;Cra:16.20.171:166:",
-  "rang": 2,
-  "bilan": [
-   18,
-   2
+  "nom": "Les deux Pandawas",
+  "idee": "Un Pandawa affaiblit les ennemis, l'autre les touche en groupe avec Flasque Explosive.",
+  "code": "Les%20deux%20Pandawas;Panda:129.408.179:106:;Panda:407.128.131:163.125.118.103:;Roub:443:118:;Eca:15.134:21.114.94:",
+  "wr": [
+   71
   ],
+  "top": 1,
   "notes": [
-   "Comment jouer : le Sacrieur attire une cible de 3 cases avec Attirance, ou échange sa place avec un allié avec Transposition.",
-   "Le Pandawa lance Coup de bambou (−30 % de résistance) sur la cible que tout le monde vise. Le Roublard la frappe avec Pulsar, sans bouger avant : il compte les PA et PM restants.",
-   "L'Osamodas pose le Craqueleur pour bloquer un passage. Le Crâ réduit la portée de tous les ennemis avec Tourmente Visuelle.",
-   "Bilan du joueur : 18 victoires, 2 défaites. Bilan relevé le 27 décembre 2026 dans le classement Élite. C'est celui du joueur, pas forcément de cette équipe seule."
+   "Comment jouer : Picole au premier tour avec le Pandawa qui a la Flasque. L'autre lance Coup de bambou (−30 % de résistance) sur la cible que tout le monde vise.",
+   "Lance Flasque Explosive dès que deux ennemis sont proches : 7 dégâts feu en zone, de 1 à 4 cases, pour 4 PA. Garde tes persos hors de la zone, elle les blesse aussi.",
+   "Pulsar se lance de 1 à 5 cases, sans bouger avant : il compte les PA et PM restants. L'Écaflip gêne l'ennemi le plus dangereux avec Guigne, de 1 à 7 cases.",
+   "À craindre : les équipes à deux Iops. L'estimation tombe à 58 % contre elles.",
+   "Estimation : 71 % de victoires contre 116 vraies équipes. L'équipe du n° 2 du ladder obtient 62 % avec le même calcul.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
   ]
  },
  {
-  "nom": "L'équipe du n° 1",
-  "idee": "Le Sacrieur place les cibles, le Roublard frappe, le Xélor et l'Écaflip gênent l'adversaire.",
-  "code": "L%27%C3%A9quipe%20du%20n%C2%B0%201;Sacri:28.26.27.176:92.106.114:;Osa:143.61:40.89:;Roub:452.443:40.164:;Eca:160.15:21.114:;Xel:43.42:110:",
-  "rang": 1,
-  "bilan": [
-   66,
-   15
+  "nom": "La flasque et les deux Roublards",
+  "idee": "Un Pandawa très équipé tient la ligne et lance Flasque Explosive, deux Roublards finissent les blessés.",
+  "code": "La%20flasque%20et%20les%20deux%20Roublards;Roub:443.449:108:;Panda:407.128.179:125.106.22.163.118:;Roub:443.452:93.118.40.114.104:;Eca:134.15::",
+  "wr": [
+   71
   ],
+  "top": 2,
   "notes": [
-   "Comment jouer : le Sacrieur attire une cible de 3 cases avec Attirance, puis le Roublard la frappe avec Pulsar, sans bouger avant : il compte les PA et PM restants.",
-   "L'Osamodas pose le Craqueleur pour bloquer un passage. Le Xélor retire 1 PA par Ralentissement, qui ne coûte que 1 PA.",
-   "L'Écaflip gêne un ennemi avec Guigne et pétrifie autour de lui avec Fascination. Attention à tes alliés à côté de lui.",
-   "Bilan du joueur : 66 victoires, 15 défaites. Bilan relevé le 27 décembre 2026 dans le classement Élite. C'est celui du joueur, pas forcément de cette équipe seule."
+   "Comment jouer : Picole au premier tour, puis avance le Pandawa. C'est lui qui porte l'équipe.",
+   "Lance Flasque Explosive dès que deux ennemis sont proches : 7 dégâts feu en zone, de 1 à 4 cases, pour 4 PA. Garde tes persos hors de la zone, elle les blesse aussi.",
+   "Pulsar se lance de 1 à 5 cases, sans bouger avant : il compte les PA et PM restants. L'Écaflip n'a aucun objet : garde-le loin derrière, il gêne l'ennemi le plus dangereux avec Guigne, de 1 à 7 cases.",
+   "À craindre : les équipes à deux Iops. L'estimation tombe à 54 % contre elles.",
+   "Estimation : 71 % de victoires contre 116 vraies équipes. L'équipe du n° 2 du ladder obtient 62 % avec le même calcul.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
   ]
  },
  {
-  "nom": "L'équipe du n° 4",
-  "idee": "Six combattants avec presque aucun objet : tout le budget passe dans le nombre et les sorts.",
-  "code": "L%27%C3%A9quipe%20du%20n%C2%B0%204;Sacri:26.28::;Xel:43.42.157::;Cra:16.171::;Feca:31.139:106:;Eni:22.23::;Enu:40:166:",
-  "rang": 4,
-  "bilan": [
-   34,
-   6
+  "nom": "La flasque et le Sadida",
+  "idee": "Le Pandawa frappe en groupe avec Flasque Explosive, le Sadida empoisonne.",
+  "code": "La%20flasque%20et%20le%20Sadida;Panda:407.128:125.106.22.163.118:;Sadi:109.83.173:40.112:;Roub:443:40.118:;Eca:11.15.134:94.114:",
+  "wr": [
+   68
   ],
+  "top": 3,
   "notes": [
-   "Comment jouer : le Xélor retire 1 PA par Ralentissement, qui ne coûte que 1 PA, et frappe avec Aiguille. Le Crâ tire de 2 à 5 cases avec Flèche Magique.",
-   "L'Eniripsa soigne avec Mot Soignant et donne 1 PA durable à un allié avec Mot Stimulant, une fois par combat.",
-   "La Féca frappe sans ligne de vue avec Attaque Nuageuse, et Trêve protège tout le monde, ennemis compris.",
-   "Équipe relevée dans un combat filmé le 26 décembre 2026. Ce joueur en utilise plusieurs.",
-   "Bilan du joueur : 34 victoires, 6 défaites. Bilan relevé le 27 décembre 2026 dans le classement Élite. C'est celui du joueur, pas forcément de cette équipe seule."
+   "Comment jouer : Picole au premier tour, puis avance le Pandawa. Le Sadida pose Poison sur plusieurs ennemis.",
+   "Lance Flasque Explosive dès que deux ennemis sont proches : 7 dégâts feu en zone, de 1 à 4 cases, pour 4 PA. Garde tes persos hors de la zone, elle les blesse aussi.",
+   "Pulsar se lance de 1 à 5 cases, sans bouger avant : il compte les PA et PM restants. L'Écaflip gêne l'ennemi le plus dangereux avec Guigne, de 1 à 7 cases.",
+   "À craindre : les équipes à deux Iops. L'estimation tombe à 57 % contre elles.",
+   "Estimation : 68 % de victoires contre 116 vraies équipes. L'équipe du n° 2 du ladder obtient 62 % avec le même calcul.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
   ]
  }
 ];
-window.EQUIPES_INFO="Les bilans sont ceux des joueurs, relevés le 27 décembre 2026 dans le classement Élite. Ils ont pu jouer plusieurs équipes, et leur niveau compte beaucoup.";
+window.EQUIPES_INFO="Trouvées après environ 7 millions de combats simulés contre 116 vraies équipes. Chaque perso a les sorts d'un vrai joueur, à un sort près. Les winrates sont des estimations prudentes : sur 49 vrais combats, le simulateur a trouvé le bon gagnant 31 fois. Les trois équipes sont trop proches pour être départagées.";
