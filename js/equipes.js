@@ -1,104 +1,64 @@
 // Équipes proposées. Le code est le même que celui des liens de partage.
 window.EQUIPES=[
  {
-  "nom": "La flasque et les tireurs",
-  "idee": "Un Pandawa baisse la résistance de la cible et brûle les groupes, cinq tireurs finissent le travail.",
-  "code": "La%20flasque%20et%20les%20tireurs;Panda:407.408.128:163.114:;Feca:137::;Cra:3::;Cra:3.171::;Roub:443:163:;Roub:443::",
+  "nom": "Les tireurs et l'horloge",
+  "idee": "Un Pandawa affaiblit la cible, cinq petits combattants tirent dessus de loin.",
+  "code": "Les%20tireurs%20et%20l%27horloge;Panda:407.408.128:163.114:;Xel:44::;Cra:3:105:;Cra:3.171::;Roub:443:163:;Roub:443::",
   "wr": [
-   80.9,
-   69.7,
-   59.1,
-   65.6,
-   90.3
+   77.6,
+   66.5,
+   59.8,
+   61.4,
+   87.8
   ],
   "notes": [
-   "Comment jouer : Picole au premier tour. Ensuite Coup de bambou (−30 % de résistance) sur la cible que tout le monde vise, ou Flasque Explosive sur un groupe.",
-   "À craindre : personne ne tient vraiment la ligne. Les équipes à deux Iops sont ses pires affiches.",
-   "Estimation : 81 % de victoires contre 114 équipes variées (entre 66 et 90 %), 70 % contre les 20 plus dures.",
+   "Comment jouer : Picole au premier tour. Ensuite Coup de bambou sur la cible, puis les cinq tireurs la visent ensemble. Flasque Explosive si les ennemis sont groupés.",
+   "Les distances : Horloge de 2 à 7 cases, Flèche Chercheuse de 5 à 8 cases, Pulsar de 1 à 5 cases et sans bouger avant.",
+   "À craindre : les équipes à deux Iops et celles à deux Pandawas. Un seul combattant tient la ligne et les tireurs sont fragiles.",
+   "Estimation : 78 % de victoires contre 116 équipes variées (entre 61 et 88 %), 67 % contre les 20 plus dures.",
    "Équipe jamais jouée telle quelle : à tester en jeu."
   ],
   "top": 1
  },
  {
-  "nom": "Le tir groupé",
-  "idee": "Un Iop en première ligne et cinq petits combattants qui tirent de loin sur la même cible.",
-  "code": "Le%20tir%20group%C3%A9;Iop:6.164.4.7:163.113:;Feca:137:91:;Cra:3.171::;Cra:3::;Roub:443::;Roub:443::",
+  "nom": "Le poison et la flasque",
+  "idee": "Un Sadida et un Pandawa très résistants tiennent la ligne, deux Crâs et un Roublard finissent les blessés.",
+  "code": "Le%20poison%20et%20la%20flasque;Sadi:75.173:163.118.113:;Panda:408.128.407:163.118.113:;Cra:3::;Cra:3.171::;Roub:443:114:",
   "wr": [
-   79.5,
-   67.8,
-   58.6,
-   64.7,
-   89
+   76.7,
+   67,
+   57.7,
+   61,
+   87
   ],
   "notes": [
-   "Comment jouer : Vitalité au premier tour, puis l'Iop avance avec Bond, Couper et Pression. Les cinq autres visent la même cible. Pulsar se lance en premier et sans bouger : il compte les PA et PM restants.",
-   "Les distances : Flèche Chercheuse tire de 5 à 8 cases, Bulle à exactement 5 cases, Pulsar de 1 à 5 cases.",
-   "Les trois premières équipes sont à égalité, à la marge d'erreur près.",
-   "À craindre : les équipes à deux Iops. Ils arrivent vite au contact, les tireurs sont fragiles et les Crâs ne tirent pas de près.",
-   "Estimation : 80 % de victoires contre 114 équipes variées (entre 65 et 89 %), 68 % contre les 20 plus dures.",
+   "Comment jouer : Picole au premier tour. Ensuite Coup de bambou sur la cible que tout le monde vise, ou Flasque Explosive sur un groupe. Le Sadida pose Poison sur plusieurs ennemis, puis joue Ronce.",
+   "Les distances : Flèche Chercheuse tire de 5 à 8 cases, donc garde les Crâs loin derrière. Pulsar se lance de 1 à 5 cases, sans bouger avant.",
+   "À craindre : deux Iops et un Roublard, ou deux Iops et deux Crâs. Ils arrivent vite sur les Crâs, qui ne tirent pas de près.",
+   "Estimation : 77 % de victoires contre 116 équipes variées (entre 61 et 87 %), 67 % contre les 20 plus dures.",
    "Équipe jamais jouée telle quelle : à tester en jeu."
   ],
   "top": 2
  },
  {
-  "nom": "L'Iop et la flasque",
-  "idee": "Cinq combattants : un Iop et un Pandawa bien équipés devant, deux Crâs et un Roublard qui tirent.",
-  "code": "L'Iop%20et%20la%20flasque;Iop:6.164.4.7:163.113:;Panda:408.128.407:163.114.118:;Cra:3::;Cra:3::;Roub:443:114:",
+  "nom": "La flasque et l'horloge",
+  "idee": "Un Sadida et un Pandawa solides devant, un Xélor et deux Roublards qui frappent de loin.",
+  "code": "La%20flasque%20et%20l%27horloge;Sadi:75.173:114.118.131:;Panda:408.128:118.132:;Xel:44::;Roub:443:114:;Roub:443:118:",
   "wr": [
-   78.7,
-   68,
-   61.5,
-   64.2,
-   88.4
+   75.9,
+   66.1,
+   59.5,
+   60.6,
+   86.2
   ],
   "notes": [
-   "Comment jouer : Vitalité et Picole au premier tour. Le Pandawa lance Coup de bambou sur la cible, puis l'Iop et les tireurs la finissent. Flasque Explosive si les ennemis sont groupés.",
-   "L'Iop garde Bond pour rattraper une cible qui recule, pas pour avancer dans le vide.",
-   "À craindre : si l'ennemi se colle aux Crâs, ils ne tirent plus. Les équipes à deux Iops sont ses pires affiches.",
-   "Estimation : 79 % de victoires contre 114 équipes variées (entre 64 et 88 %), 68 % contre les 20 plus dures.",
+   "Comment jouer : le Pandawa lance Coup de bambou (−30 % de résistance) sur la cible que tout le monde vise, ou Flasque Explosive sur un groupe. Le Sadida empoisonne plusieurs ennemis, puis joue Ronce.",
+   "Le Xélor lance Horloge, de 2 à 7 cases : 21 dégâts eau, mais elle coûte ses 6 PA. Les Roublards ouvrent avec Pulsar sans bouger : il compte les PA et PM restants.",
+   "À craindre : les équipes à deux Iops, et Féca, Sram, Eniripsa, Crâ.",
+   "Estimation : 76 % de victoires contre 116 équipes variées (entre 61 et 86 %), 66 % contre les 20 plus dures.",
    "Équipe jamais jouée telle quelle : à tester en jeu."
   ],
   "top": 3
- },
- {
-  "nom": "Les quatre costauds",
-  "idee": "Quatre combattants bien équipés : deux Sadidas qui empoisonnent, un Iop au contact et un Roublard.",
-  "code": "Les%20quatre%20costauds;Sadi:75.173:163.113.130:;Sadi:75.173:163.114.118:;Roub:443:118:;Iop:6.164.4.7:113.118.105:",
-  "wr": [
-   76.5,
-   66.3,
-   58,
-   62.8,
-   86.3
-  ],
-  "notes": [
-   "Comment jouer : les Sadidas posent chaque Poison sur une cible différente, puis utilisent Ronce. L'Iop fonce, le Roublard ouvre avec Pulsar sans bouger.",
-   "C'est la plus simple à jouer : seulement quatre tours à gérer.",
-   "À craindre : à quatre, perdre un combattant pèse très lourd. Le poison s'arrête si le Sadida meurt. Les équipes avec deux Xélors, un Pandawa et un Sacrieur lui posent le plus de problèmes.",
-   "Estimation : 77 % de victoires contre 114 équipes variées (entre 63 et 86 %), 66 % contre les 20 plus dures.",
-   "Équipe jamais jouée telle quelle : à tester en jeu."
-  ],
-  "top": 4
- },
- {
-  "nom": "Sans Crâ ni Roublard",
-  "idee": "Pandawa, Sadida, Féca et Iop : une équipe de courte portée, loin des tireurs habituels.",
-  "code": "Sans%20Cr%C3%A2%20ni%20Roublard;Panda:407.131.179:163.113:;Sadi:75.173:163.113.130:;Feca:137:112.165:;Iop:6.164.4.7:163.113.118.105:",
-  "wr": [
-   75.4,
-   64.7,
-   56,
-   62.2,
-   85.2
-  ],
-  "notes": [
-   "Comment jouer : Picole au premier tour, puis Souffle Alcoolisé. Le Sadida empoisonne plusieurs cibles. L'Iop et le Pandawa attaquent la même cible.",
-   "C'est la moins forte des cinq dans le simulateur, mais aussi celle qui dépend le moins des petits tireurs pas chers, qu'il avantage sans doute.",
-   "À craindre : les équipes à deux Iops, surtout avec deux Crâs qui tirent de loin.",
-   "Estimation : 75 % de victoires contre 114 équipes variées (entre 62 et 85 %), 65 % contre les 20 plus dures.",
-   "Équipe jamais jouée telle quelle : à tester en jeu."
-  ],
-  "top": 5
  }
 ];
-window.EQUIPES_INFO="Choisies après plus de 25 millions de combats simulés. Le simulateur est trop sûr de lui, donc ses winrates sont corrigés d'après 46 vrais combats, où il a trouvé le bon gagnant 32 fois. Ils restent des estimations.";
+window.EQUIPES_INFO="Choisies après plus de 14 millions de combats simulés. Le simulateur est trop sûr de lui, donc ses winrates sont corrigés d'après 49 vrais combats, où il a trouvé le bon gagnant 31 fois. Ils restent des estimations, et les trois équipes sont trop proches pour être vraiment départagées.";
