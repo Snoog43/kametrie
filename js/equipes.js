@@ -1,64 +1,53 @@
 // Équipes proposées. Le code est le même que celui des liens de partage.
 window.EQUIPES=[
  {
-  "nom": "Les tireurs et l'horloge",
-  "idee": "Un Pandawa affaiblit la cible, cinq petits combattants tirent dessus de loin.",
-  "code": "Les%20tireurs%20et%20l%27horloge;Panda:407.408.128:163.114:;Xel:44::;Cra:3:105:;Cra:3.171::;Roub:443:163:;Roub:443::",
-  "wr": [
-   77.6,
-   66.5,
-   59.8,
-   61.4,
-   87.8
+  "nom": "L'équipe du n° 2",
+  "idee": "Le Sacrieur place, le Pandawa affaiblit les résistances, le Roublard frappe et le Crâ réduit la portée adverse.",
+  "code": "L%27%C3%A9quipe%20du%20n%C2%B0%202;Sacri:28.26.27:166.106.114:;Panda:408.129.179:165.106:;Osa:143.61:40.88:;Roub:452.443:40:;Cra:16.20.171:166:",
+  "rang": 2,
+  "bilan": [
+   18,
+   2
   ],
   "notes": [
-   "Comment jouer : Picole au premier tour. Ensuite Coup de bambou sur la cible, puis les cinq tireurs la visent ensemble. Flasque Explosive si les ennemis sont groupés.",
-   "Les distances : Horloge de 2 à 7 cases, Flèche Chercheuse de 5 à 8 cases, Pulsar de 1 à 5 cases et sans bouger avant.",
-   "À craindre : les équipes à deux Iops et celles à deux Pandawas. Un seul combattant tient la ligne et les tireurs sont fragiles.",
-   "Estimation : 78 % de victoires contre 116 équipes variées (entre 61 et 88 %), 67 % contre les 20 plus dures.",
-   "Équipe jamais jouée telle quelle : à tester en jeu."
-  ],
-  "top": 1
+   "Comment jouer : le Sacrieur attire une cible de 3 cases avec Attirance, ou échange sa place avec un allié avec Transposition.",
+   "Le Pandawa lance Coup de bambou (−30 % de résistance) sur la cible que tout le monde vise. Le Roublard la frappe avec Pulsar, sans bouger avant : il compte les PA et PM restants.",
+   "L'Osamodas pose le Craqueleur pour bloquer un passage. Le Crâ réduit la portée de tous les ennemis avec Tourmente Visuelle.",
+   "Bilan du joueur : 18 victoires, 2 défaites. Bilan relevé le 27 décembre 2026 dans le classement Élite. C'est celui du joueur, pas forcément de cette équipe seule."
+  ]
  },
  {
-  "nom": "Le poison et la flasque",
-  "idee": "Un Sadida et un Pandawa très résistants tiennent la ligne, deux Crâs et un Roublard finissent les blessés.",
-  "code": "Le%20poison%20et%20la%20flasque;Sadi:75.173:163.118.113:;Panda:408.128.407:163.118.113:;Cra:3::;Cra:3.171::;Roub:443:114:",
-  "wr": [
-   76.7,
-   67,
-   57.7,
-   61,
-   87
+  "nom": "L'équipe du n° 1",
+  "idee": "Le Sacrieur place les cibles, le Roublard frappe, le Xélor et l'Écaflip gênent l'adversaire.",
+  "code": "L%27%C3%A9quipe%20du%20n%C2%B0%201;Sacri:28.26.27.176:92.106.114:;Osa:143.61:40.89:;Roub:452.443:40.164:;Eca:160.15:21.114:;Xel:43.42:110:",
+  "rang": 1,
+  "bilan": [
+   66,
+   15
   ],
   "notes": [
-   "Comment jouer : Picole au premier tour. Ensuite Coup de bambou sur la cible que tout le monde vise, ou Flasque Explosive sur un groupe. Le Sadida pose Poison sur plusieurs ennemis, puis joue Ronce.",
-   "Les distances : Flèche Chercheuse tire de 5 à 8 cases, donc garde les Crâs loin derrière. Pulsar se lance de 1 à 5 cases, sans bouger avant.",
-   "À craindre : deux Iops et un Roublard, ou deux Iops et deux Crâs. Ils arrivent vite sur les Crâs, qui ne tirent pas de près.",
-   "Estimation : 77 % de victoires contre 116 équipes variées (entre 61 et 87 %), 67 % contre les 20 plus dures.",
-   "Équipe jamais jouée telle quelle : à tester en jeu."
-  ],
-  "top": 2
+   "Comment jouer : le Sacrieur attire une cible de 3 cases avec Attirance, puis le Roublard la frappe avec Pulsar, sans bouger avant : il compte les PA et PM restants.",
+   "L'Osamodas pose le Craqueleur pour bloquer un passage. Le Xélor retire 1 PA par Ralentissement, qui ne coûte que 1 PA.",
+   "L'Écaflip gêne un ennemi avec Guigne et pétrifie autour de lui avec Fascination. Attention à tes alliés à côté de lui.",
+   "Bilan du joueur : 66 victoires, 15 défaites. Bilan relevé le 27 décembre 2026 dans le classement Élite. C'est celui du joueur, pas forcément de cette équipe seule."
+  ]
  },
  {
-  "nom": "La flasque et l'horloge",
-  "idee": "Un Sadida et un Pandawa solides devant, un Xélor et deux Roublards qui frappent de loin.",
-  "code": "La%20flasque%20et%20l%27horloge;Sadi:75.173:114.118.131:;Panda:408.128:118.132:;Xel:44::;Roub:443:114:;Roub:443:118:",
-  "wr": [
-   75.9,
-   66.1,
-   59.5,
-   60.6,
-   86.2
+  "nom": "L'équipe du n° 4",
+  "idee": "Six combattants avec presque aucun objet : tout le budget passe dans le nombre et les sorts.",
+  "code": "L%27%C3%A9quipe%20du%20n%C2%B0%204;Sacri:26.28::;Xel:43.42.157::;Cra:16.171::;Feca:31.139:106:;Eni:22.23::;Enu:40:166:",
+  "rang": 4,
+  "bilan": [
+   34,
+   6
   ],
   "notes": [
-   "Comment jouer : le Pandawa lance Coup de bambou (−30 % de résistance) sur la cible que tout le monde vise, ou Flasque Explosive sur un groupe. Le Sadida empoisonne plusieurs ennemis, puis joue Ronce.",
-   "Le Xélor lance Horloge, de 2 à 7 cases : 21 dégâts eau, mais elle coûte ses 6 PA. Les Roublards ouvrent avec Pulsar sans bouger : il compte les PA et PM restants.",
-   "À craindre : les équipes à deux Iops, et Féca, Sram, Eniripsa, Crâ.",
-   "Estimation : 76 % de victoires contre 116 équipes variées (entre 61 et 86 %), 66 % contre les 20 plus dures.",
-   "Équipe jamais jouée telle quelle : à tester en jeu."
-  ],
-  "top": 3
+   "Comment jouer : le Xélor retire 1 PA par Ralentissement, qui ne coûte que 1 PA, et frappe avec Aiguille. Le Crâ tire de 2 à 5 cases avec Flèche Magique.",
+   "L'Eniripsa soigne avec Mot Soignant et donne 1 PA durable à un allié avec Mot Stimulant, une fois par combat.",
+   "La Féca frappe sans ligne de vue avec Attaque Nuageuse, et Trêve protège tout le monde, ennemis compris.",
+   "Équipe relevée dans un combat filmé le 26 décembre 2026. Ce joueur en utilise plusieurs.",
+   "Bilan du joueur : 34 victoires, 6 défaites. Bilan relevé le 27 décembre 2026 dans le classement Élite. C'est celui du joueur, pas forcément de cette équipe seule."
+  ]
  }
 ];
-window.EQUIPES_INFO="Choisies après plus de 14 millions de combats simulés. Le simulateur est trop sûr de lui, donc ses winrates sont corrigés d'après 49 vrais combats, où il a trouvé le bon gagnant 31 fois. Ils restent des estimations, et les trois équipes sont trop proches pour être vraiment départagées.";
+window.EQUIPES_INFO="Les bilans sont ceux des joueurs, relevés le 27 décembre 2026 dans le classement Élite. Ils ont pu jouer plusieurs équipes, et leur niveau compte beaucoup.";
