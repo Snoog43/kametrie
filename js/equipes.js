@@ -115,6 +115,86 @@ window.EQUIPES=[
    "Flasque Explosive a été vue dans très peu de vrais combats, donc cette équipe n'a pas passé notre contrôle. Si les ennemis s'écartent, elle sera bien plus faible.",
    "Équipe jamais jouée telle quelle : à tester en jeu."
   ]
+ },
+ {
+  "nom": "La relève de l'Iop",
+  "idee": "L'Iop encaisse devant, le Craqueleur bloque le passage et trois tireurs finissent le travail.",
+  "code": "La%20rel%C3%A8ve%20de%20l%27Iop;Iop:164.6.4.7:163.130.114:;Roub:443:118:;Cra:16.3:112:;Osa:143.61::;Xel:43::",
+  "wr": [
+   69
+  ],
+  "notes": [
+   "Comment jouer : l'Iop avance avec Bond, lance Vitalité une fois par combat, puis Couper sur les ennemis qui ont beaucoup de PV et Pression au contact.",
+   "Pose le Craqueleur entre les ennemis et tes tireurs. Il faut 6 PA et une case libre juste à côté de l'Osamodas.",
+   "Les distances : Pulsar de 1 à 5 cases, sans bouger avant. Aiguille de 2 à 6. Flèche Magique de 2 à 5, Flèche Chercheuse de 5 à 8.",
+   "Contre les équipes à deux Iops, l'estimation est de 66 %. Écarte tes persos : Colère de Iop touche tout ce qui est autour de lui.",
+   "Estimation prudente : 69 % de victoires contre de vraies équipes, et 67 % en moyenne contre dix équipes du haut du ladder.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
+  ]
+ },
+ {
+  "nom": "Pièces et poison",
+  "idee": "Toute l'équipe frappe à distance, et le Sadida ajoute du poison.",
+  "code": "Pi%C3%A8ces%20et%20poison;Enu:38.39::;Cra:16.171.3:127.112:;Roub:443:118:;Sadi:75.173:118:;Osa:143.61:112:",
+  "wr": [
+   68
+  ],
+  "notes": [
+   "Comment jouer : garde tes distances. Le Sadida pose Poison sur plusieurs ennemis, puis joue Ronce. Les deux vont de 1 à 4 cases.",
+   "Accélération donne 1 PM : sers-t'en pour replacer un tireur. Le Craqueleur bloque le passage.",
+   "Les distances : Lancer de Pièces de 1 à 4 cases. Pulsar de 1 à 5, sans bouger avant. Flèche Magique de 2 à 5, Flèche Chercheuse de 5 à 8.",
+   "Contre les équipes à deux Iops, l'estimation est de 64 %. Écarte tes persos : Colère de Iop touche tout ce qui est autour de lui.",
+   "Estimation prudente : 68 % de victoires contre de vraies équipes, et 67 % en moyenne contre dix équipes du haut du ladder.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
+  ]
+ },
+ {
+  "nom": "Le grand mélange",
+  "idee": "Le Pandawa affaiblit la cible, puis tout le monde tape dessus.",
+  "code": "Le%20grand%20m%C3%A9lange;Sadi:75.173:163:;Cra:3.171::;Eca:10.15:112:;Panda:408.129:106.111:;Iop:164.4:112.118:",
+  "wr": [
+   68
+  ],
+  "notes": [
+   "Comment jouer : Coup de bambou, puis Pandatak sur la même cible. Ça fait pile les 7 PA du Pandawa.",
+   "Guigne fait rater la prochaine attaque de la cible : garde-la pour l'ennemi le plus dangereux.",
+   "L'Iop lance Couper sur les ennemis qui ont beaucoup de PV, et Pression au contact. Le Crâ reste loin derrière : Flèche Chercheuse va de 5 à 8 cases.",
+   "Contre les équipes à deux Iops, l'estimation est de 65 %. Écarte tes persos : Colère de Iop touche tout ce qui est autour de lui.",
+   "Estimation prudente : 68 % de victoires contre de vraies équipes, et 66 % en moyenne contre dix équipes du haut du ladder.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
+  ]
+ },
+ {
+  "nom": "Les échanges",
+  "idee": "Le Sacrieur attire un ennemi, le Pandawa l'affaiblit, puis les tireurs le finissent. Une équipe sans Crâ.",
+  "code": "Les%20%C3%A9changes;Sacri:26.28.27:163:;Eca:10.15::;Roub:443:118:;Panda:408.129.179:106.111:;Xel:43:118:",
+  "wr": [
+   67
+  ],
+  "notes": [
+   "Comment jouer : Attirance ramène la cible de 3 cases. Coup de bambou, puis Pandatak sur elle : ça fait pile les 7 PA du Pandawa.",
+   "Si un tireur est en danger, le Sacrieur échange sa place avec lui grâce à Transposition.",
+   "Les distances : Pile ou Face de 2 à 5 cases. Aiguille de 2 à 6. Pulsar de 1 à 5, sans bouger avant.",
+   "Contre les équipes à deux Iops, l'estimation est de 60 %. Écarte tes persos : Colère de Iop touche tout ce qui est autour de lui.",
+   "Estimation prudente : 67 % de victoires contre de vraies équipes, et 66 % en moyenne contre dix équipes du haut du ladder.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
+  ]
+ },
+ {
+  "nom": "Le Féca de mêlée",
+  "idee": "Le Féca se téléporte au contact et affaiblit une cible pendant que les autres tirent.",
+  "code": "Le%20F%C3%A9ca%20de%20m%C3%AAl%C3%A9e;Feca:140.35:11.163.106.112:;Cra:16.3.171:92:;Osa:143.61:112:;Xel:43:92:;Enu:39.38:118:",
+  "wr": [
+   66
+  ],
+  "notes": [
+   "Comment jouer : Téléportation va jusqu'à 5 cases. Au contact, Faiblesse enlève 15 % de résistance à la cible et 25 % de ses dégâts.",
+   "Ne l'envoie pas seul trop tôt : attends que tes tireurs soient à portée de la même cible.",
+   "Les distances : Aiguille de 2 à 6 cases. Lancer de Pièces de 1 à 4. Flèche Magique de 2 à 5, Flèche Chercheuse de 5 à 8.",
+   "Contre les équipes à deux Iops, l'estimation est de 58 %. Écarte tes persos : Colère de Iop touche tout ce qui est autour de lui.",
+   "Estimation prudente : 66 % de victoires contre de vraies équipes, et 65 % en moyenne contre dix équipes du haut du ladder.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
+  ]
  }
 ];
 window.EQUIPES_INFO="Les winrates sont des estimations, pas des résultats : ces équipes n'ont encore jamais été jouées. Sur 49 vrais combats, le simulateur a trouvé le bon gagnant 31 fois. Il semble trop généreux avec les Crâs, et sûrement aussi avec Flasque Explosive.";
