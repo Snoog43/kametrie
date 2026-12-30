@@ -195,7 +195,59 @@ window.EQUIPES=[
    "Estimation prudente : 66 % de victoires contre de vraies équipes, et 65 % en moyenne contre dix équipes du haut du ladder.",
    "Équipe jamais jouée telle quelle : à tester en jeu."
   ]
+ },
+ {
+  "nom": "Le brouillard empoisonné",
+  "idee": "Le Sadida empoisonne, puis l'équipe disparaît dans la brume du Sram pendant que le poison agit.",
+  "plan": "poison",
+  "code": "Le%20brouillard%20empoisonn%C3%A9;Sadi:173.75:118.131:;Sram:153.71::;Roub:443:118:;Panda:408.129.179:106.111:;Sacri:28.26::",
+  "wr": [
+   68
+  ],
+  "notes": [
+   "Comment jouer : Poison coûte 2 PA, donc le Sadida peut empoisonner trois ennemis par tour. Ensuite, le Sram pose Brume sur ton équipe : elle cache ceux qui sont dedans.",
+   "Le Sacrieur ramène un allié en danger dans la brume avec Transposition. Brume ne se relance que tous les 8 tours, donc garde-la pour le bon moment.",
+   "Le Pandawa punit ceux qui s'approchent : Coup de bambou, puis Pandatak, pile 7 PA. Le Roublard finit les blessés avec Pulsar, sans bouger avant.",
+   "Contre les équipes à deux Iops, l'estimation est de 65 %. Écarte tes persos : Colère de Iop touche tout ce qui est autour de lui.",
+   "Estimation prudente : 68 % de victoires contre de vraies équipes, et 66 % en moyenne contre dix équipes du haut du ladder.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
+  ]
+ },
+ {
+  "nom": "Les deux empoisonneurs",
+  "idee": "Deux Sadidas empoisonnent toute l'équipe adverse, puis tout le monde tape la même cible.",
+  "plan": "poison",
+  "code": "Les%20deux%20empoisonneurs;Sadi:173.75:118:;Sadi:173.75:111:;Sacri:28.26::;Roub:443:118:;Panda:408.129.179:106.111:",
+  "wr": [
+   68
+  ],
+  "notes": [
+   "Comment jouer : une cible ne peut être empoisonnée qu'une fois par tour. Chaque Sadida vise donc des ennemis différents.",
+   "Une fois le poison posé, le Pandawa lance Coup de bambou sur une cible et les deux Sadidas jouent Ronce dessus. Poison et Ronce vont de 1 à 4 cases.",
+   "Le Sacrieur éloigne le Sadida menacé avec Transposition. Le Roublard finit les blessés avec Pulsar, sans bouger avant.",
+   "Contre les équipes à deux Iops, l'estimation est de 65 %. Écarte tes persos : Colère de Iop touche tout ce qui est autour de lui.",
+   "Estimation prudente : 68 % de victoires contre de vraies équipes, et 65 % en moyenne contre dix équipes du haut du ladder.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
+  ]
+ },
+ {
+  "nom": "La prison",
+  "idee": "Le Craqueleur bloque le passage et l'ennemi reste loin pendant que le poison agit.",
+  "plan": "poison",
+  "code": "La%20prison;Sadi:173.75:118:;Osa:143.61:112:;Sacri:28.26:112:;Cra:16.171:118:;Xel:43.42:118:",
+  "wr": [
+   67
+  ],
+  "notes": [
+   "Comment jouer : pose le Craqueleur dans un passage étroit, entre les ennemis et toi. Il faut 6 PA et une case libre juste à côté de l'Osamodas.",
+   "Si un ennemi passe, le Sacrieur échange sa place avec lui grâce à Assaut.",
+   "Tourmente Visuelle enlève 1 de portée à toute l'équipe adverse pendant 2 tours. Ralentissement retire des PA à l'ennemi le plus dangereux. Le Sadida empoisonne tout le monde, puis joue Ronce.",
+   "Contre les équipes à deux Iops, l'estimation est de 64 %. Écarte tes persos : Colère de Iop touche tout ce qui est autour de lui.",
+   "Estimation prudente : 67 % de victoires contre de vraies équipes, et 65 % en moyenne contre dix équipes du haut du ladder.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
+  ]
  }
 ];
 window.EQUIPES_INFO="Les winrates sont des estimations, pas des résultats : ces équipes n'ont encore jamais été jouées. Sur 49 vrais combats, le simulateur a trouvé le bon gagnant 31 fois. Il semble trop généreux avec les Crâs, et sûrement aussi avec Flasque Explosive.";
 window.FLASQUE_INFO="Ces équipes reposent sur Flasque Explosive, un sort vu dans très peu de vrais combats. Leur winrate est sûrement trop haut : si les ennemis s'écartent, la Flasque touche beaucoup moins.";
+window.POISON_INFO="Ces équipes sont bâties autour de Poison : tu empoisonnes tôt, puis tu tiens le temps que le poison agisse. Les winrates sont des estimations : elles n'ont encore jamais été jouées.";
