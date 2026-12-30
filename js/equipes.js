@@ -246,6 +246,56 @@ window.EQUIPES=[
    "Estimation prudente : 67 % de victoires contre de vraies équipes, et 65 % en moyenne contre dix équipes du haut du ladder.",
    "Équipe jamais jouée telle quelle : à tester en jeu."
   ]
+ },
+ {
+  "nom": "Double Flasque",
+  "idee": "Un Pandawa à 8 PA lance deux Flasques par tour, l'autre affaiblit la cible.",
+  "code": "Double%20Flasque;Panda:129.408:106:;Panda:407.128.131:163.125.118.103:;Roub:443:118:;Sadi:173.75:118:",
+  "wr": [
+   73
+  ],
+  "notes": [
+   "Comment jouer : Picole au premier tour avec le Pandawa qui a la Flasque, puis avance. Il a 8 PA et 140 PV : il tient devant.",
+   "Si les ennemis sont groupés : Coup de bambou sur l'un d'eux, puis deux Flasques sur le groupe, de 1 à 4 cases. Garde tes persos hors de la zone, elle les blesse aussi.",
+   "Si les ennemis s'écartent : Souffle Alcoolisé au contact, 9 dégâts pour 3 PA, seulement après Picole. Pendant ce temps, le Sadida empoisonne.",
+   "Contre les équipes à deux Iops, l'estimation est de 67 %. Écarte tes persos : Colère de Iop touche tout ce qui est autour de lui.",
+   "Estimation : 73 % de victoires contre de vraies équipes. Sans Flasque Explosive, elle tombe à 63 %.",
+   "Flasque Explosive a été vue dans très peu de vrais combats, donc cette équipe n'a pas passé notre contrôle. Prends plutôt 63 % comme repère.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
+  ]
+ },
+ {
+  "nom": "Iop et tireurs",
+  "idee": "L'Iop bloque devant, puis le Sadida, le Crâ et le Roublard tirent sur sa cible.",
+  "code": "Iop%20et%20tireurs;Iop:164.6.4.7:163.130.114:;Sadi:173.75:163.111.118:;Cra:16.171:127.112:;Roub:443:118.114:",
+  "wr": [
+   69
+  ],
+  "notes": [
+   "Comment jouer : l'Iop avance avec Bond et lance Vitalité une fois par combat. Couper sur les ennemis qui ont beaucoup de PV, Pression au contact.",
+   "Les trois tireurs visent la cible de l'Iop. Le Sadida pose d'abord Poison sur plusieurs ennemis, puis joue Ronce.",
+   "Les distances : Poison et Ronce de 1 à 4 cases. Flèche Magique de 2 à 5. Pulsar de 1 à 5, sans bouger avant.",
+   "Contre les équipes à deux Iops, l'estimation est de 67 %. Écarte tes persos : Colère de Iop touche tout ce qui est autour de lui.",
+   "Estimation prudente : 69 % de victoires contre de vraies équipes. La meilleure vraie équipe de 4 persos obtient 68 % avec le même calcul.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
+  ]
+ },
+ {
+  "nom": "Poison à quatre",
+  "idee": "Deux Sadidas solides empoisonnent tout le monde, le Sacrieur les protège.",
+  "plan": "poison",
+  "code": "Poison%20%C3%A0%20quatre;Sadi:173.75:131.118.112:;Sadi:173.75:163.118.111:;Panda:408.129.179:106.111:;Sacri:28.26:113:",
+  "wr": [
+   68
+  ],
+  "notes": [
+   "Comment jouer : une cible ne peut être empoisonnée qu'une fois par tour. Chaque Sadida vise donc des ennemis différents, puis joue Ronce.",
+   "Le Pandawa affaiblit la cible : Coup de bambou, puis Pandatak, pile 7 PA.",
+   "Le Sacrieur sort un Sadida du danger avec Transposition, ou échange sa place avec un ennemi grâce à Assaut.",
+   "Contre les équipes à deux Iops, l'estimation est de 60 %. Écarte tes persos : Colère de Iop touche tout ce qui est autour de lui.",
+   "Estimation prudente : 68 % de victoires contre de vraies équipes. La meilleure vraie équipe de 4 persos obtient 68 % avec le même calcul.",
+   "Équipe jamais jouée telle quelle : à tester en jeu."
+  ]
  }
 ];
 window.EQUIPES_INFO="Les winrates sont des estimations, pas des résultats : ces équipes n'ont encore jamais été jouées. Sur 49 vrais combats, le simulateur a trouvé le bon gagnant 31 fois. Il semble trop généreux avec les Crâs, et sûrement aussi avec Flasque Explosive.";
